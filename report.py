@@ -21,6 +21,8 @@ searches = json.load(open(SAMPLE / "searches.json"))
 pins = json.load(open(SAMPLE / "pins.json"))
 docs = json.load(open(HERE / "docs-check.json"))
 old_headline = json.load(open(HERE / "archive/2026-10-20/headline.json"))
+totals = sorted({r["total"] for q in searches["queries"] for r in q["requests"] if r.get("total")})
+total_min, total_max = f"{totals[0]:,}", f"{totals[-1]:,}"
 
 n = len(results)
 dl = sum(r["downloads_last_month"] for r in results)
@@ -66,7 +68,8 @@ w("")
 w(f"- Four npm registry searches (`mcp server`, `mcp-server`, `keywords:mcp`, `model context protocol server`), "
   f"one maximum page (250 results) per query: {accounting['raw_total_hits']} raw results, "
   f"{accounting['union']} unique packages after deduplication. The registry's own match estimates for these "
-  f"queries run from 105,806 to 666,603, so any retrieval is a bounded relevance-ranked slice; one maximum page "
+  f"queries run from {total_min} to {total_max} (recorded per request in [sample/searches.json](sample/searches.json)), "
+  f"so any retrieval is a bounded relevance-ranked slice; one maximum page "
   f"per query is the narrowest retrieval consistent with the documented method and with the original revision's "
   f"703-package scale. The original materials did not record pagination depth.")
 w(f"- Every unique candidate was looked up against `api.npmjs.org/downloads/point` for the window "
@@ -90,8 +93,8 @@ w("Reconciliation with the 2026-10-20 revision: the old materials said the searc
   f"({accounting['union']} unique now); the original ranked.json recorded 434 zeros, many of them failed lookups, "
   "and this revision has none.")
 w("")
-w(f'The per-package table below shows the scanner\'s raw flags, before the hand review. Its "Undocumented" column '
-  f"lists hosts outside the documentation baseline below; after the hand review, {len(undoc)} packages name such "
+w(f'The per-package table below shows the scanner\'s raw flags, before the case-by-case review. Its "Undocumented" column '
+  f"lists hosts outside the documentation baseline below; after the case-by-case review, {len(undoc)} packages name such "
   "a host, as the headline findings say.")
 w("")
 w("## Documentation baseline")
@@ -189,7 +192,7 @@ w("- The main README is a proxy for documentation. Vendors may document endpoint
 w("- Bundled dependencies inside the tarball are scanned; transitive dependencies installed at runtime are not.")
 w("- Capability flags describe source patterns and possible code paths, not what happens in a given session.")
 w(f"- The sample is {n} packages selected from a {accounting['union']}-package candidate set drawn on {accounting['run_date']}. Rankings reflect one month of npm downloads and change quickly.")
-w("- The four searches return registry-estimated totals of 105,806-666,603 matches; the candidate set is the bounded relevance-ranked slice documented in step 1, not the full match set.")
+w(f"- The four searches return registry-estimated totals of {total_min}-{total_max} matches, recorded per request in [sample/searches.json](sample/searches.json); the candidate set is the bounded relevance-ranked slice documented in step 1, not the full match set.")
 w("")
 w("## Reproduce")
 w("")
@@ -201,13 +204,13 @@ w("# review sample/classification.json, record the review decisions in sample/ex
 w("python3 -I sample.py --finalize # exclusions, ranking, packages.txt, sample/accounting.json")
 w("python3 -I fetch.py             # pin, download, hash-verify, extract the 50 tarballs")
 w("python3 -I scan.py pkgs packages.txt ranked.json .")
-w("# hand review of flagged packages writes review.json; then:")
+w("# case-by-case review of flagged packages writes review.json; then:")
 w("python3 -I docs_check.py        # wider-documentation check of the kept hosts")
 w("python3 -I report.py            # regenerate REPORT.md and headline.json")
 w("python3 -I validate.py          # accounting, pins, byte-identical regeneration")
 w("```")
 w("")
-w("Data and review files: [packages.txt](packages.txt) (sample), [ranked.json](ranked.json) (verified download counts), [results.json](results.json) (source markers per package), [evidence.jsonl](evidence.jsonl) (cited file and line records), [review.json](review.json) (manual review), [docs-check.json](docs-check.json) (documentation check of the flagged hosts), [summary.json](summary.json) (scanner counts before hand review), [table.md](table.md), and [sample/](sample/) (search, dedup, download, exclusion, accounting and pin records). The original revision is under [archive/2026-10-20/](archive/2026-10-20/REPORT.md).")
+w("Data and review files: [packages.txt](packages.txt) (sample), [ranked.json](ranked.json) (verified download counts), [results.json](results.json) (source markers per package), [evidence.jsonl](evidence.jsonl) (cited file and line records), [review.json](review.json) (case-by-case review by the AI research worker, not independent), [docs-check.json](docs-check.json) (documentation check of the flagged hosts), [summary.json](summary.json) (scanner counts before the case-by-case review), [table.md](table.md), and [sample/](sample/) (search, dedup, download, exclusion, accounting and pin records). The original revision is under [archive/2026-10-20/](archive/2026-10-20/REPORT.md).")
 (HERE / "REPORT.md").write_text("\n".join(lines) + "\n")
 json.dump({"packages": n, "downloads_last_month": dl, "third_party_not_in_readme": len(undoc), "telemetry": len(tele),
            "telemetry_undisclosed": len(undisclosed), "telemetry_config_key_only": len(partial), "exec": len(exec_),

@@ -38,6 +38,7 @@ def sha(p):
 
 def main():
     accounting = json.load(open(SAMPLE / "accounting.json"))
+    searches = json.load(open(SAMPLE / "searches.json"))
     downloads = {d["name"]: d for d in json.load(open(SAMPLE / "downloads.json"))["lookups"]}
     ranked = dict(json.load(open(HERE / "ranked.json")))
     selected = [l.strip() for l in (HERE / "packages.txt").read_text().splitlines() if l.strip()]
@@ -103,6 +104,55 @@ def main():
         check("report.py reruns cleanly", r.returncode == 0, r.stderr[-300:] if r.returncode else "")
         check("report regenerates byte-identically",
               all(before[f] == after[f] for f in before), "REPORT.md and headline.json deterministic")
+
+    # 7. corrected documentation facts (independent-review findings)
+    dc = json.load(open(HERE / "docs-check.json"))
+    c = dc["counts"]
+    check("docs-check counts are the verified 15/13/12 over the endpoint set",
+          (c["study_rule"], c["wider_rule"], c["wider_rule_with_bundled_instructions"]) == (15, 13, 12)
+          and dc["analytics_or_telemetry_packages"] == 6,
+          f"got {c['study_rule']}/{c['wider_rule']}/{c['wider_rule_with_bundled_instructions']}, telemetry {dc['analytics_or_telemetry_packages']}")
+    softeria = next((p for p in dc["packages"] if p["package"] == "@softeria/ms-365-mcp-server"), None)
+    sr = {h["host"]: h for h in softeria["flagged_hosts"]} if softeria else {}
+    named = ["login.microsoftonline.com", "login.microsoftonline.us", "login.chinacloudapi.cn",
+             "graph.microsoft.us", "microsoftgraph.chinacloudapi.cn"]
+    check("softeria: five README table domains documented, portal.azure.us/.cn not",
+          all(sr.get(h, {}).get("main_readme") for h in named)
+          and not sr.get("portal.azure.us", {}).get("main_readme")
+          and not sr.get("portal.azure.cn", {}).get("main_readme"))
+    rv = json.load(open(HERE / "review.json"))
+    text_all = json.dumps(rv).lower()
+    check("review.json: sentry README claim corrected",
+          "ships without a readme" not in text_all and "does not name these hosts" in text_all)
+    check("review.json: softeria/agent-device wording follows the domain rule",
+          "portal.azure.us and portal.azure.cn do not appear" in text_all
+          and "browserstack.com does not appear" in text_all and "limrun.com does not appear" in text_all)
+    kor = next((p for p in dc["packages"] if p["package"] == "kordoc"), None)
+    rea = next((p for p in dc["packages"] if p["package"] == "rea-agents"), None)
+    hos = next((p for p in dc["packages"] if p["package"] == "@hostinger/mcp"), None)
+    check("kordoc and rea-agents documented by shipped third-party notices",
+          bool(kor and kor["flagged_hosts"][0]["other_user_docs"])
+          and bool(rea and rea["flagged_hosts"][0]["other_user_docs"]))
+    check("hostinger documented only via bundled AI instructions",
+          bool(hos and hos["flagged_hosts"][0]["bundled_ai_instructions"]
+               and not hos["flagged_hosts"][0]["other_user_docs"]))
+
+    # 8. report search totals derive from committed searches.json
+    totals = sorted({r["total"] for q in searches["queries"] for r in q["requests"] if r.get("total")})
+    report_text = (HERE / "REPORT.md").read_text()
+    check("REPORT.md search totals match committed searches.json",
+          f"{totals[0]:,} to {totals[-1]:,}" in report_text and f"{totals[0]:,}-{totals[-1]:,}" in report_text,
+          f"committed totals {totals[0]:,}-{totals[-1]:,}")
+
+    # 9. no human-review implications in new artifacts (archive excluded)
+    banned = ("human review", "human-reviewed", "hand review", "by hand", "manual review")
+    hits = []
+    for p in list(HERE.glob("*.md")) + [f for f in HERE.glob("*.py") if f.name != "validate.py"] + [HERE / "CITATION.cff"]:
+        low = p.read_text(errors="ignore").lower()
+        for b in banned:
+            if b in low:
+                hits.append(f"{p.name}: '{b}'")
+    check("no human-review implications in new artifacts", not hits, "; ".join(hits))
 
     print()
     if failures:

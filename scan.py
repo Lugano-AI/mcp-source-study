@@ -121,6 +121,11 @@ def vendor_domains(name, pkg):
         doms.add(registrable(m.group(1)))
     for m in BARE_RE.finditer(text):
         doms.add(registrable(m.group(1)))
+    # The documentation baseline counts a registrable domain appearing anywhere
+    # in the main README or the five fields, including unquoted table cells and
+    # prose, not only scheme URLs and quote-wrapped domains.
+    for m in re.finditer(r"(?<![A-Za-z0-9.-])((?:[a-z0-9-]+\.)+(?:%s))(?![A-Za-z0-9.-])" % TLDS, text, re.I):
+        doms.add(registrable(m.group(1).lower()))
     scope = name.split("/")[0].lstrip("@") if name.startswith("@") else name.split("-")[0]
     return doms, scope.lower(), meta
 

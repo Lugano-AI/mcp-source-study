@@ -11194,9 +11194,15 @@
   "readme": true,
   "documented_domains": [
    "arxiv.org",
+   "biorxiv.org",
+   "chemrxiv.org",
    "github.com",
    "github.io",
-   "npmjs.org"
+   "medrxiv.org",
+   "npmjs.org",
+   "osf.io",
+   "ssrn.com",
+   "zenodo.org"
   ],
   "hosts": [
    {
@@ -11453,6 +11459,7 @@
    "npmjs.com",
    "opencode.ai",
    "perplexity.ai",
+   "prometheus.io",
    "qodo.ai",
    "roocode.com",
    "shields.io",
@@ -11680,6 +11687,8 @@
    "github.io",
    "githubusercontent.com",
    "glama.ai",
+   "install-docker.sh",
+   "install.sh",
    "jetbrains.com",
    "kiro.dev",
    "medium.com",
@@ -12735,7 +12744,8 @@
    "github.com",
    "modelcontextprotocol.io",
    "notion.com",
-   "notion.so"
+   "notion.so",
+   "parent.page"
   ],
   "hosts": [
    {
@@ -12980,6 +12990,7 @@
   "readme": true,
   "documented_domains": [
    "anthropic.com",
+   "claude.ai",
    "github.com",
    "modelcontextprotocol.io",
    "npmjs.com",
@@ -13051,10 +13062,12 @@
   "documented_domains": [
    "brew.sh",
    "chocolatey.org",
+   "example.com",
    "github.com",
    "hostinger.com",
    "monarx.com",
-   "nodejs.org"
+   "nodejs.org",
+   "wordpress.org"
   ],
   "hosts": [
    {
@@ -13422,6 +13435,7 @@
   "readme": true,
   "documented_domains": [
    "github.com",
+   "gmail.com",
    "modelcontextprotocol.io",
    "panda-css.com"
   ],
@@ -13489,7 +13503,8 @@
   "readme": true,
   "documented_domains": [
    "github.com",
-   "sentry.dev"
+   "sentry.dev",
+   "sentry.io"
   ],
   "hosts": [
    {
@@ -14599,6 +14614,7 @@
    "amazon.com",
    "claude.com",
    "cursor.com",
+   "example.com",
    "github.com",
    "jetbrains.com",
    "microsoft.app",
@@ -15408,6 +15424,7 @@
    "github.com",
    "modelcontextprotocol.io",
    "mongodb.com",
+   "mongodb.net",
    "nodejs.org",
    "npmjs.com",
    "shields.io",
@@ -15660,6 +15677,7 @@
    "githubusercontent.com",
    "nodejs.org",
    "openclaw.ai",
+   "openclaw.sh",
    "shields.io",
    "star-history.com",
    "vercel.com",
@@ -16386,6 +16404,7 @@
    "githubusercontent.com",
    "npmjs.com",
    "server1.com",
+   "server2.com",
    "shields.io",
    "your-server.com"
   ],
@@ -16603,6 +16622,7 @@
   "bundled_deps": false,
   "readme": true,
   "documented_domains": [
+   "2fx.com",
    "cursor.sh",
    "figma.com",
    "framelink.ai",
@@ -16684,6 +16704,7 @@
   "bundled_deps": false,
   "readme": true,
   "documented_domains": [
+   "amazonaws.com",
    "github.com",
    "launchdarkly.com",
    "launchdarkly.us",
@@ -18091,6 +18112,7 @@
    "cursor.com",
    "github.com",
    "modelcontextprotocol.io",
+   "nrwl.io",
    "nx.dev",
    "shields.io",
    "warp.dev"
@@ -18282,10 +18304,12 @@
    "claude.ai",
    "cognitum.one",
    "discord.com",
+   "e2e-control.sh",
    "example.com",
    "github.com",
    "github.io",
    "githubusercontent.com",
+   "install.sh",
    "jsdelivr.net",
    "npmjs.com",
    "opensource.org",
@@ -19111,12 +19135,22 @@
   "documented_domains": [
    "azure.com",
    "azure.net",
+   "chinacloudapi.cn",
+   "company.com",
+   "contoso.com",
    "discord.gg",
+   "eirikb.no",
+   "example.com",
+   "ghcr.io",
    "github.com",
    "linkedin.com",
    "microsoft.com",
+   "microsoft.us",
+   "microsoftonline.com",
+   "microsoftonline.us",
    "modelcontextprotocol.io",
    "npmjs.com",
+   "outlook.com",
    "shields.io",
    "your-domain.com"
   ],
@@ -19126,7 +19160,7 @@
     "registrable": "microsoft.us",
     "in_code": true,
     "telemetry": false,
-    "documented": false,
+    "documented": true,
     "files": [
      "dist/cloud-config.js"
     ],
@@ -19144,7 +19178,7 @@
     "registrable": "chinacloudapi.cn",
     "in_code": true,
     "telemetry": false,
-    "documented": false,
+    "documented": true,
     "files": [
      "dist/cloud-config.js"
     ],
@@ -19162,7 +19196,7 @@
     "registrable": "microsoftonline.com",
     "in_code": true,
     "telemetry": false,
-    "documented": false,
+    "documented": true,
     "files": [
      "dist/cloud-config.js"
     ],
@@ -19180,7 +19214,7 @@
     "registrable": "microsoftonline.us",
     "in_code": true,
     "telemetry": false,
-    "documented": false,
+    "documented": true,
     "files": [
      "dist/cloud-config.js"
     ],
@@ -19198,7 +19232,7 @@
     "registrable": "chinacloudapi.cn",
     "in_code": true,
     "telemetry": false,
-    "documented": false,
+    "documented": true,
     "files": [
      "dist/cloud-config.js"
     ],
@@ -19405,11 +19439,7 @@
    "hosts_in_code": 8,
    "undocumented_hosts_in_code": [
     "azure.cn",
-    "azure.us",
-    "chinacloudapi.cn",
-    "microsoft.us",
-    "microsoftonline.com",
-    "microsoftonline.us"
+    "azure.us"
    ],
    "telemetry_hosts": [],
    "exec": true,
@@ -20464,6 +20494,7 @@
   "readme": true,
   "documented_domains": [
    "bestpractices.dev",
+   "config.tools",
    "deepsource.com",
    "example.com",
    "github.com",
@@ -20590,6 +20621,7 @@
    "modelcontextprotocol.io",
    "nodejs.org",
    "npmjs.com",
+   "odata.org",
    "ondemand.com",
    "openui5.org",
    "reuse.so",

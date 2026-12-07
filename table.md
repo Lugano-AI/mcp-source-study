@@ -42,7 +42,7 @@
 | `@open-pencil/mcp` | 0.18.0 | 426,492 | 0 |  |  |  | yes | 3 |  |
 | `nx-mcp` | 0.25.4 | 425,743 | 4 | git.io, google-analytics.com | www.google-analytics.com | yes | yes | 2 | yes |
 | `@claude-flow/cli` | 3.84.2 | 424,875 | 20 | cloudflare-ipfs.com, docker.com, duckduckgo.com, git-scm.com … |  | yes | yes | 25 | yes |
-| `@softeria/ms-365-mcp-server` | 0.201.0 | 408,663 | 8 | azure.cn, azure.us, chinacloudapi.cn, microsoft.us … |  | yes | yes | 5 |  |
+| `@softeria/ms-365-mcp-server` | 0.201.0 | 408,663 | 8 | azure.cn, azure.us |  | yes | yes | 5 |  |
 | `@aikidosec/mcp` | 1.0.36 | 395,214 | 10 | aikido.io, amazonaws.com, cscott.net, landley.net |  | yes |  | 1 |  |
 | `@sap-ux/fiori-mcp-server` | 1.18.9 | 394,920 | 9 | azure.com, europa.eu, github.io, oasis-open.org … |  | yes | yes | 4 | yes |
 | `kordoc` | 4.25.54 | 387,547 | 4 | hancom.co.kr, huggingface.co, idpf.org, openxmlformats.org |  | yes | yes | 1 |  |

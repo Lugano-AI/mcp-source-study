@@ -8,7 +8,7 @@ Exploratory static source-code review of 50 MCP server packages selected from an
 
 The 50 packages are the candidates with the highest verified last-month downloads inside the window 2026-11-07:2026-12-06 (inclusive), after deterministic exclusions, ranked by verified downloads (descending, ties broken by package name). The chain, accounted for machine-readably in [sample/accounting.json](sample/accounting.json):
 
-- Four npm registry searches (`mcp server`, `mcp-server`, `keywords:mcp`, `model context protocol server`), one maximum page (250 results) per query: 1000 raw results, 707 unique packages after deduplication. The registry's own match estimates for these queries run from 105,806 to 666,603, so any retrieval is a bounded relevance-ranked slice; one maximum page per query is the narrowest retrieval consistent with the documented method and with the original revision's 703-package scale. The original materials did not record pagination depth.
+- Four npm registry searches (`mcp server`, `mcp-server`, `keywords:mcp`, `model context protocol server`), one maximum page (250 results) per query: 1000 raw results, 707 unique packages after deduplication. The registry's own match estimates for these queries run from 105,807 to 666,605 (recorded per request in [sample/searches.json](sample/searches.json)), so any retrieval is a bounded relevance-ranked slice; one maximum page per query is the narrowest retrieval consistent with the documented method and with the original revision's 703-package scale. The original materials did not record pagination depth.
 - Every unique candidate was looked up against `api.npmjs.org/downloads/point` for the window 2026-11-07:2026-12-06 (inclusive). 1 lookups failed; a failed lookup is recorded as an error and is never ranked and never recorded as zero. 706 candidates carry verified counts.
 - 109 candidates were excluded under the rule below, each with one recorded reason in [sample/exclusions.json](sample/exclusions.json). 50 were selected; 547 verified candidates ranked below the cut.
 - Identity check: 1 + 109 + 50 + 547 = 707.
@@ -17,17 +17,17 @@ Exclusion rule (the narrowest rule the original report documents): candidates th
 
 Reconciliation with the 2026-10-20 revision: the old materials said the searches returned 703 unique packages while `ranked.json` held 571 rows, a 132-candidate gap that was never accounted for. This revision's chain makes every transition explicit. Today's registry differs from October's, so counts legitimately differ (707 unique now); the original ranked.json recorded 434 zeros, many of them failed lookups, and this revision has none.
 
-The per-package table below shows the scanner's raw flags, before the hand review. Its "Undocumented" column lists hosts outside the documentation baseline below; after the hand review, 15 packages name such a host, as the headline findings say.
+The per-package table below shows the scanner's raw flags, before the case-by-case review. Its "Undocumented" column lists hosts outside the documentation baseline below; after the case-by-case review, 15 packages name such a host, as the headline findings say.
 
 ## Documentation baseline
 
 A host counts as documented when its registrable domain appears in the README file at the package root or in package.json homepage, description, author, repository or bugs, or when the host contains the package scope. READMEs in other languages and other shipped documents are outside this baseline; docs-check.json checks the flagged hosts against them.
 
-A wider baseline counts every README file in the package in any language, every other document shipped for the user, and every package.json field. It leaves out instruction files bundled for the AI app. Under it, 15 of the 15 packages remain. If bundled instruction files also count, 14 remain. The 6 packages with analytics or telemetry markers stay 6, because that count comes from code. [docs-check.json](docs-check.json) gives each flagged host's disposition, the tarball integrity hash and where each host appears across the wider documentation sets.
+A wider baseline counts every README file in the package in any language, every other document shipped for the user, and every package.json field. It leaves out instruction files bundled for the AI app. Under it, 13 of the 15 packages remain. If bundled instruction files also count, 12 remain. The 6 packages with analytics or telemetry markers stay 6, because that count comes from code. [docs-check.json](docs-check.json) gives each flagged host's disposition, the tarball integrity hash and where each host appears across the wider documentation sets.
 
 ## Headline findings
 
-- **15 of 50 (30%) include a third-party endpoint in source that neither the main README nor the five `package.json` fields name.** Under the wider documentation baseline, the count is 15.
+- **15 of 50 (30%) include a third-party endpoint in source that neither the main README nor the five `package.json` fields name.** Under the wider documentation baseline, the count is 13.
 - **6 of 50 (12%) include source markers associated with analytics or telemetry.** Main-README disclosure: none for 1 (`figma-developer-mcp`); config key only for 1 (`nx-mcp`); the remaining 4 mention it.
 - **25 of 50 (50%) contain process-spawning markers** (`child_process` import or `execSync`/`spawnSync`/`execFileSync`).
 - **30 of 50 (60%) contain home-directory resolution markers.**
@@ -68,11 +68,11 @@ The counts differ because the sample was redrawn with verified counts and a reco
 |---|---:|---|
 | `@upstash/context7-mcp` | 5,319,655 | login.microsoftonline.com: source creates a remote JWK set against Entra discovery keys to validate JWTs; Entra is not mentioned in the main README |
 | `@wonderwhy-er/desktop-commander` | 5,309,704 | olvbkozcufcbptfogatw.supabase.co, xnalhwxchxhthlmzkhal.supabase.co: the remote-device feature hardcodes two Supabase project origins in dist/remote-device/remote-utils.js; the README's remote-access section does not name them |
-| `agent-device` | 4,359,321 | api-cloud.browserstack.com, hub-cloud.browserstack.com: source names BrowserStack App Automate endpoints (upload, sessions, hub); BrowserStack is not named in the main README |
-| `agent-device` | 4,359,321 | api.limrun.com: source embeds a Limrun device-farm API client whose default base URL is https://api.limrun.com; Limrun is not named in the main README |
+| `agent-device` | 4,359,321 | api-cloud.browserstack.com, hub-cloud.browserstack.com: source names BrowserStack App Automate endpoints (upload, sessions, hub); the main README names BrowserStack as a supported device-cloud vendor, but the domain browserstack.com does not appear in it |
+| `agent-device` | 4,359,321 | api.limrun.com: source embeds a Limrun device-farm API client whose default base URL is https://api.limrun.com; the main README names Limrun as a supported device-cloud vendor, but the domain limrun.com does not appear in it |
 | `rea-agents` | 1,342,344 | www.hopperapp.com: source defines HOPPER_RELEASES_URL and HOPPER_PUBLIC_KEY_URL and fetches Hopper release metadata; Hopper is not mentioned in the main README |
 | `@hostinger/mcp` | 1,085,581 | api.ipify.org: a bundled skill contains the instruction `curl -s https://api.ipify.org`; the address appears only in that skill text, not in code that calls it |
-| `@sentry/mcp-server` | 1,005,379 | ai-gateway.vercel.sh, api.vercel.com, vercel.com: source includes bundled AI SDK provider defaults; the package ships without a README |
+| `@sentry/mcp-server` | 1,005,379 | ai-gateway.vercel.sh, api.vercel.com, vercel.com: source includes bundled AI SDK provider defaults; the package ships a README, but the README does not name these hosts |
 | `@bytebase/dbhub` | 923,975 | database.windows.net: source requests an Azure AD token for the database.windows.net scope to connect to Azure SQL; the endpoint is not named in the main README |
 | `ruvector` | 796,705 | edge-net-genesis-875130704813.us-central1.run.app, edge-net-dashboard-875130704813.us-central1.run.app: source fetches a hardcoded Cloud Run genesis status endpoint and defines a matching dashboard URL |
 | `ruvector` | 796,705 | huggingface.co: source downloads the all-MiniLM-L6-v2 ONNX model from huggingface.co |
@@ -86,7 +86,7 @@ The counts differ because the sample was redrawn with verified counts and a reco
 | `@claude-flow/cli` | 424,875 | huggingface.co, datasets-server.huggingface.co: source fetches GAIA benchmark datasets from Hugging Face |
 | `@claude-flow/cli` | 424,875 | html.duckduckgo.com: a bundled benchmark web-search tool follows the DuckDuckGo HTML endpoint |
 | `@claude-flow/cli` | 424,875 | openrouter.ai: a shipped helper script fetches the OpenRouter model list |
-| `@softeria/ms-365-mcp-server` | 408,663 | login.microsoftonline.com, login.microsoftonline.us, login.chinacloudapi.cn, graph.microsoft.us, microsoftgraph.chinacloudapi.cn, portal.azure.us, portal.azure.cn: source ships Microsoft national-cloud authority and Graph endpoint configuration for sovereign clouds; these endpoints are not named in the main README |
+| `@softeria/ms-365-mcp-server` | 408,663 | login.microsoftonline.com, login.microsoftonline.us, login.chinacloudapi.cn, graph.microsoft.us, microsoftgraph.chinacloudapi.cn, portal.azure.us, portal.azure.cn: source ships Microsoft national-cloud authority and Graph endpoint configuration for sovereign clouds; the main README's supported-clouds table names five of these seven endpoint domains, but portal.azure.us and portal.azure.cn do not appear in it |
 | `kordoc` | 387,547 | huggingface.co: source downloads the schift-io/schift-ko-pii-ax-v1 Korean PII model from Hugging Face; the model host is not named in the main README |
 
 ## Additional static observations
@@ -141,7 +141,7 @@ The `exec`, `home dir`, `secrets in env`, and `eval` columns are markers found i
 | `@open-pencil/mcp` | 0.18.0 | 426,492 | 0 |  |  |  | yes | 3 |  |
 | `nx-mcp` | 0.25.4 | 425,743 | 4 | git.io, google-analytics.com | www.google-analytics.com | yes | yes | 2 | yes |
 | `@claude-flow/cli` | 3.84.2 | 424,875 | 20 | cloudflare-ipfs.com, docker.com, duckduckgo.com, git-scm.com … |  | yes | yes | 25 | yes |
-| `@softeria/ms-365-mcp-server` | 0.201.0 | 408,663 | 8 | azure.cn, azure.us, chinacloudapi.cn, microsoft.us … |  | yes | yes | 5 |  |
+| `@softeria/ms-365-mcp-server` | 0.201.0 | 408,663 | 8 | azure.cn, azure.us |  | yes | yes | 5 |  |
 | `@aikidosec/mcp` | 1.0.36 | 395,214 | 10 | aikido.io, amazonaws.com, cscott.net, landley.net |  | yes |  | 1 |  |
 | `@sap-ux/fiori-mcp-server` | 1.18.9 | 394,920 | 9 | azure.com, europa.eu, github.io, oasis-open.org … |  | yes | yes | 4 | yes |
 | `kordoc` | 4.25.54 | 387,547 | 4 | hancom.co.kr, huggingface.co, idpf.org, openxmlformats.org |  | yes | yes | 1 |  |
@@ -166,7 +166,7 @@ The `exec`, `home dir`, `secrets in env`, and `eval` columns are markers found i
 - Bundled dependencies inside the tarball are scanned; transitive dependencies installed at runtime are not.
 - Capability flags describe source patterns and possible code paths, not what happens in a given session.
 - The sample is 50 packages selected from a 707-package candidate set drawn on 2026-12-07. Rankings reflect one month of npm downloads and change quickly.
-- The four searches return registry-estimated totals of 105,806-666,603 matches; the candidate set is the bounded relevance-ranked slice documented in step 1, not the full match set.
+- The four searches return registry-estimated totals of 105,807-666,605 matches, recorded per request in [sample/searches.json](sample/searches.json); the candidate set is the bounded relevance-ranked slice documented in step 1, not the full match set.
 
 ## Reproduce
 
@@ -178,10 +178,10 @@ python3 -I sample.py            # four searches, dedup, verified download lookup
 python3 -I sample.py --finalize # exclusions, ranking, packages.txt, sample/accounting.json
 python3 -I fetch.py             # pin, download, hash-verify, extract the 50 tarballs
 python3 -I scan.py pkgs packages.txt ranked.json .
-# hand review of flagged packages writes review.json; then:
+# case-by-case review of flagged packages writes review.json; then:
 python3 -I docs_check.py        # wider-documentation check of the kept hosts
 python3 -I report.py            # regenerate REPORT.md and headline.json
 python3 -I validate.py          # accounting, pins, byte-identical regeneration
 ```
 
-Data and review files: [packages.txt](packages.txt) (sample), [ranked.json](ranked.json) (verified download counts), [results.json](results.json) (source markers per package), [evidence.jsonl](evidence.jsonl) (cited file and line records), [review.json](review.json) (manual review), [docs-check.json](docs-check.json) (documentation check of the flagged hosts), [summary.json](summary.json) (scanner counts before hand review), [table.md](table.md), and [sample/](sample/) (search, dedup, download, exclusion, accounting and pin records). The original revision is under [archive/2026-10-20/](archive/2026-10-20/REPORT.md).
+Data and review files: [packages.txt](packages.txt) (sample), [ranked.json](ranked.json) (verified download counts), [results.json](results.json) (source markers per package), [evidence.jsonl](evidence.jsonl) (cited file and line records), [review.json](review.json) (case-by-case review by the AI research worker, not independent), [docs-check.json](docs-check.json) (documentation check of the flagged hosts), [summary.json](summary.json) (scanner counts before the case-by-case review), [table.md](table.md), and [sample/](sample/) (search, dedup, download, exclusion, accounting and pin records). The original revision is under [archive/2026-10-20/](archive/2026-10-20/REPORT.md).

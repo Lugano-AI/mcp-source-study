@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
 type: software
-title: "MCP source study: scanner, sample and hand review"
+title: "MCP source study: scanner, sample and case-by-case review"
 authors:
   - name: "Lugano Labs"
 license: Apache-2.0
 repository-code: "https://github.com/Lugano-AI/mcp-source-study"
 url: "https://lugano.ai/research/mcp-access-study/"
-abstract: "An exploratory static study of the published source of 50 MCP server packages: the scanner, the sample, the hand review and file-and-line evidence. Source flags are review questions; they don't establish runtime behavior or vulnerabilities."
+abstract: "An exploratory static study of the published source of 50 MCP server packages: the scanner, the sample, the case-by-case review and file-and-line evidence. Source flags are review questions; they don't establish runtime behavior or vulnerabilities."
 keywords:
   - "Model Context Protocol"
   - "static analysis"

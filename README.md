@@ -17,7 +17,7 @@ The essay is at [lugano.ai/research/mcp-access-study](https://lugano.ai/research
 - `sample/`: the sampling audit trail (searches, dedup, downloads, classification, exclusion decisions, accounting, pins).
 - `packages.txt`: the 50 packages. `ranked.json`: the verified download ranking behind the sample.
 - `results.json`, `summary.json`, `headline.json`, `table.md`: per-package results and the counts.
-- `review.json`: the hand review of every host-flagged package.
+- `review.json`: the case-by-case review of every host-flagged package, by the Lugano AI research worker that reran the pipeline (not an independent review).
 - `evidence.jsonl`: the file and line behind every observation.
 - `docs-check.json`: the wider-documentation check of the kept hosts, with each tarball's integrity hash.
 

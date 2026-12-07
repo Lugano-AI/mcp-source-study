@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Regenerate docs-check.json: the wider-documentation check for flagged hosts.
 
-For each package the hand review kept for the report's tables, and each host the
-review kept, this checks where the host appears across wider documentation sets
-in the extracted tarball: the main README, other READMEs in any language, other
-user documents, instruction files bundled for the AI app, and any package.json
-field. The dispositions in review.json stay authoritative; this records the
-documentation evidence behind them in the same shape as the 2026-10-20 file.
+For each package the case-by-case review kept for the report's tables, and each
+host the review kept, this checks where the host appears across wider
+documentation sets in the extracted tarball: the main README, other READMEs in
+any language, other user documents, instruction files bundled for the AI app,
+and any package.json field. The dispositions in review.json stay authoritative;
+this records the documentation evidence behind them in the same shape as the
+2026-10-20 file.
+
+The counts block applies the wider rules to the 15 packages in the
+third-party-endpoints table (the telemetry table's count comes from code, so
+telemetry-only packages are not merged into these counts).
 
 Usage: python3 -I docs_check.py
 """
@@ -20,7 +25,6 @@ RUN_DATE = "2026-12-07"
 MAIN_READMES = ("README.md", "readme.md", "Readme.md", "README.MD", "README", "readme.markdown")
 USER_DOC_EXT = {".md", ".markdown", ".txt"}
 BUNDLED_INSTRUCTION = re.compile(r"(^|/)(skills?|agents?|prompts?)(/|$)|SKILL\.md|AGENTS\.md|CLAUDE\.md|instructions?\.md", re.I)
-URLISH = re.compile(r"[a-z0-9.-]+\.[a-z]{2,}")
 
 
 def safe_name(name):
@@ -52,7 +56,7 @@ def exact_host_in_text(host, text):
     return host.lower() in text.lower()
 
 
-def collect_docs(root, name):
+def collect_docs(root):
     """Partition the package's text documents the way the wider-rule sets do."""
     main = None
     other_readmes, other_docs, bundled = [], [], []
@@ -79,7 +83,7 @@ def check_package(name, hosts, pin):
     root = package_root(name)
     if not root:
         return None
-    main, other_readmes, other_docs, bundled, pkg_json_text = collect_docs(root, name)
+    main, other_readmes, other_docs, bundled, pkg_json_text = collect_docs(root)
     main_text = read(main) if main else ""
     flagged = []
     for host in hosts:
@@ -97,61 +101,79 @@ def check_package(name, hosts, pin):
             "flagged_hosts": flagged}
 
 
+def kept_endpoint_hosts(review):
+    """All hosts kept in the third-party-endpoints table, parsed per entry.
+
+    Entry heads are comma-separated host lists ("host1, host2: observation"),
+    so split on the first colon-space and then on commas; the observation text
+    itself is never parsed for hosts.
+    """
+    out = {}
+    for pkg, items in review["third_party_endpoints_not_in_readme"].items():
+        hosts = []
+        for item in items:
+            head = item.split(": ", 1)[0]
+            for part in head.split(","):
+                h = part.strip()
+                if h:
+                    hosts.append(h)
+        out[pkg] = hosts
+    return out
+
+
+def documented_under(rec, with_instructions):
+    if rec["main_readme"] or rec["package_json_any_field"]:
+        return True
+    if rec["other_readmes"] or rec["other_user_docs"]:
+        return True
+    if with_instructions and rec["bundled_ai_instructions"]:
+        return True
+    return False
+
+
 def main():
     results = json.load(open(HERE / "results.json"))
     review = json.load(open(HERE / "review.json"))
     pins = {p["name"]: p for p in json.load(open(SAMPLE / "pins.json"))["pins"]}
-    by = {r["package"]: r for r in results}
 
-    kept = {}  # package -> set of hosts kept for the report
-    for pkg, items in review["telemetry"].items():
-        kept.setdefault(pkg, set()).add(items["host"])
-    for pkg, items in review["third_party_endpoints_not_in_readme"].items():
-        for text in items:
-            kept.setdefault(pkg, set()).add(text.split(":")[0].split(",")[0].strip())
-    for pkg, item in review.get("notable", {}).items():
-        m = re.findall(r"[a-z0-9.-]+\.(?:com|ai|io|org|net|dev|app|sh)", item)
-        if m:
-            kept.setdefault(pkg, set()).update(m)
+    endpoints = kept_endpoint_hosts(review)
+    kept = {pkg: list(hosts) for pkg, hosts in endpoints.items()}
+    for pkg, item in review["telemetry"].items():
+        kept.setdefault(pkg, []).append(item["host"])
 
     out = []
+    recs = {}
     for pkg in sorted(kept):
         r = check_package(pkg, sorted(kept[pkg]), pins.get(pkg, {}))
         if r:
             out.append(r)
+            recs[pkg] = {rec["host"]: rec for rec in r["flagged_hosts"]}
 
-    study_rule = len(review["third_party_endpoints_not_in_readme"])
-    # per-package recount under wider rules: a package stays counted only if at
-    # least one kept host fails documentation under that wider set.
-    def documented_under(h, with_instructions):
-        if h["main_readme"] or h["package_json_any_field"]:
-            return True
-        if h["other_readmes"] or h["other_user_docs"]:
-            return True
-        if with_instructions and h["bundled_ai_instructions"]:
-            return True
-        return False
-
-    wider = 0
-    wider_with_inst = 0
-    for rec in out:
-        hosts = rec["flagged_hosts"]
-        if not all(documented_under(h, False) for h in hosts):
+    # Wider-rule counts apply to the 15 third-party-endpoint packages only: a
+    # package stays counted while at least one of its kept endpoint hosts is
+    # not documented under that wider set.
+    wider = wider_inst = 0
+    for pkg, hosts in endpoints.items():
+        flagged = [recs[pkg][h] for h in hosts if h in recs.get(pkg, {})]
+        if not all(documented_under(h, False) for h in flagged):
             wider += 1
-        if not all(documented_under(h, True) for h in hosts):
-            wider_with_inst += 1
+        if not all(documented_under(h, True) for h in flagged):
+            wider_inst += 1
 
     doc = {
-        "what": "Each host the hand review kept for the report's tables, checked against wider documentation sets at the sampled versions. A wider rule can only remove packages from the count, so these are the only packages it can change.",
+        "what": ("Each host the case-by-case review kept for the report's tables, checked against wider "
+                 "documentation sets at the sampled versions. The counts apply the wider rules to the 15 "
+                 "packages in the third-party-endpoints table; a wider rule can only remove packages from "
+                 "that count. The telemetry table's count comes from code and is not affected."),
         "checked_on": RUN_DATE,
         "reviewer": "Lugano AI research worker (reran the pipeline; not an independent review)",
         "rules": {
-            "study_rule": "The host's registrable domain appears as a web address or quoted domain in the README file at the package root (README.md, readme.md, Readme.md, README.MD, README or readme.markdown) or in package.json homepage, description, author, repository or bugs; or the host contains the package scope.",
+            "study_rule": "The host's registrable domain appears as a web address or quoted domain in the README file at the package root (README.md, readme.md, Readme.md, README.MD, README or readme.markdown) or in package.json homepage, description, author, repository or bugs; or the host contains the package scope. A registrable domain appearing anywhere in the main README or those fields, including unquoted table cells, counts.",
             "wider_rule": "The study rule, plus every README file anywhere in the package in any language, every other Markdown or text document shipped for the user, and every package.json field. Instruction files bundled for the AI app (skills, agent prompts, AGENTS.md) are left out.",
             "wider_rule_with_bundled_instructions": "The wider rule, plus instruction files bundled for the AI app."
         },
-        "counts": {"study_rule": study_rule, "wider_rule": wider,
-                   "wider_rule_with_bundled_instructions": wider_with_inst},
+        "counts": {"study_rule": len(endpoints), "wider_rule": wider,
+                   "wider_rule_with_bundled_instructions": wider_inst},
         "analytics_or_telemetry_packages": len(review["telemetry"]),
         "packages": out,
     }

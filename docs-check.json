@@ -1,16 +1,16 @@
 {
- "what": "Each host the hand review kept for the report's tables, checked against wider documentation sets at the sampled versions. A wider rule can only remove packages from the count, so these are the only packages it can change.",
+ "what": "Each host the case-by-case review kept for the report's tables, checked against wider documentation sets at the sampled versions. The counts apply the wider rules to the 15 packages in the third-party-endpoints table; a wider rule can only remove packages from that count. The telemetry table's count comes from code and is not affected.",
  "checked_on": "2026-12-07",
  "reviewer": "Lugano AI research worker (reran the pipeline; not an independent review)",
  "rules": {
-  "study_rule": "The host's registrable domain appears as a web address or quoted domain in the README file at the package root (README.md, readme.md, Readme.md, README.MD, README or readme.markdown) or in package.json homepage, description, author, repository or bugs; or the host contains the package scope.",
+  "study_rule": "The host's registrable domain appears as a web address or quoted domain in the README file at the package root (README.md, readme.md, Readme.md, README.MD, README or readme.markdown) or in package.json homepage, description, author, repository or bugs; or the host contains the package scope. A registrable domain appearing anywhere in the main README or those fields, including unquoted table cells, counts.",
   "wider_rule": "The study rule, plus every README file anywhere in the package in any language, every other Markdown or text document shipped for the user, and every package.json field. Instruction files bundled for the AI app (skills, agent prompts, AGENTS.md) are left out.",
   "wider_rule_with_bundled_instructions": "The wider rule, plus instruction files bundled for the AI app."
  },
  "counts": {
   "study_rule": 15,
-  "wider_rule": 15,
-  "wider_rule_with_bundled_instructions": 14
+  "wider_rule": 13,
+  "wider_rule_with_bundled_instructions": 12
  },
  "analytics_or_telemetry_packages": 6,
  "packages": [
@@ -70,6 +70,33 @@
      "package_json_any_field": false
     },
     {
+     "host": "cloudflare-ipfs.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "datasets-server.huggingface.co",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "gateway.pinata.cloud",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
      "host": "html.duckduckgo.com",
      "main_readme": false,
      "main_readme_names_exact_host": false,
@@ -80,6 +107,15 @@
     },
     {
      "host": "huggingface.co",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "ipfs.io",
      "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
@@ -154,6 +190,24 @@
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
+    },
+    {
+     "host": "api.vercel.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "vercel.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
     }
    ]
   },
@@ -166,9 +220,63 @@
    "file_count": 110,
    "flagged_hosts": [
     {
+     "host": "graph.microsoft.us",
+     "main_readme": true,
+     "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "login.chinacloudapi.cn",
+     "main_readme": true,
+     "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
      "host": "login.microsoftonline.com",
      "main_readme": true,
      "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "login.microsoftonline.us",
+     "main_readme": true,
+     "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "microsoftgraph.chinacloudapi.cn",
+     "main_readme": true,
+     "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "portal.azure.cn",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "portal.azure.us",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
      "other_readmes": [],
      "other_user_docs": [],
      "bundled_ai_instructions": [],
@@ -220,6 +328,15 @@
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
+    },
+    {
+     "host": "xnalhwxchxhthlmzkhal.supabase.co",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
     }
    ]
   },
@@ -250,6 +367,15 @@
      ],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
+    },
+    {
+     "host": "hub-cloud.browserstack.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
     }
    ]
   },
@@ -263,6 +389,15 @@
    "flagged_hosts": [
     {
      "host": "api.cohere.ai",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "openrouter.ai",
      "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
@@ -299,6 +434,33 @@
      "package_json_any_field": false
     },
     {
+     "host": "api.supermemory.ai",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "api.telegram.org",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "openrouter.ai",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
      "host": "us.i.posthog.com",
      "main_readme": false,
      "main_readme_names_exact_host": false,
@@ -318,7 +480,52 @@
    "file_count": 16,
    "flagged_hosts": [
     {
+     "host": "mirrors.cloud.tencent.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "mirrors.nju.edu.cn",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "mirrors.ustc.edu.cn",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
      "host": "pypi.org",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "pypi.tuna.tsinghua.edu.cn",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "repo.huaweicloud.com",
      "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
@@ -437,6 +644,15 @@
    "flagged_hosts": [
     {
      "host": "data.jsdelivr.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "edge-net-dashboard-875130704813.us-central1.run.app",
      "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
