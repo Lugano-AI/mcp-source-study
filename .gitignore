@@ -3,3 +3,4 @@ pkgs/
 tarballs/
 __pycache__/
 *.log
+WORKER-REPORT.md
