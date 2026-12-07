@@ -1,12 +1,12 @@
 {
  "packages": 50,
- "downloads_last_month": 19646724,
- "third_party_not_in_readme": 8,
- "telemetry": 5,
- "telemetry_undisclosed": 2,
+ "downloads_last_month": 124205733,
+ "third_party_not_in_readme": 15,
+ "telemetry": 6,
+ "telemetry_undisclosed": 1,
  "telemetry_config_key_only": 1,
- "exec": 20,
- "home_dir": 16,
- "secret_env": 24,
- "no_readme": 2
+ "exec": 25,
+ "home_dir": 30,
+ "secret_env": 21,
+ "no_readme": 1
 }

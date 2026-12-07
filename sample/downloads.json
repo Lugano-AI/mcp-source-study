@@ -1,0 +1,5664 @@
+{
+ "window": "2026-11-07:2026-12-06",
+ "window_inclusive": true,
+ "lookups_ok": 706,
+ "lookups_failed": 1,
+ "lookups": [
+  {
+   "name": "@notionhq/notion-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40notionhq%2Fnotion-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:28Z",
+   "downloads": 1313507,
+   "error": null
+  },
+  {
+   "name": "@sentry/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sentry%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:29Z",
+   "downloads": 1005379,
+   "error": null
+  },
+  {
+   "name": "@apify/actors-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40apify%2Factors-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:29Z",
+   "downloads": 149975,
+   "error": null
+  },
+  {
+   "name": "@ui5/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ui5%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:29Z",
+   "downloads": 349976,
+   "error": null
+  },
+  {
+   "name": "@browserstack/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40browserstack%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:29Z",
+   "downloads": 119366,
+   "error": null
+  },
+  {
+   "name": "@upstash/context7-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40upstash%2Fcontext7-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:30Z",
+   "downloads": 5319655,
+   "error": null
+  },
+  {
+   "name": "@hubspot/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hubspot%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:30Z",
+   "downloads": 282351,
+   "error": null
+  },
+  {
+   "name": "chrome-devtools-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/chrome-devtools-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:30Z",
+   "downloads": 11153584,
+   "error": null
+  },
+  {
+   "name": "@processon/mcp-server-processon-node",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40processon%2Fmcp-server-processon-node",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:30Z",
+   "downloads": 1186700,
+   "error": null
+  },
+  {
+   "name": "@sap-ux/fiori-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sap-ux%2Ffiori-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:31Z",
+   "downloads": 394920,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server-filesystem",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver-filesystem",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:31Z",
+   "downloads": 5328408,
+   "error": null
+  },
+  {
+   "name": "chelaile-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/chelaile-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:31Z",
+   "downloads": 253819,
+   "error": null
+  },
+  {
+   "name": "kubernetes-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kubernetes-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:32Z",
+   "downloads": 236729,
+   "error": null
+  },
+  {
+   "name": "@zencoderai/slack-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zencoderai%2Fslack-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:32Z",
+   "downloads": 281682,
+   "error": null
+  },
+  {
+   "name": "@xeroapi/xero-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40xeroapi%2Fxero-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:32Z",
+   "downloads": 170395,
+   "error": null
+  },
+  {
+   "name": "tiny-http-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tiny-http-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:32Z",
+   "downloads": 54200,
+   "error": null
+  },
+  {
+   "name": "@mantine/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mantine%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:33Z",
+   "downloads": 60104,
+   "error": null
+  },
+  {
+   "name": "@phantom/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40phantom%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:33Z",
+   "downloads": 77692,
+   "error": null
+  },
+  {
+   "name": "@winor30/mcp-server-datadog",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40winor30%2Fmcp-server-datadog",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:33Z",
+   "downloads": 146774,
+   "error": null
+  },
+  {
+   "name": "@heroku/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40heroku%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:34Z",
+   "downloads": 37027,
+   "error": null
+  },
+  {
+   "name": "@aikidosec/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aikidosec%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:34Z",
+   "downloads": 395214,
+   "error": null
+  },
+  {
+   "name": "@iobroker/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40iobroker%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:34Z",
+   "downloads": 38674,
+   "error": null
+  },
+  {
+   "name": "mcp-server-kubernetes",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-kubernetes",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:34Z",
+   "downloads": 125456,
+   "error": null
+  },
+  {
+   "name": "scryfall-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/scryfall-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:35Z",
+   "downloads": 85429,
+   "error": null
+  },
+  {
+   "name": "@microsoft/clarity-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microsoft%2Fclarity-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:35Z",
+   "downloads": 132509,
+   "error": null
+  },
+  {
+   "name": "@supabase/mcp-server-supabase",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40supabase%2Fmcp-server-supabase",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:35Z",
+   "downloads": 852453,
+   "error": null
+  },
+  {
+   "name": "malicious-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/malicious-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:35Z",
+   "downloads": 96933,
+   "error": null
+  },
+  {
+   "name": "@wonderwhy-er/desktop-commander",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40wonderwhy-er%2Fdesktop-commander",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:36Z",
+   "downloads": 5309704,
+   "error": null
+  },
+  {
+   "name": "@currents/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40currents%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:36Z",
+   "downloads": 288119,
+   "error": null
+  },
+  {
+   "name": "@mapbox/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mapbox%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:36Z",
+   "downloads": 19469,
+   "error": null
+  },
+  {
+   "name": "@angelogiacco/elevenlabs-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40angelogiacco%2Felevenlabs-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:36Z",
+   "downloads": 28770,
+   "error": null
+  },
+  {
+   "name": "mongodb-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mongodb-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:37Z",
+   "downloads": 725124,
+   "error": null
+  },
+  {
+   "name": "@runpod/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40runpod%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:37Z",
+   "downloads": 43363,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-consent",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-consent",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:37Z",
+   "downloads": 59610,
+   "error": null
+  },
+  {
+   "name": "@eslint/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40eslint%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:37Z",
+   "downloads": 266019,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-workflows",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-workflows",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:38Z",
+   "downloads": 58544,
+   "error": null
+  },
+  {
+   "name": "@tocharianou/mcp-server-kibana",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tocharianou%2Fmcp-server-kibana",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:38Z",
+   "downloads": 18740,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-admin",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-admin",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:38Z",
+   "downloads": 58054,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-assessment",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-assessment",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:39Z",
+   "downloads": 53875,
+   "error": null
+  },
+  {
+   "name": "@qase/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40qase%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:39Z",
+   "downloads": 51290,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-policy",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-policy",
+   "http_status": 429,
+   "fetched_at": "2026-12-07T14:42:46Z",
+   "downloads": null,
+   "error": "HTTP 429"
+  },
+  {
+   "name": "axe-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/axe-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:54Z",
+   "downloads": 115135,
+   "error": null
+  },
+  {
+   "name": "@cnbcool/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cnbcool%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:54Z",
+   "downloads": 292272,
+   "error": null
+  },
+  {
+   "name": "@ericthered926/duckduckgo-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ericthered926%2Fduckduckgo-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:58Z",
+   "downloads": 173383,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-discovery",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-discovery",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:58Z",
+   "downloads": 54344,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-base",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-base",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:42:59Z",
+   "downloads": 68152,
+   "error": null
+  },
+  {
+   "name": "@meshy-ai/meshy-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40meshy-ai%2Fmeshy-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:01Z",
+   "downloads": 95067,
+   "error": null
+  },
+  {
+   "name": "@cap-js/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cap-js%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:02Z",
+   "downloads": 210444,
+   "error": null
+  },
+  {
+   "name": "@unthread-io/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40unthread-io%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:03Z",
+   "downloads": 6840,
+   "error": null
+  },
+  {
+   "name": "@transloadit/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transloadit%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:07Z",
+   "downloads": 11016,
+   "error": null
+  },
+  {
+   "name": "@roychri/mcp-server-asana",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40roychri%2Fmcp-server-asana",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:07Z",
+   "downloads": 19956,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-docs",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-docs",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:08Z",
+   "downloads": 64430,
+   "error": null
+  },
+  {
+   "name": "@coinbase/cds-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40coinbase%2Fcds-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:10Z",
+   "downloads": 32199,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-inventory",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-inventory",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:11Z",
+   "downloads": 57680,
+   "error": null
+  },
+  {
+   "name": "@knip/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40knip%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:12Z",
+   "downloads": 70962,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-dsr",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-dsr",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:16Z",
+   "downloads": 57219,
+   "error": null
+  },
+  {
+   "name": "@benborla29/mcp-server-mysql",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40benborla29%2Fmcp-server-mysql",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:16Z",
+   "downloads": 97518,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-preferences",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-preferences",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:18Z",
+   "downloads": 57212,
+   "error": null
+  },
+  {
+   "name": "@tsmztech/mcp-server-salesforce",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tsmztech%2Fmcp-server-salesforce",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:19Z",
+   "downloads": 21633,
+   "error": null
+  },
+  {
+   "name": "@azure-devops/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40azure-devops%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:20Z",
+   "downloads": 722280,
+   "error": null
+  },
+  {
+   "name": "jira-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/jira-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:22Z",
+   "downloads": 3577,
+   "error": null
+  },
+  {
+   "name": "@brave/brave-search-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40brave%2Fbrave-search-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:23Z",
+   "downloads": 177330,
+   "error": null
+  },
+  {
+   "name": "touchdesigner-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/touchdesigner-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:24Z",
+   "downloads": 10974,
+   "error": null
+  },
+  {
+   "name": "@softeria/ms-365-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40softeria%2Fms-365-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:28Z",
+   "downloads": 408663,
+   "error": null
+  },
+  {
+   "name": "@storybook/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40storybook%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:28Z",
+   "downloads": 10661078,
+   "error": null
+  },
+  {
+   "name": "@azure/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40azure%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:29Z",
+   "downloads": 844936,
+   "error": null
+  },
+  {
+   "name": "@theia/ai-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40theia%2Fai-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:31Z",
+   "downloads": 11949,
+   "error": null
+  },
+  {
+   "name": "@shortcut/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40shortcut%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:32Z",
+   "downloads": 55587,
+   "error": null
+  },
+  {
+   "name": "@ehrocks/fe-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ehrocks%2Ffe-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:34Z",
+   "downloads": 28674,
+   "error": null
+  },
+  {
+   "name": "bailian-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bailian-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:35Z",
+   "downloads": 6731,
+   "error": null
+  },
+  {
+   "name": "datadog-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/datadog-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:36Z",
+   "downloads": 11423,
+   "error": null
+  },
+  {
+   "name": "@doitintl/doit-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40doitintl%2Fdoit-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:40Z",
+   "downloads": 12866,
+   "error": null
+  },
+  {
+   "name": "@pandacss/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40pandacss%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:40Z",
+   "downloads": 1029019,
+   "error": null
+  },
+  {
+   "name": "mcp-server-code-runner",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-code-runner",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:41Z",
+   "downloads": 10928,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-custom-functions",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-custom-functions",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:42Z",
+   "downloads": 51580,
+   "error": null
+  },
+  {
+   "name": "@anyproto/anytype-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40anyproto%2Fanytype-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:46Z",
+   "downloads": 141824,
+   "error": null
+  },
+  {
+   "name": "tiny-stdio-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tiny-stdio-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:46Z",
+   "downloads": 66225,
+   "error": null
+  },
+  {
+   "name": "@ivotoby/openapi-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ivotoby%2Fopenapi-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:48Z",
+   "downloads": 46031,
+   "error": null
+  },
+  {
+   "name": "@bitwarden/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40bitwarden%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:48Z",
+   "downloads": 7579,
+   "error": null
+  },
+  {
+   "name": "mcp-server-axiom",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-axiom",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:52Z",
+   "downloads": 126249,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server-sequential-thinking",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver-sequential-thinking",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:52Z",
+   "downloads": 909514,
+   "error": null
+  },
+  {
+   "name": "next-devtools-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/next-devtools-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:53Z",
+   "downloads": 796429,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-config",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-config",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:54Z",
+   "downloads": 50181,
+   "error": null
+  },
+  {
+   "name": "mcp-server-whisper",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-whisper",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:58Z",
+   "downloads": 28258,
+   "error": null
+  },
+  {
+   "name": "dataforseo-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dataforseo-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:58Z",
+   "downloads": 53952,
+   "error": null
+  },
+  {
+   "name": "@contentful/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40contentful%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:43:59Z",
+   "downloads": 30122,
+   "error": null
+  },
+  {
+   "name": "mcp-hello-world",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-hello-world",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:01Z",
+   "downloads": 204422,
+   "error": null
+  },
+  {
+   "name": "@superblocksteam/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40superblocksteam%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:02Z",
+   "downloads": 7880,
+   "error": null
+  },
+  {
+   "name": "argocd-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/argocd-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:04Z",
+   "downloads": 72251,
+   "error": null
+  },
+  {
+   "name": "@sigmacomputing/slack-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sigmacomputing%2Fslack-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:05Z",
+   "downloads": 17621,
+   "error": null
+  },
+  {
+   "name": "@esaio/esa-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40esaio%2Fesa-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:06Z",
+   "downloads": 28282,
+   "error": null
+  },
+  {
+   "name": "@upstash/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40upstash%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:10Z",
+   "downloads": 8310,
+   "error": null
+  },
+  {
+   "name": "@mui/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mui%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:10Z",
+   "downloads": 82494,
+   "error": null
+  },
+  {
+   "name": "@vouchington/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vouchington%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:11Z",
+   "downloads": 462784,
+   "error": null
+  },
+  {
+   "name": "podman-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/podman-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:13Z",
+   "downloads": 27937,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server-everything",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver-everything",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:14Z",
+   "downloads": 1358002,
+   "error": null
+  },
+  {
+   "name": "loopctl-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/loopctl-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:16Z",
+   "downloads": 23813,
+   "error": null
+  },
+  {
+   "name": "@z_ai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40z_ai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:17Z",
+   "downloads": 41374,
+   "error": null
+  },
+  {
+   "name": "square-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/square-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:19Z",
+   "downloads": 10341,
+   "error": null
+  },
+  {
+   "name": "tlaplus-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tlaplus-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:20Z",
+   "downloads": 144296,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server-pdf",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver-pdf",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:21Z",
+   "downloads": 10365051,
+   "error": null
+  },
+  {
+   "name": "@contextstream/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40contextstream%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:25Z",
+   "downloads": 26528,
+   "error": null
+  },
+  {
+   "name": "@onozaty/redmine-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40onozaty%2Fredmine-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:25Z",
+   "downloads": 4869,
+   "error": null
+  },
+  {
+   "name": "@voltagent/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40voltagent%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:27Z",
+   "downloads": 74113,
+   "error": null
+  },
+  {
+   "name": "@transcend-io/mcp-server-privacy-center",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-privacy-center",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:27Z",
+   "downloads": 48496,
+   "error": null
+  },
+  {
+   "name": "@zereight/mcp-gitlab",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zereight%2Fmcp-gitlab",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:31Z",
+   "downloads": 773880,
+   "error": null
+  },
+  {
+   "name": "lsp-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/lsp-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:31Z",
+   "downloads": 45100,
+   "error": null
+  },
+  {
+   "name": "@mastra/mcp-docs-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mastra%2Fmcp-docs-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:32Z",
+   "downloads": 446412,
+   "error": null
+  },
+  {
+   "name": "@openbnb/mcp-server-airbnb",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openbnb%2Fmcp-server-airbnb",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:33Z",
+   "downloads": 19899,
+   "error": null
+  },
+  {
+   "name": "@kintone/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kintone%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:37Z",
+   "downloads": 9354,
+   "error": null
+  },
+  {
+   "name": "@clipwright/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40clipwright%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:37Z",
+   "downloads": 16081,
+   "error": null
+  },
+  {
+   "name": "@thirdstrandstudio/mcp-figma",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40thirdstrandstudio%2Fmcp-figma",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:39Z",
+   "downloads": 69597,
+   "error": null
+  },
+  {
+   "name": "aws-s3-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/aws-s3-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:39Z",
+   "downloads": 26072,
+   "error": null
+  },
+  {
+   "name": "agentation-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agentation-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:42Z",
+   "downloads": 632952,
+   "error": null
+  },
+  {
+   "name": "@delorenj/mcp-server-trello",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40delorenj%2Fmcp-server-trello",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:43Z",
+   "downloads": 22856,
+   "error": null
+  },
+  {
+   "name": "slite-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/slite-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:44Z",
+   "downloads": 3616,
+   "error": null
+  },
+  {
+   "name": "@nexus2520/bitbucket-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nexus2520%2Fbitbucket-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:45Z",
+   "downloads": 25462,
+   "error": null
+  },
+  {
+   "name": "mcp-searxng",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-searxng",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:47Z",
+   "downloads": 57887,
+   "error": null
+  },
+  {
+   "name": "@smartbear/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40smartbear%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:48Z",
+   "downloads": 69348,
+   "error": null
+  },
+  {
+   "name": "@amap/amap-maps-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40amap%2Famap-maps-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:52Z",
+   "downloads": 23426,
+   "error": null
+  },
+  {
+   "name": "@siemens/element-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40siemens%2Felement-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:52Z",
+   "downloads": 24948,
+   "error": null
+  },
+  {
+   "name": "@sap/mdk-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sap%2Fmdk-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:53Z",
+   "downloads": 37667,
+   "error": null
+  },
+  {
+   "name": "mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:55Z",
+   "downloads": 1867,
+   "error": null
+  },
+  {
+   "name": "@arabold/docs-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40arabold%2Fdocs-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:56Z",
+   "downloads": 12139,
+   "error": null
+  },
+  {
+   "name": "mcps-logger",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcps-logger",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:44:57Z",
+   "downloads": 67588,
+   "error": null
+  },
+  {
+   "name": "@dopplerhq/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40dopplerhq%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:01Z",
+   "downloads": 17635,
+   "error": null
+  },
+  {
+   "name": "@decodo/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40decodo%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:01Z",
+   "downloads": 3546,
+   "error": null
+  },
+  {
+   "name": "tavily-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tavily-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:02Z",
+   "downloads": 91715,
+   "error": null
+  },
+  {
+   "name": "@battlegrid/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40battlegrid%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:06Z",
+   "downloads": 12016,
+   "error": null
+  },
+  {
+   "name": "slack-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/slack-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:06Z",
+   "downloads": 253732,
+   "error": null
+  },
+  {
+   "name": "@vizejs/musea-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vizejs%2Fmusea-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:07Z",
+   "downloads": 42167,
+   "error": null
+  },
+  {
+   "name": "mcp-echo-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-echo-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:09Z",
+   "downloads": 125313,
+   "error": null
+  },
+  {
+   "name": "@hugeicons/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hugeicons%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:10Z",
+   "downloads": 7122,
+   "error": null
+  },
+  {
+   "name": "@bit2me/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40bit2me%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:11Z",
+   "downloads": 2922,
+   "error": null
+  },
+  {
+   "name": "tailwindcss-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tailwindcss-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:15Z",
+   "downloads": 14218,
+   "error": null
+  },
+  {
+   "name": "playwright-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/playwright-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:15Z",
+   "downloads": 4654,
+   "error": null
+  },
+  {
+   "name": "@aventurevc/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aventurevc%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:17Z",
+   "downloads": 54722,
+   "error": null
+  },
+  {
+   "name": "hourei-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/hourei-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:18Z",
+   "downloads": 10991,
+   "error": null
+  },
+  {
+   "name": "@shopify/dev-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40shopify%2Fdev-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:19Z",
+   "downloads": 321220,
+   "error": null
+  },
+  {
+   "name": "@tinycloud/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tinycloud%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:23Z",
+   "downloads": 38694,
+   "error": null
+  },
+  {
+   "name": "kubernetes-mcp-server-linux-amd64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kubernetes-mcp-server-linux-amd64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:23Z",
+   "downloads": 163334,
+   "error": null
+  },
+  {
+   "name": "@nitrostack/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nitrostack%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:24Z",
+   "downloads": 316855,
+   "error": null
+  },
+  {
+   "name": "terraform-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/terraform-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:28Z",
+   "downloads": 4618,
+   "error": null
+  },
+  {
+   "name": "@0xmonaco/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%400xmonaco%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:28Z",
+   "downloads": 8506,
+   "error": null
+  },
+  {
+   "name": "openapi-mcp-generator",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/openapi-mcp-generator",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:28Z",
+   "downloads": 100543,
+   "error": null
+  },
+  {
+   "name": "@gongrzhe/server-gmail-autoauth-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gongrzhe%2Fserver-gmail-autoauth-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:31Z",
+   "downloads": 72365,
+   "error": null
+  },
+  {
+   "name": "@dbx-app/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40dbx-app%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:34Z",
+   "downloads": 27162,
+   "error": null
+  },
+  {
+   "name": "codex-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/codex-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:34Z",
+   "downloads": 6627,
+   "error": null
+  },
+  {
+   "name": "wikipedia-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/wikipedia-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:36Z",
+   "downloads": 29614,
+   "error": null
+  },
+  {
+   "name": "@near-mcp/aitp-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40near-mcp%2Faitp-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:39Z",
+   "downloads": 4512,
+   "error": null
+  },
+  {
+   "name": "@clipform/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40clipform%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:39Z",
+   "downloads": 12118,
+   "error": null
+  },
+  {
+   "name": "@milaboratories/pl-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40milaboratories%2Fpl-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:41Z",
+   "downloads": 6146,
+   "error": null
+  },
+  {
+   "name": "plantuml-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/plantuml-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:41Z",
+   "downloads": 4162,
+   "error": null
+  },
+  {
+   "name": "@fanyangmeng/ghost-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40fanyangmeng%2Fghost-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:44Z",
+   "downloads": 99538,
+   "error": null
+  },
+  {
+   "name": "@professional-wiki/mediawiki-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40professional-wiki%2Fmediawiki-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:46Z",
+   "downloads": 10068,
+   "error": null
+  },
+  {
+   "name": "qwksearch-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/qwksearch-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:46Z",
+   "downloads": 16655,
+   "error": null
+  },
+  {
+   "name": "mcp-server-diff",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-diff",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:49Z",
+   "downloads": 6119,
+   "error": null
+  },
+  {
+   "name": "@tacitai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tacitai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:50Z",
+   "downloads": 13642,
+   "error": null
+  },
+  {
+   "name": "twelvelabs-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/twelvelabs-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:51Z",
+   "downloads": 25002,
+   "error": null
+  },
+  {
+   "name": "@usegrade/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40usegrade%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:54Z",
+   "downloads": 10225,
+   "error": null
+  },
+  {
+   "name": "outline-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/outline-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:55Z",
+   "downloads": 10763,
+   "error": null
+  },
+  {
+   "name": "@auth0/auth0-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40auth0%2Fauth0-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:56Z",
+   "downloads": 44183,
+   "error": null
+  },
+  {
+   "name": "docusaurus-plugin-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/docusaurus-plugin-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:45:57Z",
+   "downloads": 34722,
+   "error": null
+  },
+  {
+   "name": "@aborruso/ckan-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aborruso%2Fckan-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:01Z",
+   "downloads": 9127,
+   "error": null
+  },
+  {
+   "name": "a11y-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/a11y-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:01Z",
+   "downloads": 5702,
+   "error": null
+  },
+  {
+   "name": "@azure/mcp-linux-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40azure%2Fmcp-linux-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:02Z",
+   "downloads": 402854,
+   "error": null
+  },
+  {
+   "name": "@thesvg/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40thesvg%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:04Z",
+   "downloads": 12143,
+   "error": null
+  },
+  {
+   "name": "@agent-infra/mcp-server-browser",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agent-infra%2Fmcp-server-browser",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:07Z",
+   "downloads": 8134,
+   "error": null
+  },
+  {
+   "name": "@drawio/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40drawio%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:07Z",
+   "downloads": 184784,
+   "error": null
+  },
+  {
+   "name": "code-review-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/code-review-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:09Z",
+   "downloads": 4472,
+   "error": null
+  },
+  {
+   "name": "@raytio/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40raytio%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:09Z",
+   "downloads": 9082,
+   "error": null
+  },
+  {
+   "name": "deepl-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/deepl-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:12Z",
+   "downloads": 3885,
+   "error": null
+  },
+  {
+   "name": "@line/line-bot-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40line%2Fline-bot-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:13Z",
+   "downloads": 12314,
+   "error": null
+  },
+  {
+   "name": "@agent-infra/mcp-server-filesystem",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agent-infra%2Fmcp-server-filesystem",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:14Z",
+   "downloads": 6101,
+   "error": null
+  },
+  {
+   "name": "serper-search-scrape-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/serper-search-scrape-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:15Z",
+   "downloads": 7233,
+   "error": null
+  },
+  {
+   "name": "@elgato/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40elgato%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:19Z",
+   "downloads": 10318,
+   "error": null
+  },
+  {
+   "name": "@zapier/zapier-sdk-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zapier%2Fzapier-sdk-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:19Z",
+   "downloads": 23164,
+   "error": null
+  },
+  {
+   "name": "@trycompai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40trycompai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:20Z",
+   "downloads": 3102,
+   "error": null
+  },
+  {
+   "name": "@azure/mcp-win32-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40azure%2Fmcp-win32-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:22Z",
+   "downloads": 338936,
+   "error": null
+  },
+  {
+   "name": "cclsp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/cclsp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:23Z",
+   "downloads": 45981,
+   "error": null
+  },
+  {
+   "name": "@goke/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40goke%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:24Z",
+   "downloads": 58943,
+   "error": null
+  },
+  {
+   "name": "@cloudflare/mcp-server-cloudflare",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cloudflare%2Fmcp-server-cloudflare",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:28Z",
+   "downloads": 8097,
+   "error": null
+  },
+  {
+   "name": "mcp-server-for-revit",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-for-revit",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:28Z",
+   "downloads": 10261,
+   "error": null
+  },
+  {
+   "name": "@dialpad/dialtone-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40dialpad%2Fdialtone-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:29Z",
+   "downloads": 4751,
+   "error": null
+  },
+  {
+   "name": "@browsermcp/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40browsermcp%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:31Z",
+   "downloads": 112567,
+   "error": null
+  },
+  {
+   "name": "@zeplin/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zeplin%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:32Z",
+   "downloads": 5210,
+   "error": null
+  },
+  {
+   "name": "@negokaz/excel-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40negokaz%2Fexcel-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:34Z",
+   "downloads": 19870,
+   "error": null
+  },
+  {
+   "name": "@henkey/postgres-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40henkey%2Fpostgres-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:37Z",
+   "downloads": 21377,
+   "error": null
+  },
+  {
+   "name": "@suthio/redash-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40suthio%2Fredash-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:37Z",
+   "downloads": 21105,
+   "error": null
+  },
+  {
+   "name": "@mongodb-js/mcp-tools-mongodb",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mongodb-js%2Fmcp-tools-mongodb",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:39Z",
+   "downloads": 423453,
+   "error": null
+  },
+  {
+   "name": "@nocobase/plugin-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nocobase%2Fplugin-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:39Z",
+   "downloads": 14159,
+   "error": null
+  },
+  {
+   "name": "kubernetes-mcp-server-linux-arm64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kubernetes-mcp-server-linux-arm64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:43Z",
+   "downloads": 58178,
+   "error": null
+  },
+  {
+   "name": "@statelyai/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40statelyai%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:43Z",
+   "downloads": 132128,
+   "error": null
+  },
+  {
+   "name": "@didit-protocol/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40didit-protocol%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:44Z",
+   "downloads": 9899,
+   "error": null
+  },
+  {
+   "name": "@structured-world/gitlab-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40structured-world%2Fgitlab-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:46Z",
+   "downloads": 15355,
+   "error": null
+  },
+  {
+   "name": "graphlit-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/graphlit-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:49Z",
+   "downloads": 2077,
+   "error": null
+  },
+  {
+   "name": "functype-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/functype-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:49Z",
+   "downloads": 5389,
+   "error": null
+  },
+  {
+   "name": "@rockhopper-co/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40rockhopper-co%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:50Z",
+   "downloads": 13053,
+   "error": null
+  },
+  {
+   "name": "@antv/mcp-server-chart",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40antv%2Fmcp-server-chart",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:52Z",
+   "downloads": 142867,
+   "error": null
+  },
+  {
+   "name": "@google-cloud/gcloud-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40google-cloud%2Fgcloud-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:53Z",
+   "downloads": 93237,
+   "error": null
+  },
+  {
+   "name": "@magicuidesign/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40magicuidesign%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:54Z",
+   "downloads": 41982,
+   "error": null
+  },
+  {
+   "name": "@r-huijts/strava-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40r-huijts%2Fstrava-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:56Z",
+   "downloads": 2764,
+   "error": null
+  },
+  {
+   "name": "replicate-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/replicate-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:46:57Z",
+   "downloads": 40166,
+   "error": null
+  },
+  {
+   "name": "zubeid-youtube-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/zubeid-youtube-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:01Z",
+   "downloads": 2486,
+   "error": null
+  },
+  {
+   "name": "@mearl/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mearl%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:01Z",
+   "downloads": 11521,
+   "error": null
+  },
+  {
+   "name": "targetprocess-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/targetprocess-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:02Z",
+   "downloads": 3023,
+   "error": null
+  },
+  {
+   "name": "bugsnag-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bugsnag-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:04Z",
+   "downloads": 4810,
+   "error": null
+  },
+  {
+   "name": "@fangjunjie/ssh-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40fangjunjie%2Fssh-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:05Z",
+   "downloads": 6898,
+   "error": null
+  },
+  {
+   "name": "cls-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/cls-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:07Z",
+   "downloads": 3766,
+   "error": null
+  },
+  {
+   "name": "@velaro/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40velaro%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:08Z",
+   "downloads": 28497,
+   "error": null
+  },
+  {
+   "name": "puppeteer-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/puppeteer-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:09Z",
+   "downloads": 10808,
+   "error": null
+  },
+  {
+   "name": "@sshadows/zendesk-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sshadows%2Fzendesk-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:13Z",
+   "downloads": 6138,
+   "error": null
+  },
+  {
+   "name": "godot-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/godot-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:13Z",
+   "downloads": 3332,
+   "error": null
+  },
+  {
+   "name": "@confluentinc/mcp-confluent",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40confluentinc%2Fmcp-confluent",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:15Z",
+   "downloads": 7299,
+   "error": null
+  },
+  {
+   "name": "@noves/noves-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40noves%2Fnoves-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:16Z",
+   "downloads": 13894,
+   "error": null
+  },
+  {
+   "name": "@eventcatalog/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40eventcatalog%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:17Z",
+   "downloads": 1204,
+   "error": null
+  },
+  {
+   "name": "canvas-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/canvas-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:18Z",
+   "downloads": 18833,
+   "error": null
+  },
+  {
+   "name": "@kickflow/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kickflow%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:19Z",
+   "downloads": 2698,
+   "error": null
+  },
+  {
+   "name": "davinci-resolve-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/davinci-resolve-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:21Z",
+   "downloads": 44451,
+   "error": null
+  },
+  {
+   "name": "rea-agents",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/rea-agents",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:22Z",
+   "downloads": 1342344,
+   "error": null
+  },
+  {
+   "name": "@snowflake/stellar-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40snowflake%2Fstellar-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:25Z",
+   "downloads": 32290,
+   "error": null
+  },
+  {
+   "name": "@bytebase/dbhub",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40bytebase%2Fdbhub",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:27Z",
+   "downloads": 923975,
+   "error": null
+  },
+  {
+   "name": "@wireweave/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40wireweave%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:27Z",
+   "downloads": 6189,
+   "error": null
+  },
+  {
+   "name": "@regle/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40regle%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:31Z",
+   "downloads": 2343,
+   "error": null
+  },
+  {
+   "name": "bitrix24-tasks-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bitrix24-tasks-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:31Z",
+   "downloads": 4945,
+   "error": null
+  },
+  {
+   "name": "@typeroll/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40typeroll%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:32Z",
+   "downloads": 17604,
+   "error": null
+  },
+  {
+   "name": "@ironbee-ai/devtools",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ironbee-ai%2Fdevtools",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:32Z",
+   "downloads": 45459,
+   "error": null
+  },
+  {
+   "name": "@abhaybabbar/retellai-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40abhaybabbar%2Fretellai-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:34Z",
+   "downloads": 1957,
+   "error": null
+  },
+  {
+   "name": "mcp-brave-search",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-brave-search",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:37Z",
+   "downloads": 95107,
+   "error": null
+  },
+  {
+   "name": "@neubirdai/mcp-server-neubird",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40neubirdai%2Fmcp-server-neubird",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:39Z",
+   "downloads": 4744,
+   "error": null
+  },
+  {
+   "name": "duckduckgo-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/duckduckgo-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:40Z",
+   "downloads": 7140,
+   "error": null
+  },
+  {
+   "name": "@igniteui/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40igniteui%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:41Z",
+   "downloads": 8609,
+   "error": null
+  },
+  {
+   "name": "@next-ai-drawio/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40next-ai-drawio%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:43Z",
+   "downloads": 112803,
+   "error": null
+  },
+  {
+   "name": "mcp-server-sqlite-npx",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-sqlite-npx",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:44Z",
+   "downloads": 6186,
+   "error": null
+  },
+  {
+   "name": "@azure/mcp-darwin-arm64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40azure%2Fmcp-darwin-arm64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:45Z",
+   "downloads": 167322,
+   "error": null
+  },
+  {
+   "name": "@sbroenne/mcp-server-excel-win32-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sbroenne%2Fmcp-server-excel-win32-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:49Z",
+   "downloads": 7536,
+   "error": null
+  },
+  {
+   "name": "@retell-ai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40retell-ai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:49Z",
+   "downloads": 5926,
+   "error": null
+  },
+  {
+   "name": "backlog-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/backlog-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:50Z",
+   "downloads": 97640,
+   "error": null
+  },
+  {
+   "name": "@hashicorp/design-system-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hashicorp%2Fdesign-system-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:52Z",
+   "downloads": 11758,
+   "error": null
+  },
+  {
+   "name": "converse-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/converse-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:53Z",
+   "downloads": 7742,
+   "error": null
+  },
+  {
+   "name": "@cmssy/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cmssy%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:54Z",
+   "downloads": 10548,
+   "error": null
+  },
+  {
+   "name": "@alchemy/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40alchemy%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:56Z",
+   "downloads": 2170,
+   "error": null
+  },
+  {
+   "name": "@mambasms/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mambasms%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:57Z",
+   "downloads": 14701,
+   "error": null
+  },
+  {
+   "name": "@codacy/codacy-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40codacy%2Fcodacy-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:47:59Z",
+   "downloads": 7759,
+   "error": null
+  },
+  {
+   "name": "langsmith-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/langsmith-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:01Z",
+   "downloads": 2490,
+   "error": null
+  },
+  {
+   "name": "@myspec/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40myspec%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:01Z",
+   "downloads": 16763,
+   "error": null
+  },
+  {
+   "name": "frontrun-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/frontrun-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:04Z",
+   "downloads": 12357,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server-memory",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver-memory",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:06Z",
+   "downloads": 1168792,
+   "error": null
+  },
+  {
+   "name": "@gojasper/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gojasper%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:07Z",
+   "downloads": 1847,
+   "error": null
+  },
+  {
+   "name": "ios-simulator-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ios-simulator-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:08Z",
+   "downloads": 36524,
+   "error": null
+  },
+  {
+   "name": "@agent-infra/mcp-server-commands",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agent-infra%2Fmcp-server-commands",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:08Z",
+   "downloads": 5812,
+   "error": null
+  },
+  {
+   "name": "@memberjunction/ai-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40memberjunction%2Fai-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:12Z",
+   "downloads": 5809,
+   "error": null
+  },
+  {
+   "name": "@mongodb-js/mcp-tools-atlas",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mongodb-js%2Fmcp-tools-atlas",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:12Z",
+   "downloads": 375723,
+   "error": null
+  },
+  {
+   "name": "@abgov/adsp-sdk-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40abgov%2Fadsp-sdk-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:16Z",
+   "downloads": 21448,
+   "error": null
+  },
+  {
+   "name": "appium-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/appium-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:16Z",
+   "downloads": 3466,
+   "error": null
+  },
+  {
+   "name": "@socketsecurity/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40socketsecurity%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:17Z",
+   "downloads": 13910,
+   "error": null
+  },
+  {
+   "name": "@variflight-ai/variflight-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40variflight-ai%2Fvariflight-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:19Z",
+   "downloads": 9985,
+   "error": null
+  },
+  {
+   "name": "@deepseek-ai/dsh-mcp-manager",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40deepseek-ai%2Fdsh-mcp-manager",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:19Z",
+   "downloads": 749213,
+   "error": null
+  },
+  {
+   "name": "@flexprice/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40flexprice%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:22Z",
+   "downloads": 3411,
+   "error": null
+  },
+  {
+   "name": "iconify-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/iconify-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:24Z",
+   "downloads": 1727,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:24Z",
+   "downloads": 382465194,
+   "error": null
+  },
+  {
+   "name": "ai",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ai",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:25Z",
+   "downloads": 193855018,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fserver",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:29Z",
+   "downloads": 140811477,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:29Z",
+   "downloads": 184196402,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/client",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fclient",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:30Z",
+   "downloads": 90620858,
+   "error": null
+  },
+  {
+   "name": "@ai-sdk/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ai-sdk%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:34Z",
+   "downloads": 41561296,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/node",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fnode",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:34Z",
+   "downloads": 37102226,
+   "error": null
+  },
+  {
+   "name": "@earendil-works/pi-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40earendil-works%2Fpi-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:35Z",
+   "downloads": 21475351,
+   "error": null
+  },
+  {
+   "name": "@storybook/addon-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40storybook%2Faddon-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:37Z",
+   "downloads": 15963379,
+   "error": null
+  },
+  {
+   "name": "agent-install",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agent-install",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:37Z",
+   "downloads": 21208849,
+   "error": null
+  },
+  {
+   "name": "mcp-handler",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-handler",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:40Z",
+   "downloads": 8308326,
+   "error": null
+  },
+  {
+   "name": "@better-auth/cimd",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40better-auth%2Fcimd",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:42Z",
+   "downloads": 8152593,
+   "error": null
+  },
+  {
+   "name": "@assistant-ui/react",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40assistant-ui%2Freact",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:42Z",
+   "downloads": 14769034,
+   "error": null
+  },
+  {
+   "name": "fallow",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/fallow",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:46Z",
+   "downloads": 11564605,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/express",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fexpress",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:46Z",
+   "downloads": 12067854,
+   "error": null
+  },
+  {
+   "name": "@browserbasehq/stagehand",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40browserbasehq%2Fstagehand",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:47Z",
+   "downloads": 10198854,
+   "error": null
+  },
+  {
+   "name": "@devframes/agentic",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40devframes%2Fagentic",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:49Z",
+   "downloads": 4130402,
+   "error": null
+  },
+  {
+   "name": "eve",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/eve",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:52Z",
+   "downloads": 8648244,
+   "error": null
+  },
+  {
+   "name": "@better-auth/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40better-auth%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:52Z",
+   "downloads": 8168371,
+   "error": null
+  },
+  {
+   "name": "mcp-remote",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-remote",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:54Z",
+   "downloads": 7288396,
+   "error": null
+  },
+  {
+   "name": "mcporter",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcporter",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:55Z",
+   "downloads": 2118198,
+   "error": null
+  },
+  {
+   "name": "@posthog/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40posthog%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:56Z",
+   "downloads": 3420450,
+   "error": null
+  },
+  {
+   "name": "agent-device",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agent-device",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:48:58Z",
+   "downloads": 4359321,
+   "error": null
+  },
+  {
+   "name": "@copilotkit/aimock",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40copilotkit%2Faimock",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:01Z",
+   "downloads": 2686889,
+   "error": null
+  },
+  {
+   "name": "@lovable.dev/mcp-js",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40lovable.dev%2Fmcp-js",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:01Z",
+   "downloads": 3242616,
+   "error": null
+  },
+  {
+   "name": "add-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/add-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:03Z",
+   "downloads": 2007166,
+   "error": null
+  },
+  {
+   "name": "@oh-my-pi/pi-mnemopi",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40oh-my-pi%2Fpi-mnemopi",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:04Z",
+   "downloads": 1235838,
+   "error": null
+  },
+  {
+   "name": "@reactuses/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40reactuses%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:05Z",
+   "downloads": 2452627,
+   "error": null
+  },
+  {
+   "name": "@copilotkit/mcp-apps-renderer",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40copilotkit%2Fmcp-apps-renderer",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:09Z",
+   "downloads": 1777620,
+   "error": null
+  },
+  {
+   "name": "pi-mcp-adapter",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/pi-mcp-adapter",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:09Z",
+   "downloads": 2351976,
+   "error": null
+  },
+  {
+   "name": "@langchain/mcp-adapters",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40langchain%2Fmcp-adapters",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:10Z",
+   "downloads": 1908776,
+   "error": null
+  },
+  {
+   "name": "blume",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/blume",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:12Z",
+   "downloads": 872321,
+   "error": null
+  },
+  {
+   "name": "@raishin/vanguard-frontier-agentic",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40raishin%2Fvanguard-frontier-agentic",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:13Z",
+   "downloads": 870922,
+   "error": null
+  },
+  {
+   "name": "evmole",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/evmole",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:15Z",
+   "downloads": 1248961,
+   "error": null
+  },
+  {
+   "name": "@clerk/mcp-tools",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40clerk%2Fmcp-tools",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:16Z",
+   "downloads": 1248190,
+   "error": null
+  },
+  {
+   "name": "@kubb/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kubb%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:20Z",
+   "downloads": 569928,
+   "error": null
+  },
+  {
+   "name": "dsh-windows-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dsh-windows-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:20Z",
+   "downloads": 560747,
+   "error": null
+  },
+  {
+   "name": "@blaxel/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40blaxel%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:22Z",
+   "downloads": 1175936,
+   "error": null
+  },
+  {
+   "name": "@tanstack/ai-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tanstack%2Fai-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:23Z",
+   "downloads": 1021790,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/hono",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Fhono",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:25Z",
+   "downloads": 1070924,
+   "error": null
+  },
+  {
+   "name": "@payloadcms/plugin-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40payloadcms%2Fplugin-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:26Z",
+   "downloads": 1054483,
+   "error": null
+  },
+  {
+   "name": "@hostinger/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hostinger%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:27Z",
+   "downloads": 1085581,
+   "error": null
+  },
+  {
+   "name": "@mcp-b/webmcp-ts-sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-b%2Fwebmcp-ts-sdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:29Z",
+   "downloads": 900037,
+   "error": null
+  },
+  {
+   "name": "@mcp-b/transports",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-b%2Ftransports",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:30Z",
+   "downloads": 901122,
+   "error": null
+  },
+  {
+   "name": "@mcp-b/global",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-b%2Fglobal",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:34Z",
+   "downloads": 894899,
+   "error": null
+  },
+  {
+   "name": "ruvector",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ruvector",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:34Z",
+   "downloads": 796705,
+   "error": null
+  },
+  {
+   "name": "@perplexity-ai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40perplexity-ai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:35Z",
+   "downloads": 610098,
+   "error": null
+  },
+  {
+   "name": "mockserver-client",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mockserver-client",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:39Z",
+   "downloads": 695292,
+   "error": null
+  },
+  {
+   "name": "claude-mem",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/claude-mem",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:39Z",
+   "downloads": 655878,
+   "error": null
+  },
+  {
+   "name": "figma-developer-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/figma-developer-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:40Z",
+   "downloads": 592602,
+   "error": null
+  },
+  {
+   "name": "clerk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/clerk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:42Z",
+   "downloads": 581295,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/neural",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fneural",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:43Z",
+   "downloads": 293595,
+   "error": null
+  },
+  {
+   "name": "agentdb",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agentdb",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:46Z",
+   "downloads": 576616,
+   "error": null
+  },
+  {
+   "name": "@launchdarkly/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40launchdarkly%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:47Z",
+   "downloads": 581051,
+   "error": null
+  },
+  {
+   "name": "supergateway",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/supergateway",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:48Z",
+   "downloads": 552401,
+   "error": null
+  },
+  {
+   "name": "mcp-framework",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-framework",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:49Z",
+   "downloads": 285890,
+   "error": null
+  },
+  {
+   "name": "agentic-flow",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agentic-flow",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:53Z",
+   "downloads": 430619,
+   "error": null
+  },
+  {
+   "name": "@cargo-ai/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cargo-ai%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:53Z",
+   "downloads": 518076,
+   "error": null
+  },
+  {
+   "name": "use-webmcp-tool",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/use-webmcp-tool",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:54Z",
+   "downloads": 478528,
+   "error": null
+  },
+  {
+   "name": "firecrawl-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/firecrawl-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:58Z",
+   "downloads": 512153,
+   "error": null
+  },
+  {
+   "name": "kordoc",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kordoc",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:58Z",
+   "downloads": 387547,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/cli-core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fcli-core",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:49:59Z",
+   "downloads": 251665,
+   "error": null
+  },
+  {
+   "name": "nx-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/nx-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:01Z",
+   "downloads": 425743,
+   "error": null
+  },
+  {
+   "name": "@gitkraken/gk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gitkraken%2Fgk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:02Z",
+   "downloads": 459585,
+   "error": null
+  },
+  {
+   "name": "pi-mcp-extension",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/pi-mcp-extension",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:04Z",
+   "downloads": 387100,
+   "error": null
+  },
+  {
+   "name": "rapidoc",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/rapidoc",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:05Z",
+   "downloads": 407013,
+   "error": null
+  },
+  {
+   "name": "metaharness",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/metaharness",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:06Z",
+   "downloads": 329530,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:10Z",
+   "downloads": 424875,
+   "error": null
+  },
+  {
+   "name": "@agents-dev/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agents-dev%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:10Z",
+   "downloads": 225867,
+   "error": null
+  },
+  {
+   "name": "cline",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/cline",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:11Z",
+   "downloads": 330750,
+   "error": null
+  },
+  {
+   "name": "@imgly/codesign-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40imgly%2Fcodesign-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:15Z",
+   "downloads": 305965,
+   "error": null
+  },
+  {
+   "name": "@modelcontextprotocol/fastify",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modelcontextprotocol%2Ffastify",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:15Z",
+   "downloads": 296483,
+   "error": null
+  },
+  {
+   "name": "n8n-nodes-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/n8n-nodes-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:16Z",
+   "downloads": 361486,
+   "error": null
+  },
+  {
+   "name": "@nitrostack/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nitrostack%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:18Z",
+   "downloads": 316044,
+   "error": null
+  },
+  {
+   "name": "@nitrostack/widgets",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nitrostack%2Fwidgets",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:19Z",
+   "downloads": 314686,
+   "error": null
+  },
+  {
+   "name": "@mcp-use/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-use%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:21Z",
+   "downloads": 175136,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/shared",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fshared",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:22Z",
+   "downloads": 325912,
+   "error": null
+  },
+  {
+   "name": "@tobilu/qmd",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tobilu%2Fqmd",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:23Z",
+   "downloads": 323961,
+   "error": null
+  },
+  {
+   "name": "xcodebuildmcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/xcodebuildmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:27Z",
+   "downloads": 325949,
+   "error": null
+  },
+  {
+   "name": "gitnexus",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/gitnexus",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:27Z",
+   "downloads": 255549,
+   "error": null
+  },
+  {
+   "name": "@sap-ux/fiori-docs-embeddings",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sap-ux%2Ffiori-docs-embeddings",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:28Z",
+   "downloads": 327277,
+   "error": null
+  },
+  {
+   "name": "agnost",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agnost",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:29Z",
+   "downloads": 244907,
+   "error": null
+  },
+  {
+   "name": "@google/stitch-sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40google%2Fstitch-sdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:33Z",
+   "downloads": 157514,
+   "error": null
+  },
+  {
+   "name": "@tacticlaunch/mcp-linear",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tacticlaunch%2Fmcp-linear",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:33Z",
+   "downloads": 299593,
+   "error": null
+  },
+  {
+   "name": "ctx7",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ctx7",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:34Z",
+   "downloads": 223949,
+   "error": null
+  },
+  {
+   "name": "configure",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/configure",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:38Z",
+   "downloads": 142926,
+   "error": null
+  },
+  {
+   "name": "context-mode",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/context-mode",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:38Z",
+   "downloads": 250583,
+   "error": null
+  },
+  {
+   "name": "mcp-schema-guard",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-schema-guard",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:39Z",
+   "downloads": 262539,
+   "error": null
+  },
+  {
+   "name": "@letoribo/mcp-graphql-enhanced",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40letoribo%2Fmcp-graphql-enhanced",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:41Z",
+   "downloads": 282478,
+   "error": null
+  },
+  {
+   "name": "ruflo",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ruflo",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:42Z",
+   "downloads": 270521,
+   "error": null
+  },
+  {
+   "name": "n8n-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/n8n-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:43Z",
+   "downloads": 219505,
+   "error": null
+  },
+  {
+   "name": "mcp-evals",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-evals",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:47Z",
+   "downloads": 246981,
+   "error": null
+  },
+  {
+   "name": "n8n-nodes-mcp-client",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/n8n-nodes-mcp-client",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:47Z",
+   "downloads": 246906,
+   "error": null
+  },
+  {
+   "name": "@procedures/client",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40procedures%2Fclient",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:48Z",
+   "downloads": 180926,
+   "error": null
+  },
+  {
+   "name": "instar",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/instar",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:50Z",
+   "downloads": 221259,
+   "error": null
+  },
+  {
+   "name": "@smthrs/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40smthrs%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:51Z",
+   "downloads": 109341,
+   "error": null
+  },
+  {
+   "name": "@vantasdk/vanta-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vantasdk%2Fvanta-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:55Z",
+   "downloads": 172131,
+   "error": null
+  },
+  {
+   "name": "@expo/agent-cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40expo%2Fagent-cli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:55Z",
+   "downloads": 209966,
+   "error": null
+  },
+  {
+   "name": "exa-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/exa-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:57Z",
+   "downloads": 169801,
+   "error": null
+  },
+  {
+   "name": "polotno",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/polotno",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:50:57Z",
+   "downloads": 206614,
+   "error": null
+  },
+  {
+   "name": "agnix",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agnix",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:00Z",
+   "downloads": 215274,
+   "error": null
+  },
+  {
+   "name": "corsair",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/corsair",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:01Z",
+   "downloads": 189896,
+   "error": null
+  },
+  {
+   "name": "@mcp-use/inspector",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-use%2Finspector",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:02Z",
+   "downloads": 194738,
+   "error": null
+  },
+  {
+   "name": "dynoxide",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dynoxide",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:03Z",
+   "downloads": 107930,
+   "error": null
+  },
+  {
+   "name": "@yawlabs/ctxlint",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40yawlabs%2Fctxlint",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:05Z",
+   "downloads": 184214,
+   "error": null
+  },
+  {
+   "name": "@serdnaley/metabase-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40serdnaley%2Fmetabase-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:07Z",
+   "downloads": 187445,
+   "error": null
+  },
+  {
+   "name": "rsshub",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/rsshub",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:08Z",
+   "downloads": 149882,
+   "error": null
+  },
+  {
+   "name": "mcp-use",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-use",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:09Z",
+   "downloads": 195551,
+   "error": null
+  },
+  {
+   "name": "@mcpjam/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcpjam%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:13Z",
+   "downloads": 184942,
+   "error": null
+  },
+  {
+   "name": "@hasna/conversations",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Fconversations",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:13Z",
+   "downloads": 89737,
+   "error": null
+  },
+  {
+   "name": "dsh-free-search",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dsh-free-search",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:15Z",
+   "downloads": 173376,
+   "error": null
+  },
+  {
+   "name": "@hasna/todos",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Ftodos",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:15Z",
+   "downloads": 158278,
+   "error": null
+  },
+  {
+   "name": "pptx-viewer-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/pptx-viewer-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:18Z",
+   "downloads": 141370,
+   "error": null
+  },
+  {
+   "name": "critical",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/critical",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:19Z",
+   "downloads": 141956,
+   "error": null
+  },
+  {
+   "name": "cotal-ai",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/cotal-ai",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:22Z",
+   "downloads": 96483,
+   "error": null
+  },
+  {
+   "name": "@automattic/mcp-wordpress-remote",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40automattic%2Fmcp-wordpress-remote",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:22Z",
+   "downloads": 161099,
+   "error": null
+  },
+  {
+   "name": "@databuddy/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40databuddy%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:24Z",
+   "downloads": 140561,
+   "error": null
+  },
+  {
+   "name": "mcp-vision-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-vision-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:25Z",
+   "downloads": 174766,
+   "error": null
+  },
+  {
+   "name": "decocms",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/decocms",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:26Z",
+   "downloads": 127589,
+   "error": null
+  },
+  {
+   "name": "headroom-ai",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/headroom-ai",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:28Z",
+   "downloads": 124307,
+   "error": null
+  },
+  {
+   "name": "frog",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/frog",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:29Z",
+   "downloads": 151409,
+   "error": null
+  },
+  {
+   "name": "@microsoft/jsts-upgrade-assistant",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microsoft%2Fjsts-upgrade-assistant",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:30Z",
+   "downloads": 145642,
+   "error": null
+  },
+  {
+   "name": "@hypothesi/tauri-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hypothesi%2Ftauri-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:34Z",
+   "downloads": 151987,
+   "error": null
+  },
+  {
+   "name": "xmcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/xmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:34Z",
+   "downloads": 145889,
+   "error": null
+  },
+  {
+   "name": "@stacksjs/ai",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40stacksjs%2Fai",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:35Z",
+   "downloads": 145795,
+   "error": null
+  },
+  {
+   "name": "convex-mcp-gateway",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/convex-mcp-gateway",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:36Z",
+   "downloads": 117594,
+   "error": null
+  },
+  {
+   "name": "@traceloop/instrumentation-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40traceloop%2Finstrumentation-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:40Z",
+   "downloads": 139221,
+   "error": null
+  },
+  {
+   "name": "@hasna/connectors",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Fconnectors",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:40Z",
+   "downloads": 72100,
+   "error": null
+  },
+  {
+   "name": "@bike4mind/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40bike4mind%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:41Z",
+   "downloads": 115906,
+   "error": null
+  },
+  {
+   "name": "@convex-dev/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40convex-dev%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:43Z",
+   "downloads": 74674,
+   "error": null
+  },
+  {
+   "name": "@shogo-ai/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40shogo-ai%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:44Z",
+   "downloads": 131478,
+   "error": null
+  },
+  {
+   "name": "@kubb/plugin-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kubb%2Fplugin-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:46Z",
+   "downloads": 121393,
+   "error": null
+  },
+  {
+   "name": "@inkeep/open-knowledge",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40inkeep%2Fopen-knowledge",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:47Z",
+   "downloads": 106309,
+   "error": null
+  },
+  {
+   "name": "@nestjs/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nestjs%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:48Z",
+   "downloads": 105885,
+   "error": null
+  },
+  {
+   "name": "@adcp/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40adcp%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:52Z",
+   "downloads": 107155,
+   "error": null
+  },
+  {
+   "name": "@pascal-app/lingo",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40pascal-app%2Flingo",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:52Z",
+   "downloads": 128542,
+   "error": null
+  },
+  {
+   "name": "@reticlehq/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40reticlehq%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:54Z",
+   "downloads": 102792,
+   "error": null
+  },
+  {
+   "name": "mockserver-node",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mockserver-node",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:54Z",
+   "downloads": 126720,
+   "error": null
+  },
+  {
+   "name": "@zipbox/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zipbox%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:57Z",
+   "downloads": 124742,
+   "error": null
+  },
+  {
+   "name": "@prefecthq/fastmcp-ts",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40prefecthq%2Ffastmcp-ts",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:51:57Z",
+   "downloads": 105771,
+   "error": null
+  },
+  {
+   "name": "@microsoft/postgres-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microsoft%2Fpostgres-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:01Z",
+   "downloads": 70463,
+   "error": null
+  },
+  {
+   "name": "endform",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/endform",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:01Z",
+   "downloads": 101004,
+   "error": null
+  },
+  {
+   "name": "@cloudbase/cloudbase-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cloudbase%2Fcloudbase-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:02Z",
+   "downloads": 102401,
+   "error": null
+  },
+  {
+   "name": "@hypequery/datasets",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hypequery%2Fdatasets",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:06Z",
+   "downloads": 62699,
+   "error": null
+  },
+  {
+   "name": "@k2b/fibel",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40k2b%2Ffibel",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:06Z",
+   "downloads": 118638,
+   "error": null
+  },
+  {
+   "name": "@aralroca/gui-agent",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aralroca%2Fgui-agent",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:08Z",
+   "downloads": 68281,
+   "error": null
+  },
+  {
+   "name": "@cotal-ai/core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cotal-ai%2Fcore",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:09Z",
+   "downloads": 126552,
+   "error": null
+  },
+  {
+   "name": "dsh-windows-parallel-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dsh-windows-parallel-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:10Z",
+   "downloads": 120282,
+   "error": null
+  },
+  {
+   "name": "@qoder-ai/qoder-agent-sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40qoder-ai%2Fqoder-agent-sdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:12Z",
+   "downloads": 66392,
+   "error": null
+  },
+  {
+   "name": "callscript",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/callscript",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:13Z",
+   "downloads": 94329,
+   "error": null
+  },
+  {
+   "name": "figma-console-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/figma-console-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:16Z",
+   "downloads": 118553,
+   "error": null
+  },
+  {
+   "name": "@tableau/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tableau%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:17Z",
+   "downloads": 105529,
+   "error": null
+  },
+  {
+   "name": "@docmd/api",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40docmd%2Fapi",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:18Z",
+   "downloads": 100527,
+   "error": null
+  },
+  {
+   "name": "@google-cloud/observability-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40google-cloud%2Fobservability-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:20Z",
+   "downloads": 89481,
+   "error": null
+  },
+  {
+   "name": "@nanonets/graft",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nanonets%2Fgraft",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:21Z",
+   "downloads": 90151,
+   "error": null
+  },
+  {
+   "name": "@mcp-b/react-webmcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcp-b%2Freact-webmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:24Z",
+   "downloads": 88692,
+   "error": null
+  },
+  {
+   "name": "@larksuiteoapi/lark-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40larksuiteoapi%2Flark-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:25Z",
+   "downloads": 103474,
+   "error": null
+  },
+  {
+   "name": "@bangdao-ai/acw-tools",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40bangdao-ai%2Facw-tools",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:26Z",
+   "downloads": 60803,
+   "error": null
+  },
+  {
+   "name": "@gleanwork/mcp-config-schema",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gleanwork%2Fmcp-config-schema",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:28Z",
+   "downloads": 86389,
+   "error": null
+  },
+  {
+   "name": "@hasna/skills",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Fskills",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:29Z",
+   "downloads": 104377,
+   "error": null
+  },
+  {
+   "name": "@agimon-ai/po-logsink",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agimon-ai%2Fpo-logsink",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:30Z",
+   "downloads": 84991,
+   "error": null
+  },
+  {
+   "name": "@microsoft/powerbi-modeling-mcp-win32-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microsoft%2Fpowerbi-modeling-mcp-win32-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:34Z",
+   "downloads": 47594,
+   "error": null
+  },
+  {
+   "name": "@cedar-policy/mcp-schema-generator-wasm",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cedar-policy%2Fmcp-schema-generator-wasm",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:34Z",
+   "downloads": 81290,
+   "error": null
+  },
+  {
+   "name": "@tangle-network/agent-app",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tangle-network%2Fagent-app",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:36Z",
+   "downloads": 58001,
+   "error": null
+  },
+  {
+   "name": "@mcpjam/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mcpjam%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:37Z",
+   "downloads": 75342,
+   "error": null
+  },
+  {
+   "name": "@hasna/mementos",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Fmementos",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:38Z",
+   "downloads": 92136,
+   "error": null
+  },
+  {
+   "name": "@hasna/projects",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Fprojects",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:42Z",
+   "downloads": 93256,
+   "error": null
+  },
+  {
+   "name": "@warmhub/sdk-ts",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40warmhub%2Fsdk-ts",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:42Z",
+   "downloads": 104201,
+   "error": null
+  },
+  {
+   "name": "@togglhq/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40togglhq%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:44Z",
+   "downloads": 73176,
+   "error": null
+  },
+  {
+   "name": "@coding-solo/godot-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40coding-solo%2Fgodot-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:47Z",
+   "downloads": 97945,
+   "error": null
+  },
+  {
+   "name": "12306-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/12306-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:47Z",
+   "downloads": 80661,
+   "error": null
+  },
+  {
+   "name": "freee-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/freee-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:48Z",
+   "downloads": 96237,
+   "error": null
+  },
+  {
+   "name": "@reticlehq/browser",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40reticlehq%2Fbrowser",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:50Z",
+   "downloads": 91025,
+   "error": null
+  },
+  {
+   "name": "opencode-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/opencode-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:51Z",
+   "downloads": 97053,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/plugin-gastown-bridge",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fplugin-gastown-bridge",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:55Z",
+   "downloads": 89433,
+   "error": null
+  },
+  {
+   "name": "netsapiens-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/netsapiens-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:55Z",
+   "downloads": 54370,
+   "error": null
+  },
+  {
+   "name": "@datadog/pi-plugin",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40datadog%2Fpi-plugin",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:56Z",
+   "downloads": 98530,
+   "error": null
+  },
+  {
+   "name": "@foldkit/devtools-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40foldkit%2Fdevtools-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:58Z",
+   "downloads": 98985,
+   "error": null
+  },
+  {
+   "name": "@aifinpay/skill",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aifinpay%2Fskill",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:52:59Z",
+   "downloads": 95796,
+   "error": null
+  },
+  {
+   "name": "ffmpeg-skill",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ffmpeg-skill",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:00Z",
+   "downloads": 75993,
+   "error": null
+  },
+  {
+   "name": "@blackwell-systems/gcf",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40blackwell-systems%2Fgcf",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:04Z",
+   "downloads": 49882,
+   "error": null
+  },
+  {
+   "name": "@zgeoff/mcp-auth",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zgeoff%2Fmcp-auth",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:04Z",
+   "downloads": 97586,
+   "error": null
+  },
+  {
+   "name": "agentix-cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agentix-cli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:05Z",
+   "downloads": 85297,
+   "error": null
+  },
+  {
+   "name": "@hasna/files",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hasna%2Ffiles",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:07Z",
+   "downloads": 67756,
+   "error": null
+  },
+  {
+   "name": "usewebmcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/usewebmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:08Z",
+   "downloads": 91945,
+   "error": null
+  },
+  {
+   "name": "@flyle/ai-cx-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40flyle%2Fai-cx-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:09Z",
+   "downloads": 78277,
+   "error": null
+  },
+  {
+   "name": "alvin-bot",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/alvin-bot",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:11Z",
+   "downloads": 80552,
+   "error": null
+  },
+  {
+   "name": "@decap/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40decap%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:12Z",
+   "downloads": 70457,
+   "error": null
+  },
+  {
+   "name": "@cyanheads/mcp-ts-core",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cyanheads%2Fmcp-ts-core",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:14Z",
+   "downloads": 87561,
+   "error": null
+  },
+  {
+   "name": "@orpc/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40orpc%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:16Z",
+   "downloads": 78291,
+   "error": null
+  },
+  {
+   "name": "@aashari/mcp-server-atlassian-jira",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aashari%2Fmcp-server-atlassian-jira",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:17Z",
+   "downloads": 76121,
+   "error": null
+  },
+  {
+   "name": "@taiga-ai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40taiga-ai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:18Z",
+   "downloads": 81015,
+   "error": null
+  },
+  {
+   "name": "ssh-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ssh-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:22Z",
+   "downloads": 66110,
+   "error": null
+  },
+  {
+   "name": "ai-hist",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ai-hist",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:22Z",
+   "downloads": 56532,
+   "error": null
+  },
+  {
+   "name": "@minecraft/creator-tools",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40minecraft%2Fcreator-tools",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:24Z",
+   "downloads": 74061,
+   "error": null
+  },
+  {
+   "name": "@mastergo/magic-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mastergo%2Fmagic-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:24Z",
+   "downloads": 68346,
+   "error": null
+  },
+  {
+   "name": "tidewave",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/tidewave",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:28Z",
+   "downloads": 79758,
+   "error": null
+  },
+  {
+   "name": "@letterstory/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40letterstory%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:28Z",
+   "downloads": 62475,
+   "error": null
+  },
+  {
+   "name": "@growthbook/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40growthbook%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:29Z",
+   "downloads": 41398,
+   "error": null
+  },
+  {
+   "name": "@senpi/runtime",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40senpi%2Fruntime",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:30Z",
+   "downloads": 62402,
+   "error": null
+  },
+  {
+   "name": "agentfootprint",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/agentfootprint",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:32Z",
+   "downloads": 70326,
+   "error": null
+  },
+  {
+   "name": "@utcp/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40utcp%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:33Z",
+   "downloads": 43623,
+   "error": null
+  },
+  {
+   "name": "@theokit/sdk",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40theokit%2Fsdk",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:37Z",
+   "downloads": 43252,
+   "error": null
+  },
+  {
+   "name": "@botbuddy/cli",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40botbuddy%2Fcli",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:37Z",
+   "downloads": 74481,
+   "error": null
+  },
+  {
+   "name": "@paperclipai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40paperclipai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:38Z",
+   "downloads": 135652,
+   "error": null
+  },
+  {
+   "name": "@rollbar/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40rollbar%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:40Z",
+   "downloads": 43864,
+   "error": null
+  },
+  {
+   "name": "middy-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/middy-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:41Z",
+   "downloads": 27080,
+   "error": null
+  },
+  {
+   "name": "@maildev/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40maildev%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:42Z",
+   "downloads": 56877,
+   "error": null
+  },
+  {
+   "name": "@forestadmin/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40forestadmin%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:46Z",
+   "downloads": 69829,
+   "error": null
+  },
+  {
+   "name": "@vuetify/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vuetify%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:46Z",
+   "downloads": 18304,
+   "error": null
+  },
+  {
+   "name": "@iterable/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40iterable%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:47Z",
+   "downloads": 19474,
+   "error": null
+  },
+  {
+   "name": "@tickernelz/wardmote-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tickernelz%2Fwardmote-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:49Z",
+   "downloads": 15381,
+   "error": null
+  },
+  {
+   "name": "@pascal-app/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40pascal-app%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:50Z",
+   "downloads": 18851,
+   "error": null
+  },
+  {
+   "name": "@cognitionai/metabase-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cognitionai%2Fmetabase-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:52Z",
+   "downloads": 17108,
+   "error": null
+  },
+  {
+   "name": "@razorpay/blade-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40razorpay%2Fblade-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:53Z",
+   "downloads": 8610,
+   "error": null
+  },
+  {
+   "name": "@zeddotdev/postgres-context-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zeddotdev%2Fpostgres-context-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:55Z",
+   "downloads": 4860,
+   "error": null
+  },
+  {
+   "name": "@microvac/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microvac%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:56Z",
+   "downloads": 7800,
+   "error": null
+  },
+  {
+   "name": "@skyramp/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40skyramp%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:53:57Z",
+   "downloads": 19491,
+   "error": null
+  },
+  {
+   "name": "@taiga-ui/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40taiga-ui%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:01Z",
+   "downloads": 27300,
+   "error": null
+  },
+  {
+   "name": "@browserless.io/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40browserless.io%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:01Z",
+   "downloads": 17075,
+   "error": null
+  },
+  {
+   "name": "@cmd8/excalidraw-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cmd8%2Fexcalidraw-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:02Z",
+   "downloads": 9335,
+   "error": null
+  },
+  {
+   "name": "@testomatio/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40testomatio%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:04Z",
+   "downloads": 6561,
+   "error": null
+  },
+  {
+   "name": "hyperbrowser-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/hyperbrowser-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:05Z",
+   "downloads": 2723,
+   "error": null
+  },
+  {
+   "name": "powerplatform-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/powerplatform-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:07Z",
+   "downloads": 2795,
+   "error": null
+  },
+  {
+   "name": "@knowall-ai/mcp-business-central",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40knowall-ai%2Fmcp-business-central",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:08Z",
+   "downloads": 13095,
+   "error": null
+  },
+  {
+   "name": "european-parliament-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/european-parliament-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:09Z",
+   "downloads": 4249,
+   "error": null
+  },
+  {
+   "name": "@twilio-alpha/openapi-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40twilio-alpha%2Fopenapi-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:13Z",
+   "downloads": 10756,
+   "error": null
+  },
+  {
+   "name": "@besales/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40besales%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:13Z",
+   "downloads": 4119,
+   "error": null
+  },
+  {
+   "name": "mcp-obsidian",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-obsidian",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:14Z",
+   "downloads": 3035,
+   "error": null
+  },
+  {
+   "name": "honeycomb-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/honeycomb-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:16Z",
+   "downloads": 3358,
+   "error": null
+  },
+  {
+   "name": "@lunora/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40lunora%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:17Z",
+   "downloads": 10090,
+   "error": null
+  },
+  {
+   "name": "open-meteo-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/open-meteo-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:18Z",
+   "downloads": 6058,
+   "error": null
+  },
+  {
+   "name": "@claude-flow/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40claude-flow%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:22Z",
+   "downloads": 34741,
+   "error": null
+  },
+  {
+   "name": "@pinecone-database/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40pinecone-database%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:22Z",
+   "downloads": 36756,
+   "error": null
+  },
+  {
+   "name": "@viberevert/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40viberevert%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:23Z",
+   "downloads": 2233,
+   "error": null
+  },
+  {
+   "name": "@burtthecoder/mcp-shodan",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40burtthecoder%2Fmcp-shodan",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:25Z",
+   "downloads": 5922,
+   "error": null
+  },
+  {
+   "name": "kibi-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kibi-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:26Z",
+   "downloads": 3932,
+   "error": null
+  },
+  {
+   "name": "@penclipai/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40penclipai%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:28Z",
+   "downloads": 3295,
+   "error": null
+  },
+  {
+   "name": "@passionfroot/postgres-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40passionfroot%2Fpostgres-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:29Z",
+   "downloads": 17178,
+   "error": null
+  },
+  {
+   "name": "@master/css-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40master%2Fcss-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:31Z",
+   "downloads": 4399,
+   "error": null
+  },
+  {
+   "name": "@inkdropapp/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40inkdropapp%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:32Z",
+   "downloads": 2074,
+   "error": null
+  },
+  {
+   "name": "@likec4/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40likec4%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:34Z",
+   "downloads": 4569,
+   "error": null
+  },
+  {
+   "name": "@kallfi/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kallfi%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:35Z",
+   "downloads": 4440,
+   "error": null
+  },
+  {
+   "name": "@chatwork/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40chatwork%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:37Z",
+   "downloads": 7903,
+   "error": null
+  },
+  {
+   "name": "@openmbee/sysml-mcp-linux-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openmbee%2Fsysml-mcp-linux-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:40Z",
+   "downloads": 4372,
+   "error": null
+  },
+  {
+   "name": "linear-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/linear-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:40Z",
+   "downloads": 3997,
+   "error": null
+  },
+  {
+   "name": "@zuwiki/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zuwiki%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:42Z",
+   "downloads": 2794,
+   "error": null
+  },
+  {
+   "name": "meta-ads-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/meta-ads-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:43Z",
+   "downloads": 4980,
+   "error": null
+  },
+  {
+   "name": "@twilio-alpha/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40twilio-alpha%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:44Z",
+   "downloads": 11177,
+   "error": null
+  },
+  {
+   "name": "@kazuph/mcp-taskmanager",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kazuph%2Fmcp-taskmanager",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:46Z",
+   "downloads": 3212,
+   "error": null
+  },
+  {
+   "name": "@microsoft/devbox-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40microsoft%2Fdevbox-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:47Z",
+   "downloads": 3464,
+   "error": null
+  },
+  {
+   "name": "mcp-mongo-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-mongo-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:48Z",
+   "downloads": 3284,
+   "error": null
+  },
+  {
+   "name": "@flipt-io/mcp-server-flipt",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40flipt-io%2Fmcp-server-flipt",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:52Z",
+   "downloads": 2252,
+   "error": null
+  },
+  {
+   "name": "mcp-server-ftp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-ftp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:52Z",
+   "downloads": 1631,
+   "error": null
+  },
+  {
+   "name": "@openmbee/sysml-mcp-darwin-arm64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openmbee%2Fsysml-mcp-darwin-arm64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:53Z",
+   "downloads": 3824,
+   "error": null
+  },
+  {
+   "name": "@openmbee/sysml-mcp-win32-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openmbee%2Fsysml-mcp-win32-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:55Z",
+   "downloads": 3838,
+   "error": null
+  },
+  {
+   "name": "@openmbee/sysml-mcp-darwin-x64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openmbee%2Fsysml-mcp-darwin-x64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:56Z",
+   "downloads": 3771,
+   "error": null
+  },
+  {
+   "name": "@okx_ai/okx-trade-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40okx_ai%2Fokx-trade-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:58Z",
+   "downloads": 6950,
+   "error": null
+  },
+  {
+   "name": "mcp-postgres",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-postgres",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:54:59Z",
+   "downloads": 3206,
+   "error": null
+  },
+  {
+   "name": "@felores/airtable-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40felores%2Fairtable-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:00Z",
+   "downloads": 1919,
+   "error": null
+  },
+  {
+   "name": "foundryvtt-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/foundryvtt-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:04Z",
+   "downloads": 2176,
+   "error": null
+  },
+  {
+   "name": "@openmbee/sysml-mcp-linux-arm64",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40openmbee%2Fsysml-mcp-linux-arm64",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:04Z",
+   "downloads": 3764,
+   "error": null
+  },
+  {
+   "name": "mcp-linear",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-linear",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:05Z",
+   "downloads": 4510,
+   "error": null
+  },
+  {
+   "name": "@iflow-mcp/exploitdb-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40iflow-mcp%2Fexploitdb-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:07Z",
+   "downloads": 3532,
+   "error": null
+  },
+  {
+   "name": "@edicarlos.lds/businessmap-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40edicarlos.lds%2Fbusinessmap-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:08Z",
+   "downloads": 2347,
+   "error": null
+  },
+  {
+   "name": "komodo-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/komodo-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:10Z",
+   "downloads": 2276,
+   "error": null
+  },
+  {
+   "name": "@adamhancock/bullmq-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40adamhancock%2Fbullmq-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:13Z",
+   "downloads": 1924,
+   "error": null
+  },
+  {
+   "name": "@onlyoffice/docspace-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40onlyoffice%2Fdocspace-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:14Z",
+   "downloads": 1434,
+   "error": null
+  },
+  {
+   "name": "newrelic-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/newrelic-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:15Z",
+   "downloads": 4629,
+   "error": null
+  },
+  {
+   "name": "@g33ks/foundryvtt-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40g33ks%2Ffoundryvtt-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:16Z",
+   "downloads": 1577,
+   "error": null
+  },
+  {
+   "name": "@yoda.digital/gitlab-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40yoda.digital%2Fgitlab-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:18Z",
+   "downloads": 4718,
+   "error": null
+  },
+  {
+   "name": "@nestcorehq/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nestcorehq%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:19Z",
+   "downloads": 1210,
+   "error": null
+  },
+  {
+   "name": "@visulima/vis-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40visulima%2Fvis-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:20Z",
+   "downloads": 6679,
+   "error": null
+  },
+  {
+   "name": "@gheima/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gheima%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:22Z",
+   "downloads": 1749,
+   "error": null
+  },
+  {
+   "name": "@geocoding-ai/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40geocoding-ai%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:23Z",
+   "downloads": 2081,
+   "error": null
+  },
+  {
+   "name": "@adenot/mcp-google-search",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40adenot%2Fmcp-google-search",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:27Z",
+   "downloads": 2265,
+   "error": null
+  },
+  {
+   "name": "@arnoarnoarno/todo.txt-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40arnoarnoarno%2Ftodo.txt-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:27Z",
+   "downloads": 3290,
+   "error": null
+  },
+  {
+   "name": "@spartan-ng/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40spartan-ng%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:28Z",
+   "downloads": 14931,
+   "error": null
+  },
+  {
+   "name": "@umami/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40umami%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:30Z",
+   "downloads": 2603,
+   "error": null
+  },
+  {
+   "name": "@sit-onyx/modelcontextprotocol",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40sit-onyx%2Fmodelcontextprotocol",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:31Z",
+   "downloads": 6747,
+   "error": null
+  },
+  {
+   "name": "@kentico/management-api-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kentico%2Fmanagement-api-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:35Z",
+   "downloads": 2196,
+   "error": null
+  },
+  {
+   "name": "@ankimcp/anki-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ankimcp%2Fanki-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:35Z",
+   "downloads": 6156,
+   "error": null
+  },
+  {
+   "name": "git-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/git-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:36Z",
+   "downloads": 690,
+   "error": null
+  },
+  {
+   "name": "@graphite-atlas/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40graphite-atlas%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:38Z",
+   "downloads": 1363,
+   "error": null
+  },
+  {
+   "name": "@mackerel/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mackerel%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:39Z",
+   "downloads": 2739,
+   "error": null
+  },
+  {
+   "name": "pg-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/pg-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:40Z",
+   "downloads": 1944,
+   "error": null
+  },
+  {
+   "name": "@akutishevsky/lunchmoney-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40akutishevsky%2Flunchmoney-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:44Z",
+   "downloads": 2200,
+   "error": null
+  },
+  {
+   "name": "@devflow-tools/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40devflow-tools%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:44Z",
+   "downloads": 10553,
+   "error": null
+  },
+  {
+   "name": "mcp-server-gsc",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-gsc",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:45Z",
+   "downloads": 36393,
+   "error": null
+  },
+  {
+   "name": "@jupiterone/jupiterone-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40jupiterone%2Fjupiterone-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:46Z",
+   "downloads": 3719,
+   "error": null
+  },
+  {
+   "name": "@vaneui/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vaneui%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:48Z",
+   "downloads": 5682,
+   "error": null
+  },
+  {
+   "name": "@mseep/shadow-cljs-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mseep%2Fshadow-cljs-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:49Z",
+   "downloads": 3032,
+   "error": null
+  },
+  {
+   "name": "triliumnext-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/triliumnext-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:53Z",
+   "downloads": 2171,
+   "error": null
+  },
+  {
+   "name": "kolide-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/kolide-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:53Z",
+   "downloads": 1656,
+   "error": null
+  },
+  {
+   "name": "flint-chart-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/flint-chart-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:54Z",
+   "downloads": 11023,
+   "error": null
+  },
+  {
+   "name": "@mmmnt/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mmmnt%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:56Z",
+   "downloads": 2410,
+   "error": null
+  },
+  {
+   "name": "@agentic-robotics/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40agentic-robotics%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:58Z",
+   "downloads": 1801,
+   "error": null
+  },
+  {
+   "name": "infranodus-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/infranodus-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:55:59Z",
+   "downloads": 5182,
+   "error": null
+  },
+  {
+   "name": "@ferrfleet/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ferrfleet%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:00Z",
+   "downloads": 4351,
+   "error": null
+  },
+  {
+   "name": "document-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/document-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:04Z",
+   "downloads": 12409,
+   "error": null
+  },
+  {
+   "name": "mcp-trello",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-trello",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:04Z",
+   "downloads": 1218,
+   "error": null
+  },
+  {
+   "name": "@air-bizapps/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40air-bizapps%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:05Z",
+   "downloads": 988,
+   "error": null
+  },
+  {
+   "name": "mcp-openapi-schema",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-openapi-schema",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:06Z",
+   "downloads": 3308,
+   "error": null
+  },
+  {
+   "name": "@expander/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40expander%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:09Z",
+   "downloads": 1784,
+   "error": null
+  },
+  {
+   "name": "mcp-deepseek",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-deepseek",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:10Z",
+   "downloads": 2260,
+   "error": null
+  },
+  {
+   "name": "figura-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/figura-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:11Z",
+   "downloads": 1976,
+   "error": null
+  },
+  {
+   "name": "@drsamonline/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40drsamonline%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:14Z",
+   "downloads": 9328,
+   "error": null
+  },
+  {
+   "name": "@timesheet/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40timesheet%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:15Z",
+   "downloads": 975,
+   "error": null
+  },
+  {
+   "name": "@intangle/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40intangle%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:16Z",
+   "downloads": 2700,
+   "error": null
+  },
+  {
+   "name": "@open-pencil/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40open-pencil%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:17Z",
+   "downloads": 426492,
+   "error": null
+  },
+  {
+   "name": "@houtini/brevo-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40houtini%2Fbrevo-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:19Z",
+   "downloads": 3457,
+   "error": null
+  },
+  {
+   "name": "@democratize-technology/vikunja-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40democratize-technology%2Fvikunja-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:20Z",
+   "downloads": 1392,
+   "error": null
+  },
+  {
+   "name": "@aws/nx-plugin-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aws%2Fnx-plugin-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:24Z",
+   "downloads": 17686,
+   "error": null
+  },
+  {
+   "name": "@svadmin/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40svadmin%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:24Z",
+   "downloads": 3821,
+   "error": null
+  },
+  {
+   "name": "@cookiemunch/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cookiemunch%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:25Z",
+   "downloads": 2445,
+   "error": null
+  },
+  {
+   "name": "@ace-sdk/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ace-sdk%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:27Z",
+   "downloads": 1838,
+   "error": null
+  },
+  {
+   "name": "@mdedit/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mdedit%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:28Z",
+   "downloads": 1470,
+   "error": null
+  },
+  {
+   "name": "@okfit/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40okfit%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:30Z",
+   "downloads": 9338,
+   "error": null
+  },
+  {
+   "name": "@stigmer/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40stigmer%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:31Z",
+   "downloads": 4772,
+   "error": null
+  },
+  {
+   "name": "mobilebuildmcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mobilebuildmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:35Z",
+   "downloads": 13689,
+   "error": null
+  },
+  {
+   "name": "bc-telemetry-buddy-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bc-telemetry-buddy-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:35Z",
+   "downloads": 1079,
+   "error": null
+  },
+  {
+   "name": "@stacknext/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40stacknext%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:36Z",
+   "downloads": 2699,
+   "error": null
+  },
+  {
+   "name": "@rebasepro/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40rebasepro%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:37Z",
+   "downloads": 7943,
+   "error": null
+  },
+  {
+   "name": "@futuretea/postgres-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40futuretea%2Fpostgres-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:39Z",
+   "downloads": 978,
+   "error": null
+  },
+  {
+   "name": "@wix/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40wix%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:40Z",
+   "downloads": 3380,
+   "error": null
+  },
+  {
+   "name": "@ferrtrack/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ferrtrack%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:44Z",
+   "downloads": 3660,
+   "error": null
+  },
+  {
+   "name": "@iflow-mcp/mcp-flux-studio",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40iflow-mcp%2Fmcp-flux-studio",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:44Z",
+   "downloads": 1461,
+   "error": null
+  },
+  {
+   "name": "@starisai/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40starisai%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:46Z",
+   "downloads": 1095,
+   "error": null
+  },
+  {
+   "name": "@memofs/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40memofs%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:49Z",
+   "downloads": 816,
+   "error": null
+  },
+  {
+   "name": "zd-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/zd-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:50Z",
+   "downloads": 2916,
+   "error": null
+  },
+  {
+   "name": "@ntcore-ts/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ntcore-ts%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:50Z",
+   "downloads": 2508,
+   "error": null
+  },
+  {
+   "name": "@davewind/mysql-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40davewind%2Fmysql-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:51Z",
+   "downloads": 809,
+   "error": null
+  },
+  {
+   "name": "@rushstack/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40rushstack%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:53Z",
+   "downloads": 1736,
+   "error": null
+  },
+  {
+   "name": "mcp-markdownify-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-markdownify-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:54Z",
+   "downloads": 3596,
+   "error": null
+  },
+  {
+   "name": "mmxomni",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mmxomni",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:58Z",
+   "downloads": 5158,
+   "error": null
+  },
+  {
+   "name": "bmad-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bmad-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:58Z",
+   "downloads": 848,
+   "error": null
+  },
+  {
+   "name": "@hyperfixi/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hyperfixi%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:56:59Z",
+   "downloads": 1012,
+   "error": null
+  },
+  {
+   "name": "feishu-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/feishu-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:01Z",
+   "downloads": 1352,
+   "error": null
+  },
+  {
+   "name": "@tulip/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tulip%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:02Z",
+   "downloads": 307,
+   "error": null
+  },
+  {
+   "name": "@ui5/webcomponents-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ui5%2Fwebcomponents-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:03Z",
+   "downloads": 1542,
+   "error": null
+  },
+  {
+   "name": "@de-otio/repo-aegis-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40de-otio%2Frepo-aegis-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:07Z",
+   "downloads": 2104,
+   "error": null
+  },
+  {
+   "name": "@adrkit/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40adrkit%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:07Z",
+   "downloads": 3161,
+   "error": null
+  },
+  {
+   "name": "@markdy/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40markdy%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:09Z",
+   "downloads": 2117,
+   "error": null
+  },
+  {
+   "name": "@futuretea/redis-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40futuretea%2Fredis-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:09Z",
+   "downloads": 767,
+   "error": null
+  },
+  {
+   "name": "@ifc-lite/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ifc-lite%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:11Z",
+   "downloads": 4000,
+   "error": null
+  },
+  {
+   "name": "@f4ww4z/mcp-mysql-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40f4ww4z%2Fmcp-mysql-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:13Z",
+   "downloads": 1250,
+   "error": null
+  },
+  {
+   "name": "@modyo/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40modyo%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:14Z",
+   "downloads": 2105,
+   "error": null
+  },
+  {
+   "name": "@onelogin/onelogin-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40onelogin%2Fonelogin-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:15Z",
+   "downloads": 7995,
+   "error": null
+  },
+  {
+   "name": "@opendatalabs/personal-server-ts-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40opendatalabs%2Fpersonal-server-ts-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:19Z",
+   "downloads": 5030,
+   "error": null
+  },
+  {
+   "name": "@gmlee-ncurity/mcp-server-redmine",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gmlee-ncurity%2Fmcp-server-redmine",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:19Z",
+   "downloads": 347,
+   "error": null
+  },
+  {
+   "name": "@listmonk-ops/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40listmonk-ops%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:21Z",
+   "downloads": 1268,
+   "error": null
+  },
+  {
+   "name": "@hoppscotch/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40hoppscotch%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:21Z",
+   "downloads": 1176,
+   "error": null
+  },
+  {
+   "name": "@groundrule/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40groundrule%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:25Z",
+   "downloads": 1254,
+   "error": null
+  },
+  {
+   "name": "@insforge/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40insforge%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:25Z",
+   "downloads": 1688,
+   "error": null
+  },
+  {
+   "name": "@aetherpush/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aetherpush%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:26Z",
+   "downloads": 3343,
+   "error": null
+  },
+  {
+   "name": "@kekwanulabs/syncline-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kekwanulabs%2Fsyncline-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:28Z",
+   "downloads": 907,
+   "error": null
+  },
+  {
+   "name": "@superdoc/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40superdoc%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:29Z",
+   "downloads": 9187,
+   "error": null
+  },
+  {
+   "name": "@vostride/agent-qa-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40vostride%2Fagent-qa-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:31Z",
+   "downloads": 6116,
+   "error": null
+  },
+  {
+   "name": "vk-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/vk-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:32Z",
+   "downloads": 1115,
+   "error": null
+  },
+  {
+   "name": "@1mcp/agent",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%401mcp%2Fagent",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:33Z",
+   "downloads": 7535,
+   "error": null
+  },
+  {
+   "name": "@mgcrea/mcp-appstore-connect",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mgcrea%2Fmcp-appstore-connect",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:37Z",
+   "downloads": 1688,
+   "error": null
+  },
+  {
+   "name": "seatalk-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/seatalk-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:37Z",
+   "downloads": 1128,
+   "error": null
+  },
+  {
+   "name": "@djankies/vitest-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40djankies%2Fvitest-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:39Z",
+   "downloads": 2339,
+   "error": null
+  },
+  {
+   "name": "galadrim-feedback-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/galadrim-feedback-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:40Z",
+   "downloads": 884,
+   "error": null
+  },
+  {
+   "name": "@oevortex/ddg_search",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40oevortex%2Fddg_search",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:41Z",
+   "downloads": 2704,
+   "error": null
+  },
+  {
+   "name": "@public-ui/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40public-ui%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:43Z",
+   "downloads": 4532,
+   "error": null
+  },
+  {
+   "name": "notebooklm-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/notebooklm-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:44Z",
+   "downloads": 1193,
+   "error": null
+  },
+  {
+   "name": "pdf-metadata-editor-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/pdf-metadata-editor-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:46Z",
+   "downloads": 1379,
+   "error": null
+  },
+  {
+   "name": "@gongrzhe/server-calendar-autoauth-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gongrzhe%2Fserver-calendar-autoauth-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:49Z",
+   "downloads": 1641,
+   "error": null
+  },
+  {
+   "name": "@libtmux/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40libtmux%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:49Z",
+   "downloads": 1386,
+   "error": null
+  },
+  {
+   "name": "thingiverse-mcp-v2",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/thingiverse-mcp-v2",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:51Z",
+   "downloads": 1463,
+   "error": null
+  },
+  {
+   "name": "@helicone/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40helicone%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:51Z",
+   "downloads": 561,
+   "error": null
+  },
+  {
+   "name": "@octodet/keycloak-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40octodet%2Fkeycloak-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:55Z",
+   "downloads": 634,
+   "error": null
+  },
+  {
+   "name": "@adobe/spectrum-design-data-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40adobe%2Fspectrum-design-data-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:55Z",
+   "downloads": 14892,
+   "error": null
+  },
+  {
+   "name": "keywordgraph-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/keywordgraph-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:56Z",
+   "downloads": 2768,
+   "error": null
+  },
+  {
+   "name": "@gongrzhe/quickchart-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gongrzhe%2Fquickchart-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:58Z",
+   "downloads": 981,
+   "error": null
+  },
+  {
+   "name": "prometheus-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/prometheus-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:57:59Z",
+   "downloads": 894,
+   "error": null
+  },
+  {
+   "name": "@macts/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40macts%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:01Z",
+   "downloads": 363,
+   "error": null
+  },
+  {
+   "name": "@directus/content-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40directus%2Fcontent-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:02Z",
+   "downloads": 656,
+   "error": null
+  },
+  {
+   "name": "@unhandled/instrumentation-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40unhandled%2Finstrumentation-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:03Z",
+   "downloads": 460,
+   "error": null
+  },
+  {
+   "name": "assembly-ai-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/assembly-ai-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:07Z",
+   "downloads": 1015,
+   "error": null
+  },
+  {
+   "name": "@berthojoris/mcp-mysql-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40berthojoris%2Fmcp-mysql-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:07Z",
+   "downloads": 4004,
+   "error": null
+  },
+  {
+   "name": "@m3e/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40m3e%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:08Z",
+   "downloads": 3479,
+   "error": null
+  },
+  {
+   "name": "serper-dev-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/serper-dev-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:09Z",
+   "downloads": 1264,
+   "error": null
+  },
+  {
+   "name": "@seniorsistemas/angular-components-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40seniorsistemas%2Fangular-components-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:13Z",
+   "downloads": 1331,
+   "error": null
+  },
+  {
+   "name": "awesome-copilot-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/awesome-copilot-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:13Z",
+   "downloads": 900,
+   "error": null
+  },
+  {
+   "name": "@grackle-ai/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40grackle-ai%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:14Z",
+   "downloads": 2909,
+   "error": null
+  },
+  {
+   "name": "@clear-initiative/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40clear-initiative%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:16Z",
+   "downloads": 2313,
+   "error": null
+  },
+  {
+   "name": "@webtrends/optimize-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40webtrends%2Foptimize-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:17Z",
+   "downloads": 968,
+   "error": null
+  },
+  {
+   "name": "@kosha-ai/integration-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kosha-ai%2Fintegration-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:19Z",
+   "downloads": 1725,
+   "error": null
+  },
+  {
+   "name": "ux-axioms-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ux-axioms-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:20Z",
+   "downloads": 809,
+   "error": null
+  },
+  {
+   "name": "crawl-chat-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/crawl-chat-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:21Z",
+   "downloads": 1752,
+   "error": null
+  },
+  {
+   "name": "@thelabnyc/redmine-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40thelabnyc%2Fredmine-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:25Z",
+   "downloads": 6802,
+   "error": null
+  },
+  {
+   "name": "@escro/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40escro%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:25Z",
+   "downloads": 1522,
+   "error": null
+  },
+  {
+   "name": "vertex-ai-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/vertex-ai-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:26Z",
+   "downloads": 1307,
+   "error": null
+  },
+  {
+   "name": "logicmonitor-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/logicmonitor-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:28Z",
+   "downloads": 283,
+   "error": null
+  },
+  {
+   "name": "@documonster/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40documonster%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:29Z",
+   "downloads": 9145,
+   "error": null
+  },
+  {
+   "name": "@refrakt-md/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40refrakt-md%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:30Z",
+   "downloads": 913,
+   "error": null
+  },
+  {
+   "name": "@tachibtc/tachi-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tachibtc%2Ftachi-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:34Z",
+   "downloads": 1226,
+   "error": null
+  },
+  {
+   "name": "@stepsecurity/stepsecurity-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40stepsecurity%2Fstepsecurity-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:34Z",
+   "downloads": 720,
+   "error": null
+  },
+  {
+   "name": "mcp-server-pagespeed",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-pagespeed",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:35Z",
+   "downloads": 775,
+   "error": null
+  },
+  {
+   "name": "@nimles/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nimles%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:37Z",
+   "downloads": 2601,
+   "error": null
+  },
+  {
+   "name": "docmost-community-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/docmost-community-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:38Z",
+   "downloads": 992,
+   "error": null
+  },
+  {
+   "name": "@cogenta/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cogenta%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:39Z",
+   "downloads": 1383,
+   "error": null
+  },
+  {
+   "name": "@robinbowes/unifi-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40robinbowes%2Funifi-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:43Z",
+   "downloads": 1295,
+   "error": null
+  },
+  {
+   "name": "@instawp/mcp-wp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40instawp%2Fmcp-wp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:43Z",
+   "downloads": 708,
+   "error": null
+  },
+  {
+   "name": "@api-now/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40api-now%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:45Z",
+   "downloads": 301,
+   "error": null
+  },
+  {
+   "name": "google-cloud-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/google-cloud-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:45Z",
+   "downloads": 625,
+   "error": null
+  },
+  {
+   "name": "@mgcrea/mcp-unifi-drive",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mgcrea%2Fmcp-unifi-drive",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:48Z",
+   "downloads": 584,
+   "error": null
+  },
+  {
+   "name": "@buildpad/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40buildpad%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:49Z",
+   "downloads": 1837,
+   "error": null
+  },
+  {
+   "name": "@content-island/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40content-island%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:50Z",
+   "downloads": 560,
+   "error": null
+  },
+  {
+   "name": "@epic-web/workshop-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40epic-web%2Fworkshop-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:52Z",
+   "downloads": 3440,
+   "error": null
+  },
+  {
+   "name": "@probelabs/maid-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40probelabs%2Fmaid-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:53Z",
+   "downloads": 463,
+   "error": null
+  },
+  {
+   "name": "google-jules-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/google-jules-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:54Z",
+   "downloads": 734,
+   "error": null
+  },
+  {
+   "name": "@weppy/roblox-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40weppy%2Froblox-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:58Z",
+   "downloads": 15060,
+   "error": null
+  },
+  {
+   "name": "expo-docs-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/expo-docs-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:58Z",
+   "downloads": 410,
+   "error": null
+  },
+  {
+   "name": "@cocreate/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40cocreate%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:58:59Z",
+   "downloads": 736,
+   "error": null
+  },
+  {
+   "name": "falkordb-mcpserver",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/falkordb-mcpserver",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:01Z",
+   "downloads": 3652,
+   "error": null
+  },
+  {
+   "name": "webdav-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/webdav-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:02Z",
+   "downloads": 761,
+   "error": null
+  },
+  {
+   "name": "bfl-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/bfl-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:03Z",
+   "downloads": 1480,
+   "error": null
+  },
+  {
+   "name": "@akoskomuves/appstoreconnect-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40akoskomuves%2Fappstoreconnect-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:07Z",
+   "downloads": 1324,
+   "error": null
+  },
+  {
+   "name": "@iflow-mcp/vertex-ai-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40iflow-mcp%2Fvertex-ai-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:07Z",
+   "downloads": 1130,
+   "error": null
+  },
+  {
+   "name": "@futuretea/clickhouse-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40futuretea%2Fclickhouse-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:09Z",
+   "downloads": 723,
+   "error": null
+  },
+  {
+   "name": "dexpaprika-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/dexpaprika-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:09Z",
+   "downloads": 1923,
+   "error": null
+  },
+  {
+   "name": "@aigentyc/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aigentyc%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:13Z",
+   "downloads": 1421,
+   "error": null
+  },
+  {
+   "name": "@procedures/mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40procedures%2Fmcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:13Z",
+   "downloads": 35035,
+   "error": null
+  },
+  {
+   "name": "autotask-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/autotask-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:14Z",
+   "downloads": 751,
+   "error": null
+  },
+  {
+   "name": "mcp-server-fetch-typescript",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-server-fetch-typescript",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:16Z",
+   "downloads": 1248,
+   "error": null
+  },
+  {
+   "name": "anki-mcp-http",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/anki-mcp-http",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:17Z",
+   "downloads": 1446,
+   "error": null
+  },
+  {
+   "name": "@gitpagedocs/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40gitpagedocs%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:19Z",
+   "downloads": 4358,
+   "error": null
+  },
+  {
+   "name": "@aiondadotcom/mcp-ssh",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40aiondadotcom%2Fmcp-ssh",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:20Z",
+   "downloads": 1944,
+   "error": null
+  },
+  {
+   "name": "@nexbrowser/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nexbrowser%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:21Z",
+   "downloads": 1983,
+   "error": null
+  },
+  {
+   "name": "@squawk/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40squawk%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:25Z",
+   "downloads": 1610,
+   "error": null
+  },
+  {
+   "name": "magicpod-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/magicpod-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:25Z",
+   "downloads": 467,
+   "error": null
+  },
+  {
+   "name": "mcp-jira",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/mcp-jira",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:27Z",
+   "downloads": 592,
+   "error": null
+  },
+  {
+   "name": "@ferrgrowth/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40ferrgrowth%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:27Z",
+   "downloads": 2067,
+   "error": null
+  },
+  {
+   "name": "ee-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/ee-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:31Z",
+   "downloads": 375,
+   "error": null
+  },
+  {
+   "name": "@kazuph/mcp-fetch",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40kazuph%2Fmcp-fetch",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:31Z",
+   "downloads": 6331,
+   "error": null
+  },
+  {
+   "name": "@nataliapc/mcp-openmsx",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40nataliapc%2Fmcp-openmsx",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:32Z",
+   "downloads": 686,
+   "error": null
+  },
+  {
+   "name": "@mgcrea/mcp-unifi-network",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40mgcrea%2Fmcp-unifi-network",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:34Z",
+   "downloads": 759,
+   "error": null
+  },
+  {
+   "name": "@tugudush/bitbucket-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40tugudush%2Fbitbucket-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:35Z",
+   "downloads": 821,
+   "error": null
+  },
+  {
+   "name": "@stevekaplanai/google-ai-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40stevekaplanai%2Fgoogle-ai-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:36Z",
+   "downloads": 2110,
+   "error": null
+  },
+  {
+   "name": "frappe-mcp-server",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/frappe-mcp-server",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:40Z",
+   "downloads": 2784,
+   "error": null
+  },
+  {
+   "name": "@euqns/nudge-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40euqns%2Fnudge-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:40Z",
+   "downloads": 1602,
+   "error": null
+  },
+  {
+   "name": "@primer/brand-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40primer%2Fbrand-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:42Z",
+   "downloads": 8343,
+   "error": null
+  },
+  {
+   "name": "@simplysf/simply-gitlab-mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40simplysf%2Fsimply-gitlab-mcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:42Z",
+   "downloads": 1614,
+   "error": null
+  },
+  {
+   "name": "@zombie-mermaid/mcp",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40zombie-mermaid%2Fmcp",
+   "http_status": 200,
+   "fetched_at": "2026-12-07T14:59:45Z",
+   "downloads": 2111,
+   "error": null
+  }
+ ]
+}

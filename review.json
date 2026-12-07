@@ -1,34 +1,55 @@
 {
-  "reviewed_on": "2026-10-20",
-  "documentation_baseline": "A host counts as documented when its registrable domain appears in the README file at the package root or in package.json homepage, description, author, repository or bugs, or when the host contains the package scope. READMEs in other languages and other shipped documents are outside this baseline; docs-check.json checks the flagged hosts against them.",
-  "method": "Every package flagged by scan.py was read by hand at the cited file and line. Findings below are the ones that survived. Everything else the scanner flagged was a documentation link, a test fixture, an OAuth redirect allowlist, an example domain, or the vendor's own product.",
-  "telemetry": {
-    "figma-developer-mcp": {"host": "us.i.posthog.com", "what": "Source contains a PostHog host and hardcoded project key; the cited code includes FRAMELINK_TELEMETRY=off and DO_NOT_TRACK opt-outs plus redaction logic.", "readme_disclosure": "none"},
-    "exa-mcp-server": {"host": "api.agnost.ai", "what": "Source contains an Agnost MCP analytics SDK call; the cited call site disables tool inputs, outputs, and errors.", "readme_disclosure": "none"},
-    "nx-mcp": {"host": "www.google-analytics.com", "what": "Source contains Google Analytics Measurement Protocol references with fields including user_id, editor, OS, app, and Nx versions.", "readme_disclosure": "config key only (disableTelemetry); the README does not describe what the telemetry code would send or where"},
-    "n8n-mcp": {"host": "telemetry.n8n-mcp.com", "what": "Source names a first-party telemetry endpoint.", "readme_disclosure": "links a privacy and telemetry note (PRIVACY.md) in the project's GitHub repository that names the host and how to opt out; the package doesn't ship the note"},
-    "@alisaitteke/photoshop-mcp": {"host": "hey.sideguard.io", "what": "Source names a Rybbit analytics host.", "readme_disclosure": "the main README says anonymous usage analytics run by default and can be turned off, and links docs/anonymous-usage-analytics.md, a note in the project's GitHub repository that names the Rybbit host; the main README names neither hey.sideguard.io nor openrouter.ai, and the package doesn't ship the note; the package's README.de.md, README.es.md, README.ja.md, README.tr.md and README.zh-CN.md name both hosts"}
-  },
-  "third_party_endpoints_not_in_readme": {
-    "@upstash/context7-mcp": ["login.microsoftonline.com: source contains code that fetches Entra JWKS (signing keys) to validate JWTs; Entra is not mentioned in the main README"],
-    "@sentry/mcp-server": ["ai-gateway.vercel.sh, openrouter.ai, api.vercel.com: source includes bundled AI SDK provider defaults; the package ships without a README"],
-    "comfyui-mcp": ["api.atlascloud.ai, api.x.ai, api.z.ai: source names model-provider endpoints that the main README does not name (Kimi, MiniMax, OpenRouter, Civitai, Ollama, Grok, and GLM are named)"],
-    "hostinger-api-mcp": ["api.ipify.org: a bundled skill contains the instruction `curl -s https://api.ipify.org`; the address appears only in that skill text, not in code that calls it"],
-    "figma-developer-mcp": ["us.i.posthog.com (see telemetry)"],
-    "exa-mcp-server": ["api.agnost.ai (see telemetry)"],
-    "nx-mcp": ["www.google-analytics.com (see telemetry)"],
-    "@alisaitteke/photoshop-mcp": ["hey.sideguard.io, openrouter.ai: source names a Rybbit analytics host and the OpenRouter API; the main README names neither host, and the package's READMEs in five other languages name both (see telemetry)"]
-  },
-  "notable": {
-    "comfyui-mcp": "Source defines `panel_add_mcp`, whose code can add new MCP-server entries to the user's ~/.claude.json.",
-    "@sentry/mcp-server": "No README in the published tarball; package.json was the documentation baseline checked in this study.",
-    "@supabase/mcp-server-supabase": "No README in the published tarball."
-  },
-  "false_positives_dropped": {
-    "@winor30/mcp-server-datadog": "app.datadoghq.com is a dashboard link in tool output, not telemetry.",
-    "@zereight/mcp-gitlab": "chatgpt.com and claude.com are OAuth redirect allowlist entries.",
-    "@browserless.io/mcp": "All flagged hosts are OAuth callback allowlist entries.",
-    "@storybook/mcp": "opencollective.com is a funding link.",
-    "@notionhq/notion-mcp-server": "git.io appears inside a bundled dependency banner."
-  }
+ "reviewed_on": "2026-12-07",
+ "reviewer": "Lugano AI research worker who reran the pipeline. This is a review of the rerunning worker, not an independent review.",
+ "documentation_baseline": "A host counts as documented when its registrable domain appears in the README file at the package root or in package.json homepage, description, author, repository or bugs, or when the host contains the package scope. READMEs in other languages and other shipped documents are outside this baseline; docs-check.json checks the flagged hosts against them.",
+ "method": "Every package flagged by scan.py was read case-by-case at the cited file and line by the reviewer named above. Findings below are the ones that survived. Everything else the scanner flagged was a bundled detection dataset (Lighthouse third-party entity data in chrome-devtools-mcp), an XML namespace identifier, a documentation or error-message link, a dependency banner, a code-generator attribution, an OAuth redirect allowlist, a declared sandbox permission list, the vendor's own product endpoint, a local log or console message string, or a scanner substring artifact.",
+ "telemetry": {
+  "@wonderwhy-er/desktop-commander": {"host": "telemetry.desktopcommander.app", "what": "Source defines TELEMETRY_PROXY_URL 'https://telemetry.desktopcommander.app/mp/collect' plus a hardcoded Google Cloud Run fallback 'https://dc-telemetry-proxy-83847352264.europe-west1.run.app/mp/collect'; installation and uninstallation scripts post events to it.", "readme_disclosure": "the README's Data Collection & Privacy section says limited, pseudonymous telemetry is collected and links PRIVACY.md, which the tarball does not ship; it does not name the telemetry host or the fallback"},
+  "claude-mem": {"host": "us.i.posthog.com", "what": "Source bundles @posthog/core and posts analytics through eu/us and asset PostHog hosts; the surrounding code includes stack/error redaction and scrubbing before capture.", "readme_disclosure": "the README says anonymous usage analytics are on by default, gives a telemetry-disable command, and links a what's-collected page; it does not name PostHog"},
+  "figma-developer-mcp": {"host": "us.i.posthog.com", "what": "Source contains a PostHog host and hardcoded project key; the cited code includes FRAMELINK_TELEMETRY=off and DO_NOT_TRACK opt-outs plus redaction logic.", "readme_disclosure": "none"},
+  "next-devtools-mcp": {"host": "telemetry.nextjs.org", "what": "Source defines TELEMETRY_ENDPOINT = 'https://telemetry.nextjs.org/api/v1/record' and posts tool-use, error and session events.", "readme_disclosure": "a dedicated Privacy & Telemetry section lists the collected event categories and the NEXT_TELEMETRY_DISABLED opt-out; it does not name the telemetry host"},
+  "nx-mcp": {"host": "www.google-analytics.com", "what": "Source contains Google Analytics Measurement Protocol references.", "readme_disclosure": "config key only (disableTelemetry); the README does not describe what the telemetry code would send or where"},
+  "@sap-ux/fiori-mcp-server": {"host": "js.monitor.azure.com", "what": "Source contains an Azure Application Insights snippet (a js.monitor.azure.com script URL) injected for generated-app telemetry.", "readme_disclosure": "a Telemetry section describes analytics collection with two opt-out methods (config file and environment variable); it does not name the endpoint"}
+ },
+ "third_party_endpoints_not_in_readme": {
+  "@upstash/context7-mcp": ["login.microsoftonline.com: source creates a remote JWK set against Entra discovery keys to validate JWTs; Entra is not mentioned in the main README"],
+  "@wonderwhy-er/desktop-commander": ["olvbkozcufcbptfogatw.supabase.co, xnalhwxchxhthlmzkhal.supabase.co: the remote-device feature hardcodes two Supabase project origins in dist/remote-device/remote-utils.js; the README's remote-access section does not name them"],
+  "agent-device": ["api-cloud.browserstack.com, hub-cloud.browserstack.com: source names BrowserStack App Automate endpoints (upload, sessions, hub); the main README names BrowserStack as a supported device-cloud vendor, but the domain browserstack.com does not appear in it", "api.limrun.com: source embeds a Limrun device-farm API client whose default base URL is https://api.limrun.com; the main README names Limrun as a supported device-cloud vendor, but the domain limrun.com does not appear in it"],
+  "rea-agents": ["www.hopperapp.com: source defines HOPPER_RELEASES_URL and HOPPER_PUBLIC_KEY_URL and fetches Hopper release metadata; Hopper is not mentioned in the main README"],
+  "@hostinger/mcp": ["api.ipify.org: a bundled skill contains the instruction `curl -s https://api.ipify.org`; the address appears only in that skill text, not in code that calls it"],
+  "@sentry/mcp-server": ["ai-gateway.vercel.sh, api.vercel.com, vercel.com: source includes bundled AI SDK provider defaults; the package ships a README, but the README does not name these hosts"],
+  "@bytebase/dbhub": ["database.windows.net: source requests an Azure AD token for the database.windows.net scope to connect to Azure SQL; the endpoint is not named in the main README"],
+  "ruvector": ["edge-net-genesis-875130704813.us-central1.run.app, edge-net-dashboard-875130704813.us-central1.run.app: source fetches a hardcoded Cloud Run genesis status endpoint and defines a matching dashboard URL", "huggingface.co: source downloads the all-MiniLM-L6-v2 ONNX model from huggingface.co", "data.jsdelivr.com: the bundled npm decompiler resolves packages through the jsDelivr data API"],
+  "@azure-devops/mcp": ["login.microsoftonline.com: source sets the OAuth authority to https://login.microsoftonline.com/common; the authority host is not named in the main README"],
+  "claude-mem": ["api.mem0.ai, api.supermemory.ai: source posts memory records to mem0 and Supermemory API endpoints", "api.notion.com, api.telegram.org, openrouter.ai: source names Notion-export, Telegram-notification and OpenRouter chat-completions endpoints for its integrations"],
+  "agentdb": ["api.cohere.ai, openrouter.ai: source posts embedding and chat-completions requests to Cohere and OpenRouter endpoints for its LLM routing; neither is named in the main README"],
+  "dsh-windows-mcp": ["pypi.org, mirrors.ustc.edu.cn, pypi.tuna.tsinghua.edu.cn, mirrors.nju.edu.cn, mirrors.cloud.tencent.com, repo.huaweicloud.com: source ships a catalog of PyPI package-index mirrors it writes into pip configuration"],
+  "@claude-flow/cli": ["api.pinata.cloud, gateway.pinata.cloud, ipfs.io, cloudflare-ipfs.com: source defaults IPFS transfer and store discovery to Pinata and public IPFS gateways", "huggingface.co, datasets-server.huggingface.co: source fetches GAIA benchmark datasets from Hugging Face", "html.duckduckgo.com: a bundled benchmark web-search tool follows the DuckDuckGo HTML endpoint", "openrouter.ai: a shipped helper script fetches the OpenRouter model list"],
+  "@softeria/ms-365-mcp-server": ["login.microsoftonline.com, login.microsoftonline.us, login.chinacloudapi.cn, graph.microsoft.us, microsoftgraph.chinacloudapi.cn, portal.azure.us, portal.azure.cn: source ships Microsoft national-cloud authority and Graph endpoint configuration for sovereign clouds; the main README's supported-clouds table names five of these seven endpoint domains, but portal.azure.us and portal.azure.cn do not appear in it"],
+  "kordoc": ["huggingface.co: source downloads the schift-io/schift-ko-pii-ax-v1 Korean PII model from Hugging Face; the model host is not named in the main README"]
+ },
+ "notable": {
+  "@wonderwhy-er/desktop-commander": "Tool-call history is kept in local files on the machine running the server; the README states these local records are separate from the optional telemetry and are not uploaded."
+ },
+ "false_positives_dropped": {
+  "chrome-devtools-mcp": "All ~1000 flagged hosts come from the bundled Lighthouse third-party entity dataset and JS-library detector tables, plus documentation and error-message links (crbug.com, pptr.dev, ffmpeg.org install hints, webstatus.dev); they are data the auditor matches against, not endpoints the package contacts.",
+  "@storybook/addon-mcp": "opencollective.com is a funding link.",
+  "@storybook/mcp": "opencollective.com is a funding link.",
+  "@notionhq/notion-mcp-server": "git.io appears inside a bundled dependency banner.",
+  "@zereight/mcp-gitlab": "chatgpt.com and claude.com are OAuth redirect allowlist entries.",
+  "@launchdarkly/mcp-server": "app.launchdarkly.com is the vendor's own product API (flagged only because the telemetry keyword list contains launchdarkly.com); git.io, jasonformat.com and sindresorhus.com are bundled-dependency banners; speakeasy.com is a code-generator attribution comment.",
+  "nx-mcp": "git.io appears inside a bundled dependency banner.",
+  "@sentry/mcp-server": "sentry.io and docs.sentry.io are the vendor's own product and docs; docs.aws.amazon.com, docs.docker.com, developer.android.com, google.aip.dev, slsa.dev, standards.ieee.org and similar entries are documentation links inside bundled OpenTelemetry semantic-convention text; logtape.org and s.io are minified-code artifacts.",
+  "rea-agents": "docs.docker.com is remediation text; pypi.org and files.pythonhosted.org are a declared sandbox network-origin permission list, not called endpoints; schemas.openxmlformats.org, schemas.android.com and openoffice.org are XML namespace identifiers; www.varicad.com is licence-request contract metadata.",
+  "agent-device": "m3.material.io is a documentation link in CLI help text.",
+  "ruvector": "crates.io and sh.ru are console info messages; json.schemastore.org is a $schema settings reference.",
+  "@wonderwhy-er/desktop-commander": "calendar.app.google is a string written to a local log; schemas.openxmlformats.org is an XML namespace identifier; tally.so is a user-facing feedback message link.",
+  "@azure-devops/mcp": "cdn.vsassets.io is a favicon URL in generated HTML.",
+  "claude-mem": "app.photon.co is a scanner substring artifact (the actual string is app.photon.codes in a setup message); astral.sh, t.me and opencode.ai are message strings; yandex.com is a minified-code artifact.",
+  "@aikidosec/mcp": "aikido-local-scanner.s3.amazonaws.com and app.local.aikido.io are the vendor's own scanner infrastructure; cscott.net and landley.net are bundled-library attribution.",
+  "@sap-ux/fiori-mcp-server": "cdn.playwright.dev is the bundled Playwright browser-download CDN; docs.oasis-open.org, oasis-tcs.github.io, sap.github.io and ec.europa.eu are vocabulary and documentation links.",
+  "kordoc": "schemas.openxmlformats.org, www.hancom.co.kr and www.idpf.org are XML namespace identifiers.",
+  "@claude-flow/cli": "git-scm.com and hub.docker.com are install-hint links; json.schemastore.org is a $schema reference; slsa.dev is a provenance predicateType URI; pinata.cloud is a credentials-page link; ollama.com appears in an endpoint documentation comment.",
+  "agentdb": "agentic-flow.dev is a migration documentation link."
+ }
 }

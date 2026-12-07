@@ -1,0 +1,6 @@
+# Local pipeline I/O: packages are downloaded and extracted locally (see README).
+pkgs/
+tarballs/
+__pycache__/
+*.log
+WORKER-REPORT.md
