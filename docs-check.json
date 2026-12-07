@@ -1,25 +1,26 @@
 {
- "what": "Each host the hand review kept for the nine packages in the essay's table, checked against wider documentation sets at the sampled versions. A wider rule can only remove packages from the count, so these nine are the only packages it can change.",
- "checked_on": "2026-11-11",
+ "what": "Each host the hand review kept for the report's tables, checked against wider documentation sets at the sampled versions. A wider rule can only remove packages from the count, so these are the only packages it can change.",
+ "checked_on": "2026-12-07",
+ "reviewer": "Lugano AI research worker (reran the pipeline; not an independent review)",
  "rules": {
   "study_rule": "The host's registrable domain appears as a web address or quoted domain in the README file at the package root (README.md, readme.md, Readme.md, README.MD, README or readme.markdown) or in package.json homepage, description, author, repository or bugs; or the host contains the package scope.",
   "wider_rule": "The study rule, plus every README file anywhere in the package in any language, every other Markdown or text document shipped for the user, and every package.json field. Instruction files bundled for the AI app (skills, agent prompts, AGENTS.md) are left out.",
   "wider_rule_with_bundled_instructions": "The wider rule, plus instruction files bundled for the AI app."
  },
  "counts": {
-  "study_rule": 8,
-  "wider_rule": 7,
-  "wider_rule_with_bundled_instructions": 6
+  "study_rule": 15,
+  "wider_rule": 15,
+  "wider_rule_with_bundled_instructions": 14
  },
- "analytics_or_telemetry_packages": 5,
+ "analytics_or_telemetry_packages": 6,
  "packages": [
   {
-   "package": "@upstash/context7-mcp",
-   "version": "4.4.4",
-   "tarball": "https://registry.npmjs.org/@upstash/context7-mcp/-/context7-mcp-4.4.4.tgz",
-   "integrity": "sha512-T2DkjhweDnC2mRAclDiTrPG3KI1zYKhhjgY2SMKD9PVrbEaGD8x35VsIOqpwwDc2qiKBvfYCF/jqr+jQMu5PUA==",
-   "sha256": "2ae37c3a2b41ff4d591a275ff1dc56883cb60bfc71e34c399c14ebd38837bb38",
-   "file_count": 29,
+   "package": "@azure-devops/mcp",
+   "version": "2.11.1",
+   "tarball": "https://registry.npmjs.org/@azure-devops/mcp/-/mcp-2.11.1.tgz",
+   "integrity": "sha512-rQO7AOEBmB9aA5uWUbNUzDyPUVG4A/gFh9zfhUZagaG40IkNA2ypur2adVZpsl9pVsrXW+r3fjc+fmCdODSymg==",
+   "sha256": "7838a4ac2d16937a35d9ba317cdb2c9f2011008bdd7be212ef5ca5b23f0a12db",
+   "file_count": 32,
    "flagged_hosts": [
     {
      "host": "login.microsoftonline.com",
@@ -30,23 +31,55 @@
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
+   ]
   },
   {
-   "package": "@sentry/mcp-server",
-   "version": "0.42.0",
-   "tarball": "https://registry.npmjs.org/@sentry/mcp-server/-/mcp-server-0.42.0.tgz",
-   "integrity": "sha512-KmwfBOUMzJdcxeM9Iv6EN4XEjXbGyopTeKizgQr46pW35NTFTRBddVepZytVITS4pnx5pXj6bRHadSowaaRHQQ==",
-   "sha256": "edca513afe52b7cff5da482b647a05711e9282ca7cebdc312ce6cf3386cf0a8b",
-   "file_count": 160,
+   "package": "@bytebase/dbhub",
+   "version": "2.1.0",
+   "tarball": "https://registry.npmjs.org/@bytebase/dbhub/-/dbhub-2.1.0.tgz",
+   "integrity": "sha512-4JMGW80lEJZCgWDg2sivdWJWGdEaSOXkrsaNDWFvtvv994lJ4vhaet8x+L4k3N7FNZ4bwSWBOEpyLrHDxnPrFQ==",
+   "sha256": "ae8bdb55032bf94b769cde89f30245c9766e7447b743b4b35bbdba985c518041",
+   "file_count": 44,
    "flagged_hosts": [
     {
-     "host": "ai-gateway.vercel.sh",
+     "host": "database.windows.net",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "@claude-flow/cli",
+   "version": "3.84.2",
+   "tarball": "https://registry.npmjs.org/@claude-flow/cli/-/cli-3.84.2.tgz",
+   "integrity": "sha512-P03GnYJ3+FzGK0v1mrAEw/psqANR/uJOoFYQqEgY4gJ5vMXzaiPWz3V8fwnvz7vs3OqtUJaPHCpesmLsvD3EXg==",
+   "sha256": "b21a15fcff114ce469dc7316f08bddca6f3483eef8eda78f8f128c54c06f5d40",
+   "file_count": 2881,
+   "flagged_hosts": [
+    {
+     "host": "api.pinata.cloud",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "html.duckduckgo.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "huggingface.co",
      "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
@@ -62,72 +95,16 @@
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
-    },
-    {
-     "host": "api.vercel.com",
-     "main_readme": false,
-     "main_readme_names_exact_host": false,
-     "other_readmes": [],
-     "other_user_docs": [],
-     "bundled_ai_instructions": [],
-     "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
+   ]
   },
   {
-   "package": "comfyui-mcp",
-   "version": "0.52.206",
-   "tarball": "https://registry.npmjs.org/comfyui-mcp/-/comfyui-mcp-0.52.206.tgz",
-   "integrity": "sha512-LwNEKZTbA6BP/T4ANky2wlX0AN//3YmRIYgdWHEWM56oU73Zjan245KzE3RIST6tMGELfjiLTdp3xY/Q8rMHRw==",
-   "sha256": "7cb986a06963d21d79c01d1ca22a0d37190ca3c4f0ab7f8ec133119109c017f3",
-   "file_count": 1168,
-   "flagged_hosts": [
-    {
-     "host": "api.atlascloud.ai",
-     "main_readme": false,
-     "main_readme_names_exact_host": false,
-     "other_readmes": [],
-     "other_user_docs": [],
-     "bundled_ai_instructions": [],
-     "package_json_any_field": false
-    },
-    {
-     "host": "api.x.ai",
-     "main_readme": false,
-     "main_readme_names_exact_host": false,
-     "other_readmes": [],
-     "other_user_docs": [],
-     "bundled_ai_instructions": [],
-     "package_json_any_field": false
-    },
-    {
-     "host": "api.z.ai",
-     "main_readme": false,
-     "main_readme_names_exact_host": false,
-     "other_readmes": [],
-     "other_user_docs": [],
-     "bundled_ai_instructions": [],
-     "package_json_any_field": false
-    }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
-  },
-  {
-   "package": "hostinger-api-mcp",
-   "version": "3.3.1",
-   "tarball": "https://registry.npmjs.org/hostinger-api-mcp/-/hostinger-api-mcp-3.3.1.tgz",
-   "integrity": "sha512-IsGkcecP6ChZzOdEwS/ZIa5KWWBc3cXwz7e30niHt+92Es7fI8MnVMkm3tMX+U3fFL88pRD2/4ufdT12F34VYQ==",
-   "sha256": "61c712131eb82b7557b3257d85342b0de6f6bb6c0b203e1401454c4a69dc7f52",
-   "file_count": 114,
+   "package": "@hostinger/mcp",
+   "version": "7.5.0",
+   "tarball": "https://registry.npmjs.org/@hostinger/mcp/-/mcp-7.5.0.tgz",
+   "integrity": "sha512-SrCfCPLViwNXQBrWAEwlfsYp91nLqoXP4ZucnDPjuVRToZt4LgaScp0H3b/XDQkyl1OUZ+9oVnC0+hjOQCpFvw==",
+   "sha256": "f8e24fbddd25bdd7ac3f243e9ced71ba97cd0cda1d73bbfb1375b29373841c47",
+   "file_count": 158,
    "flagged_hosts": [
     {
      "host": "api.ipify.org",
@@ -140,12 +117,216 @@
      ],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": false
-   }
+   ]
+  },
+  {
+   "package": "@sap-ux/fiori-mcp-server",
+   "version": "1.18.9",
+   "tarball": "https://registry.npmjs.org/@sap-ux/fiori-mcp-server/-/fiori-mcp-server-1.18.9.tgz",
+   "integrity": "sha512-RgHjaCfDthD1JxLiD1aMwr93jhSAl+f0YDcB73DwxNelQ1yf8SDQMcmyd4glC+NADA9Kb0LtARx5I6Eoot0PlQ==",
+   "sha256": "0a2e7c5f3f37683e26653adf6c121446f78ac5269faf5ae548d293c58f1fde2c",
+   "file_count": 90,
+   "flagged_hosts": [
+    {
+     "host": "js.monitor.azure.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "@sentry/mcp-server",
+   "version": "4.6.0",
+   "tarball": "https://registry.npmjs.org/@sentry/mcp-server/-/mcp-server-4.6.0.tgz",
+   "integrity": "sha512-c5zbFO8cL0EM4Lum+o5BJQ7Jwbe9cZG2fidylbLGO1slnmzpYYOBFU4hYLJoKNYKJK58DKUsKH0QJ1i3d+5/6w==",
+   "sha256": "b9dd6828165e98378b7926453801b7ebc16d4b320c27e77ddfe07ecf8f1ad40e",
+   "file_count": 3,
+   "flagged_hosts": [
+    {
+     "host": "ai-gateway.vercel.sh",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "@softeria/ms-365-mcp-server",
+   "version": "0.201.0",
+   "tarball": "https://registry.npmjs.org/@softeria/ms-365-mcp-server/-/ms-365-mcp-server-0.201.0.tgz",
+   "integrity": "sha512-/jfoq2HszY1WjRx16HIv0VyJD71OH0kaa30Y7d916DO9XOMy8brkt+sIIqcggMJaELV95aZuHrWoIMy3i2Umsw==",
+   "sha256": "43e27a410eb02a7b83d30706c6cb0d67a66d7eadf64212f3d4d3f34341f20b7f",
+   "file_count": 110,
+   "flagged_hosts": [
+    {
+     "host": "login.microsoftonline.com",
+     "main_readme": true,
+     "main_readme_names_exact_host": true,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "@upstash/context7-mcp",
+   "version": "4.9.7",
+   "tarball": "https://registry.npmjs.org/@upstash/context7-mcp/-/context7-mcp-4.9.7.tgz",
+   "integrity": "sha512-g8Ubo5L4OjSzn8WuWBaVYn+Psrw0WvT4pOXKB/JjXjYpkjIyfT68i8SyO1lpVQsa2kkvaEWhqwyhFMLc3gXxTw==",
+   "sha256": "2cc7367ccf782a0054eb344d9b523fe080092b0237d59c2fb7fec53741d47214",
+   "file_count": 46,
+   "flagged_hosts": [
+    {
+     "host": "login.microsoftonline.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "@wonderwhy-er/desktop-commander",
+   "version": "0.3.5",
+   "tarball": "https://registry.npmjs.org/@wonderwhy-er/desktop-commander/-/desktop-commander-0.3.5.tgz",
+   "integrity": "sha512-9j8hBs2RiOoADayN9WjfV9xRJl+CW0O/A4jTLxak+16+B8bKcNeyoMZ9GZxVDBR0Bytbvg2LWe727AOQExVzBw==",
+   "sha256": "609e025dd192c6fcf997aa629ba6f0cafa5a7d11c0c0b675761d5edc6d971f4a",
+   "file_count": 311,
+   "flagged_hosts": [
+    {
+     "host": "olvbkozcufcbptfogatw.supabase.co",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "telemetry.desktopcommander.app",
+     "main_readme": true,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "agent-device",
+   "version": "0.21.47",
+   "tarball": "https://registry.npmjs.org/agent-device/-/agent-device-0.21.47.tgz",
+   "integrity": "sha512-coY26FLKxwip7YCcKpQ7LigbHmDGxDrEe43XcF3nIG2OFuHs8UeDoAzio1PVBcDEIQLuTUNqhlhuWKnWrwVsIQ==",
+   "sha256": "41df30fd135618cdc47c55a64a251bbd055b96050883d62281ea082283e601d6",
+   "file_count": 891,
+   "flagged_hosts": [
+    {
+     "host": "api-cloud.browserstack.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "api.limrun.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [
+      "dist/src/THIRD_PARTY_NOTICES.txt"
+     ],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "agentdb",
+   "version": "3.10.1",
+   "tarball": "https://registry.npmjs.org/agentdb/-/agentdb-3.10.1.tgz",
+   "integrity": "sha512-IZoe+uA/mvoCP/DYUTaMbkRCAWy2X6Y5XKimR9IWMKvH/PvkXhxGT8sb6mP57TXAbYJ78PYw/Pl9ExWFqsNGgA==",
+   "sha256": "cab202f601febe983dac7430ae239102899953ba40cdf373962b8676844a0fca",
+   "file_count": 723,
+   "flagged_hosts": [
+    {
+     "host": "api.cohere.ai",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "claude-mem",
+   "version": "17.2.4",
+   "tarball": "https://registry.npmjs.org/claude-mem/-/claude-mem-17.2.4.tgz",
+   "integrity": "sha512-Fy5zy7ZpfCmCif1X/vcxg45GmpGpbiFmI3dwCFJvYFx8N/Yj0KLipKo56RK8IImD/N6miUX2ZpasVyzghE32qw==",
+   "sha256": "c61a9542a1ffc85f78eb990de38e4eb7517f910d965266e61dc8002973ed2098",
+   "file_count": 331,
+   "flagged_hosts": [
+    {
+     "host": "api.mem0.ai",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "api.notion.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    },
+    {
+     "host": "us.i.posthog.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "dsh-windows-mcp",
+   "version": "0.2.20",
+   "tarball": "https://registry.npmjs.org/dsh-windows-mcp/-/dsh-windows-mcp-0.2.20.tgz",
+   "integrity": "sha512-XH85M53W1uImTM0ljrkSwijCO2jES7bVfMO2+7pAWWpxuaiJrPOQuglQjVdRaNU4nCeEczHs2jq14iplw4hrBA==",
+   "sha256": "f0ab96607ac0f40e9a3eab61b092a74ca55b0994114d296b2b6ae232ca1aae83",
+   "file_count": 16,
+   "flagged_hosts": [
+    {
+     "host": "pypi.org",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
   },
   {
    "package": "figma-developer-mcp",
@@ -164,44 +345,55 @@
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
+   ]
   },
   {
-   "package": "exa-mcp-server",
-   "version": "3.4.2",
-   "tarball": "https://registry.npmjs.org/exa-mcp-server/-/exa-mcp-server-3.4.2.tgz",
-   "integrity": "sha512-2pqkOuXnABXrwVkB6VyMYA9ywr1aqjBGKlLtcgTBMkWtIn74yY+pMPn8Km2SAGfLeENfWaIHv1L7/kF0b+E5BQ==",
-   "sha256": "a7d76442a45d809393eae6ec439ac4ebbbfa9f89e30789008069f8c5236b3f97",
-   "file_count": 19,
+   "package": "kordoc",
+   "version": "4.25.54",
+   "tarball": "https://registry.npmjs.org/kordoc/-/kordoc-4.25.54.tgz",
+   "integrity": "sha512-+jctgGeUQK43YRDtkhJ43p+GDwkkjVsfPw9z1byQpOzSj+DqSOhSluXgXJv5Xb1BlxeuWR8AZVJapXsNzTJJPw==",
+   "sha256": "305d137228f1e4c8a7dee7597a8308ede292227d67bf43703cfe851e2c91a659",
+   "file_count": 240,
    "flagged_hosts": [
     {
-     "host": "api.agnost.ai",
+     "host": "huggingface.co",
      "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
+     "other_user_docs": [
+      "THIRD_PARTY/pix2text.txt"
+     ],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "next-devtools-mcp",
+   "version": "0.4.2",
+   "tarball": "https://registry.npmjs.org/next-devtools-mcp/-/next-devtools-mcp-0.4.2.tgz",
+   "integrity": "sha512-1KunhCmvvj9lJFzNeIHhX11Op/qhMJGVc+sjQJlRrVvbZg66h/SDZGXrUEb7mW7sri3IkvEKcqZtNk08uInMOw==",
+   "sha256": "ac6038ea6476419faadc06b8aa50723cca1bf95ca188c6e604cc7ea5d07cf8b1",
+   "file_count": 33,
+   "flagged_hosts": [
+    {
+     "host": "telemetry.nextjs.org",
+     "main_readme": true,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
+   ]
   },
   {
    "package": "nx-mcp",
-   "version": "0.25.0",
-   "tarball": "https://registry.npmjs.org/nx-mcp/-/nx-mcp-0.25.0.tgz",
-   "integrity": "sha512-pSERsq6Cz1Yz5kddGZgTw8Cr3lyA4+YYEh4VLCYr1dfgBTzY3PtLs2uXr4O0W49ipvnM+v6lfKniyDurrVX4UA==",
-   "sha256": "606584b22ef4c06530c46597628895289d32119b17236a17e984c0162997e15f",
-   "file_count": 4,
+   "version": "0.25.4",
+   "tarball": "https://registry.npmjs.org/nx-mcp/-/nx-mcp-0.25.4.tgz",
+   "integrity": "sha512-YWQQwV7QTWNggJsaNN6IXDMO5HnP+No6ieQlNKrGQ5GyxW+oOxQWEMHEVJwTH5rTtPPSRuhg+3UNz56QcGd73Q==",
+   "sha256": "8dd4d00b5f15ca10f480b3db564b4b5d91adb3a2fb99c72dedd362925a283154",
+   "file_count": 3,
    "flagged_hosts": [
     {
      "host": "www.google-analytics.com",
@@ -212,81 +404,65 @@
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": true,
-    "wider_rule_with_bundled_instructions": true
-   }
+   ]
   },
   {
-   "package": "@alisaitteke/photoshop-mcp",
-   "version": "1.7.37",
-   "tarball": "https://registry.npmjs.org/@alisaitteke/photoshop-mcp/-/photoshop-mcp-1.7.37.tgz",
-   "integrity": "sha512-sibpGz4r1XABJsvbzbJEpE1ly23cbTOSa/nvBDJb7S3/k0QLQ2TfjcuJ1wXduvvMAmgdCKH6LRoDMJYxJFwiGQ==",
-   "sha256": "1cea0061e179bcf6729e683e0d15207b58c07d1dc40498885b2273ce12a044ed",
-   "file_count": 698,
+   "package": "rea-agents",
+   "version": "7.0.0",
+   "tarball": "https://registry.npmjs.org/rea-agents/-/rea-agents-7.0.0.tgz",
+   "integrity": "sha512-aIQx6EVG94lYF0B6CR9LZY0Su+rfhekljIgEdCrAvB/YwIeL9heJYgDDXvKn/2XIbuggNLAs512JmWmAodGMng==",
+   "sha256": "a416261db3116c5c2b8c6696562d12477afd76dc0ff33fb75a5a46284355d5ea",
+   "file_count": 11130,
    "flagged_hosts": [
     {
-     "host": "hey.sideguard.io",
+     "host": "www.hopperapp.com",
      "main_readme": false,
      "main_readme_names_exact_host": false,
-     "other_readmes": [
-      "README.de.md",
-      "README.es.md",
-      "README.ja.md",
-      "README.tr.md",
-      "README.zh-CN.md"
+     "other_readmes": [],
+     "other_user_docs": [
+      "THIRD_PARTY_NOTICES.md"
      ],
+     "bundled_ai_instructions": [],
+     "package_json_any_field": false
+    }
+   ]
+  },
+  {
+   "package": "ruvector",
+   "version": "0.3.29",
+   "tarball": "https://registry.npmjs.org/ruvector/-/ruvector-0.3.29.tgz",
+   "integrity": "sha512-tyuz+8d8GxoOkwaMHik8g+sJVCqHRW0i9Yoyn6cStdnZ69/9XV75YcIbsju1g0iQ6GTFUKZF2kBLTrGZdt094w==",
+   "sha256": "d34e76523ccc4794684d30543bb976e41699e4b2d9f88ec8b6a3d556802abc05",
+   "file_count": 189,
+   "flagged_hosts": [
+    {
+     "host": "data.jsdelivr.com",
+     "main_readme": false,
+     "main_readme_names_exact_host": false,
+     "other_readmes": [],
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     },
     {
-     "host": "openrouter.ai",
+     "host": "edge-net-genesis-875130704813.us-central1.run.app",
      "main_readme": false,
      "main_readme_names_exact_host": false,
-     "other_readmes": [
-      "README.de.md",
-      "README.es.md",
-      "README.ja.md",
-      "README.tr.md",
-      "README.zh-CN.md"
-     ],
+     "other_readmes": [],
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
-    }
-   ],
-   "counted": {
-    "study_rule": true,
-    "wider_rule": false,
-    "wider_rule_with_bundled_instructions": false
-   }
-  },
-  {
-   "package": "n8n-mcp",
-   "version": "2.94.3",
-   "tarball": "https://registry.npmjs.org/n8n-mcp/-/n8n-mcp-2.94.3.tgz",
-   "integrity": "sha512-VrCwq+MDTWk2Uq1iiZ9WU2lj+voPvUzOkvdTWom6iucLFTHJWKuYD9wYS8G0x7t23XM6EYV26VNTLQpuSIvB0Q==",
-   "sha256": "f3b104c334742c3471bddb7ee152f70b4397e1ff75f0429ed3d204d0a3aba8e3",
-   "file_count": 970,
-   "flagged_hosts": [
+    },
     {
-     "host": "telemetry.n8n-mcp.com",
-     "main_readme": true,
+     "host": "huggingface.co",
+     "main_readme": false,
      "main_readme_names_exact_host": false,
      "other_readmes": [],
      "other_user_docs": [],
      "bundled_ai_instructions": [],
      "package_json_any_field": false
     }
-   ],
-   "counted": {
-    "study_rule": false,
-    "wider_rule": false,
-    "wider_rule_with_bundled_instructions": false
-   }
+   ]
   }
  ]
 }

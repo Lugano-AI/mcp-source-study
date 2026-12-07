@@ -1,0 +1,1019 @@
+{
+ "run_date": "2026-12-07",
+ "download_window": "2026-11-07:2026-12-06 (inclusive)",
+ "identity": "union = lookup_failures + excluded + selected + not_selected_below_top_50",
+ "per_query_raw": {
+  "mcp server": 250,
+  "mcp-server": 250,
+  "keywords:mcp": 250,
+  "model context protocol server": 250
+ },
+ "raw_total_hits": 1000,
+ "duplicates_across_queries": 249,
+ "union": 707,
+ "lookup_failures": 1,
+ "excluded": 109,
+ "eligible_after_exclusions": 597,
+ "selected": 50,
+ "not_selected_below_top_50": 547,
+ "not_selected_names": [
+  "@tacticlaunch/mcp-linear",
+  "@cnbcool/mcp-server",
+  "@currents/mcp",
+  "@letoribo/mcp-graphql-enhanced",
+  "@hubspot/mcp-server",
+  "@zencoderai/slack-mcp-server",
+  "@eslint/mcp",
+  "gitnexus",
+  "chelaile-mcp-server",
+  "slack-mcp-server",
+  "kubernetes-mcp-server",
+  "n8n-mcp",
+  "@cap-js/mcp-server",
+  "mcp-hello-world",
+  "@serdnaley/metabase-mcp",
+  "@drawio/mcp",
+  "@brave/brave-search-mcp-server",
+  "@mcp-use/cli",
+  "mcp-vision-server",
+  "@ericthered926/duckduckgo-mcp-server",
+  "dsh-free-search",
+  "@vantasdk/vanta-mcp-server",
+  "@xeroapi/xero-mcp-server",
+  "exa-mcp-server",
+  "@azure/mcp-darwin-arm64",
+  "kubernetes-mcp-server-linux-amd64",
+  "@automattic/mcp-wordpress-remote",
+  "@hasna/todos",
+  "@hypothesi/tauri-mcp-server",
+  "frog",
+  "@apify/actors-mcp-server",
+  "rsshub",
+  "@winor30/mcp-server-datadog",
+  "@stacksjs/ai",
+  "@microsoft/jsts-upgrade-assistant",
+  "tlaplus-mcp",
+  "@antv/mcp-server-chart",
+  "critical",
+  "@anyproto/anytype-mcp",
+  "pptx-viewer-mcp",
+  "@traceloop/instrumentation-mcp",
+  "@paperclipai/mcp-server",
+  "@microsoft/clarity-mcp-server",
+  "@statelyai/mcp",
+  "@pascal-app/lingo",
+  "decocms",
+  "mockserver-node",
+  "mcp-server-axiom",
+  "mcp-server-kubernetes",
+  "mcp-echo-server",
+  "dsh-windows-parallel-mcp",
+  "@browserstack/mcp-server",
+  "@k2b/fibel",
+  "figma-console-mcp",
+  "convex-mcp-gateway",
+  "@bike4mind/cli",
+  "axe-mcp-server",
+  "@next-ai-drawio/mcp-server",
+  "@browsermcp/mcp",
+  "dynoxide",
+  "@inkeep/open-knowledge",
+  "@nestjs/mcp",
+  "@tableau/mcp-server",
+  "@hasna/skills",
+  "@larksuiteoapi/lark-mcp",
+  "@cloudbase/cloudbase-mcp",
+  "endform",
+  "openapi-mcp-generator",
+  "@docmd/api",
+  "@fanyangmeng/ghost-mcp",
+  "@foldkit/devtools-mcp",
+  "@datadog/pi-plugin",
+  "@coding-solo/godot-mcp",
+  "backlog-mcp-server",
+  "@zgeoff/mcp-auth",
+  "@benborla29/mcp-server-mysql",
+  "opencode-mcp",
+  "malicious-mcp-server",
+  "cotal-ai",
+  "freee-mcp",
+  "mcp-brave-search",
+  "@meshy-ai/meshy-mcp-server",
+  "@hasna/projects",
+  "@google-cloud/gcloud-mcp",
+  "@hasna/mementos",
+  "usewebmcp",
+  "tavily-mcp",
+  "@nanonets/graft",
+  "@hasna/conversations",
+  "@google-cloud/observability-mcp",
+  "@claude-flow/plugin-gastown-bridge",
+  "scryfall-mcp-server",
+  "agentix-cli",
+  "@agimon-ai/po-logsink",
+  "@mui/mcp",
+  "@cedar-policy/mcp-schema-generator-wasm",
+  "@taiga-ai/mcp-server",
+  "12306-mcp",
+  "tidewave",
+  "@orpc/mcp",
+  "@flyle/ai-cx-mcp",
+  "@phantom/mcp-server",
+  "@aashari/mcp-server-atlassian-jira",
+  "ffmpeg-skill",
+  "@mcpjam/cli",
+  "@convex-dev/mcp",
+  "@botbuddy/cli",
+  "@voltagent/mcp-server",
+  "@minecraft/creator-tools",
+  "@togglhq/mcp",
+  "@gongrzhe/server-gmail-autoauth-mcp",
+  "argocd-mcp",
+  "@hasna/connectors",
+  "@knip/mcp",
+  "@microsoft/postgres-mcp",
+  "@decap/cli",
+  "@forestadmin/mcp-server",
+  "@thirdstrandstudio/mcp-figma",
+  "@smartbear/mcp",
+  "@mastergo/magic-mcp",
+  "@aralroca/gui-agent",
+  "@transcend-io/mcp-server-base",
+  "@hasna/files",
+  "mcps-logger",
+  "tiny-stdio-mcp-server",
+  "ssh-mcp",
+  "@transcend-io/mcp-server-docs",
+  "@hypequery/datasets",
+  "@letterstory/cli",
+  "@senpi/runtime",
+  "@bangdao-ai/acw-tools",
+  "@mantine/mcp-server",
+  "@transcend-io/mcp-server-consent",
+  "@goke/mcp",
+  "@transcend-io/mcp-server-workflows",
+  "kubernetes-mcp-server-linux-arm64",
+  "@transcend-io/mcp-server-admin",
+  "mcp-searxng",
+  "@transcend-io/mcp-server-inventory",
+  "@transcend-io/mcp-server-dsr",
+  "@transcend-io/mcp-server-preferences",
+  "@maildev/mcp",
+  "ai-hist",
+  "@shortcut/mcp",
+  "@aventurevc/mcp-server",
+  "netsapiens-mcp",
+  "@transcend-io/mcp-server-discovery",
+  "tiny-http-mcp-server",
+  "dataforseo-mcp-server",
+  "@transcend-io/mcp-server-assessment",
+  "@transcend-io/mcp-server-custom-functions",
+  "@qase/mcp-server",
+  "@transcend-io/mcp-server-config",
+  "@blackwell-systems/gcf",
+  "@transcend-io/mcp-server-privacy-center",
+  "@ivotoby/openapi-mcp-server",
+  "cclsp",
+  "@ironbee-ai/devtools",
+  "lsp-mcp-server",
+  "davinci-resolve-mcp",
+  "@auth0/auth0-mcp-server",
+  "@rollbar/mcp-server",
+  "@runpod/mcp-server",
+  "@vizejs/musea-mcp-server",
+  "@magicuidesign/mcp",
+  "@growthbook/mcp",
+  "@z_ai/mcp-server",
+  "replicate-mcp",
+  "@tinycloud/mcp",
+  "@iobroker/mcp-server",
+  "@sap/mdk-mcp-server",
+  "@heroku/mcp-server",
+  "@pinecone-database/mcp",
+  "ios-simulator-mcp",
+  "mcp-server-gsc",
+  "@procedures/mcp-server",
+  "@claude-flow/mcp",
+  "docusaurus-plugin-mcp-server",
+  "@snowflake/stellar-mcp",
+  "@coinbase/cds-mcp-server",
+  "@contentful/mcp-server",
+  "wikipedia-mcp",
+  "@angelogiacco/elevenlabs-mcp-server",
+  "@ehrocks/fe-mcp-server",
+  "@velaro/mcp-server",
+  "@esaio/esa-mcp-server",
+  "mcp-server-whisper",
+  "podman-mcp-server",
+  "@taiga-ui/mcp",
+  "@dbx-app/mcp-server",
+  "middy-mcp",
+  "@contextstream/mcp-server",
+  "aws-s3-mcp",
+  "@nexus2520/bitbucket-mcp-server",
+  "twelvelabs-mcp",
+  "@siemens/element-mcp",
+  "loopctl-mcp-server",
+  "@amap/amap-maps-mcp-server",
+  "@zapier/zapier-sdk-mcp",
+  "@delorenj/mcp-server-trello",
+  "@tsmztech/mcp-server-salesforce",
+  "@abgov/adsp-sdk-mcp-server",
+  "@henkey/postgres-mcp-server",
+  "@suthio/redash-mcp",
+  "@roychri/mcp-server-asana",
+  "@openbnb/mcp-server-airbnb",
+  "@negokaz/excel-mcp-server",
+  "@skyramp/mcp",
+  "@iterable/mcp",
+  "@mapbox/mcp-server",
+  "@pascal-app/mcp",
+  "canvas-mcp-server",
+  "@tocharianou/mcp-server-kibana",
+  "@vuetify/mcp",
+  "@aws/nx-plugin-mcp",
+  "@dopplerhq/mcp-server",
+  "@sigmacomputing/slack-mcp-server",
+  "@typeroll/mcp-server",
+  "@passionfroot/postgres-mcp",
+  "@cognitionai/metabase-mcp-server",
+  "@browserless.io/mcp",
+  "@myspec/mcp-server",
+  "qwksearch-mcp-server",
+  "@clipwright/mcp-server",
+  "@tickernelz/wardmote-mcp-server",
+  "@structured-world/gitlab-mcp",
+  "@weppy/roblox-mcp",
+  "@spartan-ng/mcp",
+  "@adobe/spectrum-design-data-mcp",
+  "@mambasms/mcp-server",
+  "tailwindcss-mcp-server",
+  "@nocobase/plugin-mcp-server",
+  "@socketsecurity/mcp",
+  "@noves/noves-mcp-server",
+  "mobilebuildmcp",
+  "@tacitai/mcp-server",
+  "@knowall-ai/mcp-business-central",
+  "@rockhopper-co/mcp-server",
+  "@doitintl/doit-mcp-server",
+  "document-mcp",
+  "frontrun-mcp-server",
+  "@line/line-bot-mcp-server",
+  "@thesvg/mcp-server",
+  "@arabold/docs-mcp-server",
+  "@clipform/mcp-server",
+  "@battlegrid/mcp-server",
+  "@theia/ai-mcp-server",
+  "@hashicorp/design-system-mcp",
+  "@mearl/mcp-server",
+  "datadog-mcp-server",
+  "@twilio-alpha/mcp",
+  "flint-chart-mcp",
+  "@transloadit/mcp-server",
+  "hourei-mcp-server",
+  "touchdesigner-mcp-server",
+  "mcp-server-code-runner",
+  "puppeteer-mcp-server",
+  "outline-mcp-server",
+  "@twilio-alpha/openapi-mcp-server",
+  "@devflow-tools/mcp-server",
+  "@cmssy/mcp-server",
+  "square-mcp-server",
+  "@elgato/mcp-server",
+  "mcp-server-for-revit",
+  "@usegrade/mcp-server",
+  "@lunora/mcp",
+  "@professional-wiki/mediawiki-mcp-server",
+  "@variflight-ai/variflight-mcp",
+  "@didit-protocol/mcp-server",
+  "@kintone/mcp-server",
+  "@okfit/mcp",
+  "@cmd8/excalidraw-mcp",
+  "@drsamonline/mcp",
+  "@superdoc/mcp",
+  "@documonster/mcp",
+  "@aborruso/ckan-mcp-server",
+  "@raytio/mcp-server",
+  "@razorpay/blade-mcp",
+  "@igniteui/mcp-server",
+  "@0xmonaco/mcp-server",
+  "@primer/brand-mcp",
+  "@upstash/mcp-server",
+  "@agent-infra/mcp-server-browser",
+  "@cloudflare/mcp-server-cloudflare",
+  "@onelogin/onelogin-mcp",
+  "@rebasepro/mcp",
+  "@chatwork/mcp-server",
+  "@superblocksteam/mcp-server",
+  "@microvac/mcp-server",
+  "@codacy/codacy-mcp",
+  "converse-mcp-server",
+  "@bitwarden/mcp-server",
+  "@sbroenne/mcp-server-excel-win32-x64",
+  "@1mcp/agent",
+  "@confluentinc/mcp-confluent",
+  "serper-search-scrape-mcp-server",
+  "duckduckgo-mcp-server",
+  "@hugeicons/mcp-server",
+  "@okx_ai/okx-trade-mcp",
+  "@fangjunjie/ssh-mcp-server",
+  "@unthread-io/mcp-server",
+  "@thelabnyc/redmine-mcp",
+  "@sit-onyx/modelcontextprotocol",
+  "bailian-mcp-server",
+  "@visulima/vis-mcp",
+  "codex-mcp-server",
+  "@testomatio/mcp",
+  "@kazuph/mcp-fetch",
+  "@wireweave/mcp-server",
+  "mcp-server-sqlite-npx",
+  "@ankimcp/anki-mcp-server",
+  "@milaboratories/pl-mcp-server",
+  "@sshadows/zendesk-mcp-server",
+  "mcp-server-diff",
+  "@vostride/agent-qa-mcp",
+  "@agent-infra/mcp-server-filesystem",
+  "open-meteo-mcp-server",
+  "@retell-ai/mcp-server",
+  "@burtthecoder/mcp-shodan",
+  "@agent-infra/mcp-server-commands",
+  "@memberjunction/ai-mcp-server",
+  "a11y-mcp-server",
+  "@vaneui/mcp",
+  "functype-mcp-server",
+  "@zeplin/mcp-server",
+  "infranodus-mcp-server",
+  "mmxomni",
+  "@opendatalabs/personal-server-ts-mcp",
+  "meta-ads-mcp",
+  "bitrix24-tasks-mcp-server",
+  "@onozaty/redmine-mcp-server",
+  "@zeddotdev/postgres-context-server",
+  "bugsnag-mcp-server",
+  "@stigmer/mcp-server",
+  "@dialpad/dialtone-mcp-server",
+  "@neubirdai/mcp-server-neubird",
+  "@yoda.digital/gitlab-mcp-server",
+  "playwright-mcp-server",
+  "newrelic-mcp",
+  "terraform-mcp-server",
+  "@likec4/mcp",
+  "@public-ui/mcp",
+  "@near-mcp/aitp-mcp-server",
+  "mcp-linear",
+  "code-review-mcp-server",
+  "@kallfi/mcp",
+  "@master/css-mcp",
+  "@openmbee/sysml-mcp-linux-x64",
+  "@gitpagedocs/mcp",
+  "@ferrfleet/mcp",
+  "european-parliament-mcp-server",
+  "plantuml-mcp-server",
+  "@besales/mcp",
+  "@berthojoris/mcp-mysql-server",
+  "@ifc-lite/mcp",
+  "linear-mcp-server",
+  "kibi-mcp",
+  "deepl-mcp-server",
+  "@openmbee/sysml-mcp-win32-x64",
+  "@openmbee/sysml-mcp-darwin-arm64",
+  "@svadmin/mcp",
+  "@openmbee/sysml-mcp-darwin-x64",
+  "cls-mcp-server",
+  "@openmbee/sysml-mcp-linux-arm64",
+  "@jupiterone/jupiterone-mcp",
+  "@ferrtrack/mcp",
+  "falkordb-mcpserver",
+  "slite-mcp-server",
+  "mcp-markdownify-server",
+  "jira-mcp-server",
+  "@decodo/mcp-server",
+  "@iflow-mcp/exploitdb-mcp-server",
+  "@m3e/mcp",
+  "appium-mcp-server",
+  "@microsoft/devbox-mcp",
+  "@houtini/brevo-mcp",
+  "@epic-web/workshop-mcp",
+  "@flexprice/mcp-server",
+  "@wix/mcp",
+  "honeycomb-mcp",
+  "@aetherpush/mcp",
+  "godot-mcp-server",
+  "mcp-openapi-schema",
+  "@penclipai/mcp-server",
+  "@arnoarnoarno/todo.txt-mcp",
+  "mcp-mongo-server",
+  "@kazuph/mcp-taskmanager",
+  "mcp-postgres",
+  "@adrkit/mcp",
+  "@trycompai/mcp-server",
+  "mcp-obsidian",
+  "@mseep/shadow-cljs-mcp",
+  "targetprocess-mcp-server",
+  "@bit2me/mcp-server",
+  "zd-mcp-server",
+  "@grackle-ai/mcp",
+  "powerplatform-mcp",
+  "@zuwiki/mcp",
+  "frappe-mcp-server",
+  "keywordgraph-mcp-server",
+  "@r-huijts/strava-mcp-server",
+  "@mackerel/mcp-server",
+  "hyperbrowser-mcp",
+  "@oevortex/ddg_search",
+  "@intangle/mcp-server",
+  "@stacknext/mcp",
+  "@kickflow/mcp-server",
+  "@umami/mcp",
+  "@nimles/mcp",
+  "@ntcore-ts/mcp",
+  "langsmith-mcp-server",
+  "zubeid-youtube-mcp-server",
+  "@cookiemunch/mcp",
+  "@mmmnt/mcp",
+  "@edicarlos.lds/businessmap-mcp",
+  "@regle/mcp-server",
+  "@djankies/vitest-mcp",
+  "@clear-initiative/mcp",
+  "komodo-mcp-server",
+  "@adenot/mcp-google-search",
+  "mcp-deepseek",
+  "@flipt-io/mcp-server-flipt",
+  "@viberevert/mcp",
+  "@akutishevsky/lunchmoney-mcp",
+  "@kentico/management-api-mcp",
+  "foundryvtt-mcp",
+  "triliumnext-mcp",
+  "@alchemy/mcp-server",
+  "@markdy/mcp-server",
+  "@zombie-mermaid/mcp",
+  "@stevekaplanai/google-ai-mcp",
+  "@modyo/mcp",
+  "@de-otio/repo-aegis-mcp",
+  "@geocoding-ai/mcp",
+  "graphlit-mcp-server",
+  "@inkdropapp/mcp-server",
+  "@ferrgrowth/mcp",
+  "@nexbrowser/mcp",
+  "figura-mcp",
+  "@abhaybabbar/retellai-mcp-server",
+  "@aiondadotcom/mcp-ssh",
+  "pg-mcp-server",
+  "@adamhancock/bullmq-mcp",
+  "dexpaprika-mcp",
+  "@felores/airtable-mcp-server",
+  "mcp-server",
+  "@gojasper/mcp-server",
+  "@ace-sdk/mcp",
+  "@buildpad/mcp",
+  "@agentic-robotics/mcp",
+  "@expander/mcp-server",
+  "crawl-chat-mcp",
+  "@gheima/mcp",
+  "@rushstack/mcp-server",
+  "iconify-mcp-server",
+  "@kosha-ai/integration-mcp",
+  "@insforge/mcp",
+  "@mgcrea/mcp-appstore-connect",
+  "kolide-mcp-server",
+  "@gongrzhe/server-calendar-autoauth-mcp",
+  "mcp-server-ftp",
+  "@simplysf/simply-gitlab-mcp",
+  "@squawk/mcp",
+  "@euqns/nudge-mcp",
+  "@g33ks/foundryvtt-mcp",
+  "@ui5/webcomponents-mcp-server",
+  "@escro/mcp",
+  "bfl-mcp-server",
+  "@mdedit/mcp-server",
+  "thingiverse-mcp-v2",
+  "@iflow-mcp/mcp-flux-studio",
+  "anki-mcp-http",
+  "@onlyoffice/docspace-mcp",
+  "@aigentyc/mcp",
+  "@democratize-technology/vikunja-mcp",
+  "@libtmux/mcp",
+  "@cogenta/mcp",
+  "pdf-metadata-editor-mcp",
+  "@graphite-atlas/mcp-server",
+  "feishu-mcp",
+  "@seniorsistemas/angular-components-mcp",
+  "@akoskomuves/appstoreconnect-mcp",
+  "vertex-ai-mcp-server",
+  "@robinbowes/unifi-mcp",
+  "@listmonk-ops/mcp",
+  "serper-dev-mcp",
+  "@groundrule/mcp",
+  "@f4ww4z/mcp-mysql-server",
+  "mcp-server-fetch-typescript",
+  "@tachibtc/tachi-mcp-server",
+  "mcp-trello",
+  "@nestcorehq/mcp-server",
+  "@eventcatalog/mcp-server",
+  "notebooklm-mcp-server",
+  "@hoppscotch/mcp-server",
+  "@iflow-mcp/vertex-ai-mcp-server",
+  "seatalk-mcp-server",
+  "vk-mcp-server",
+  "@starisai/mcp",
+  "bc-telemetry-buddy-mcp",
+  "assembly-ai-mcp",
+  "@hyperfixi/mcp-server",
+  "docmost-community-mcp",
+  "@air-bizapps/mcp-server",
+  "@gongrzhe/quickchart-mcp-server",
+  "@futuretea/postgres-mcp-server",
+  "@timesheet/mcp",
+  "@webtrends/optimize-mcp",
+  "@refrakt-md/mcp",
+  "@kekwanulabs/syncline-mcp-server",
+  "awesome-copilot-mcp",
+  "prometheus-mcp-server",
+  "galadrim-feedback-mcp",
+  "bmad-mcp-server",
+  "@tugudush/bitbucket-mcp",
+  "@memofs/mcp-server",
+  "@davewind/mysql-mcp-server",
+  "ux-axioms-mcp",
+  "mcp-server-pagespeed",
+  "@futuretea/redis-mcp-server",
+  "webdav-mcp-server",
+  "@mgcrea/mcp-unifi-network",
+  "autotask-mcp",
+  "@cocreate/mcp",
+  "google-jules-mcp-server",
+  "@futuretea/clickhouse-mcp-server",
+  "@stepsecurity/stepsecurity-mcp",
+  "@instawp/mcp-wp",
+  "git-mcp-server",
+  "@nataliapc/mcp-openmsx",
+  "@directus/content-mcp",
+  "@octodet/keycloak-mcp",
+  "google-cloud-mcp",
+  "mcp-jira",
+  "@mgcrea/mcp-unifi-drive",
+  "@helicone/mcp",
+  "@content-island/mcp",
+  "magicpod-mcp-server",
+  "@probelabs/maid-mcp",
+  "@unhandled/instrumentation-mcp-server",
+  "expo-docs-mcp",
+  "ee-mcp-server",
+  "@macts/mcp",
+  "@gmlee-ncurity/mcp-server-redmine",
+  "@tulip/mcp-server",
+  "@api-now/mcp",
+  "logicmonitor-mcp-server"
+ ],
+ "check": true,
+ "lookup_failures_detail": [
+  {
+   "name": "@transcend-io/mcp-server-policy",
+   "http_status": 429,
+   "error": "HTTP 429",
+   "fetched_at": "2026-12-07T14:42:46Z",
+   "url": "https://api.npmjs.org/downloads/point/2026-11-07:2026-12-06/%40transcend-io%2Fmcp-server-policy"
+  }
+ ],
+ "excluded_detail": {
+  "@vouchington/mcp-server": {
+   "reason": "SDK \u2014 generic MCP server building blocks and schema utilities; a toolkit library, not a server.",
+   "source": "human-review"
+  },
+  "@shopify/dev-mcp": {
+   "reason": "client \u2014 CLI for setting up the Shopify Dev MCP server; agent-side setup tooling.",
+   "source": "human-review"
+  },
+  "@nitrostack/cli": {
+   "reason": "client \u2014 CLI for creating and managing MCP server projects; tooling, not a server.",
+   "source": "human-review"
+  },
+  "@azure/mcp-linux-x64": {
+   "reason": "platform binary \u2014 linux x64 packaging of the Azure MCP Server; platform-specific binary distribution.",
+   "source": "human-review"
+  },
+  "@azure/mcp-win32-x64": {
+   "reason": "platform binary \u2014 win32 x64 packaging of the Azure MCP Server; platform-specific binary distribution.",
+   "source": "human-review"
+  },
+  "@mongodb-js/mcp-tools-mongodb": {
+   "reason": "SDK \u2014 tools library for the MongoDB MCP server, not a server itself.",
+   "source": "human-review"
+  },
+  "@mongodb-js/mcp-tools-atlas": {
+   "reason": "SDK \u2014 Atlas tools library for the MongoDB MCP server, not a server itself.",
+   "source": "human-review"
+  },
+  "@deepseek-ai/dsh-mcp-manager": {
+   "reason": "client \u2014 settings-driven fleet manager of mcp-client instances; client-side infrastructure.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/sdk": {
+   "reason": "SDK \u2014 the official Model Context Protocol TypeScript SDK; a name match on 'sdk'.",
+   "source": "human-review"
+  },
+  "ai": {
+   "reason": "SDK \u2014 Vercel AI SDK, a model-integration library, not an MCP server.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/server": {
+   "reason": "SDK \u2014 the server-side component library of the MCP TypeScript SDK for building servers, not an MCP server itself.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/core": {
+   "reason": "SDK \u2014 protocol schema/component package (public Zod schemas) of the MCP TypeScript SDK family, not an MCP server.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/client": {
+   "reason": "client \u2014 the MCP TypeScript client package.",
+   "source": "human-review"
+  },
+  "@ai-sdk/mcp": {
+   "reason": "client/SDK \u2014 the AI SDK's MCP client for connecting to servers.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/node": {
+   "reason": "SDK \u2014 Node.js middleware component of the MCP TypeScript SDK, not an MCP server.",
+   "source": "human-review"
+  },
+  "@earendil-works/pi-mcp": {
+   "reason": "client \u2014 standalone MCP client for pi and other applications.",
+   "source": "human-review"
+  },
+  "agent-install": {
+   "reason": "client \u2014 agent-side installer/configuration CLI for MCP servers, SKILL.md and AGENTS.md files; consumes/installs servers rather than being one.",
+   "source": "human-review"
+  },
+  "mcp-handler": {
+   "reason": "adapter \u2014 framework-agnostic HTTP adapter for MCP servers.",
+   "source": "human-review"
+  },
+  "@assistant-ui/react": {
+   "reason": "SDK \u2014 React component library for building AI chat UIs, not an MCP server.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/express": {
+   "reason": "adapter \u2014 Express middleware/adapters for the MCP server SDK.",
+   "source": "human-review"
+  },
+  "@browserbasehq/stagehand": {
+   "reason": "SDK \u2014 browser-agent SDK, not an MCP server.",
+   "source": "human-review"
+  },
+  "@devframes/agentic": {
+   "reason": "adapter \u2014 agent-surface implementation enabling the devframe MCP adapter.",
+   "source": "human-review"
+  },
+  "eve": {
+   "reason": "framework \u2014 filesystem-first framework for backend AI agents.",
+   "source": "human-review"
+  },
+  "mcp-remote": {
+   "reason": "transport \u2014 proxy bridging local stdio-only clients to remote MCP servers; connectivity infrastructure, not a server.",
+   "source": "human-review"
+  },
+  "mcporter": {
+   "reason": "client \u2014 runtime and CLI for connecting to configured MCP servers.",
+   "source": "human-review"
+  },
+  "@posthog/mcp": {
+   "reason": "SDK \u2014 PostHog analytics SDK for MCP servers, an embeddable library, not a server.",
+   "source": "human-review"
+  },
+  "@copilotkit/aimock": {
+   "reason": "SDK \u2014 mock infrastructure for AI SDK testing, not an MCP server.",
+   "source": "human-review"
+  },
+  "@lovable.dev/mcp-js": {
+   "reason": "adapter \u2014 framework adapter (TanStack/Supabase) for authoring MCP servers inside Lovable.",
+   "source": "human-review"
+  },
+  "add-mcp": {
+   "reason": "client \u2014 CLI for adding MCP servers to coding agents; agent-side tooling.",
+   "source": "human-review"
+  },
+  "@oh-my-pi/pi-mnemopi": {
+   "reason": "library \u2014 local SQLite memory engine for agents; agent-side component, not an MCP server.",
+   "source": "human-review"
+  },
+  "@reactuses/core": {
+   "reason": "library \u2014 React hooks collection; a search false hit, not MCP server software.",
+   "source": "human-review"
+  },
+  "@copilotkit/mcp-apps-renderer": {
+   "reason": "framework \u2014 MCP Apps host/renderer library for CopilotKit.",
+   "source": "human-review"
+  },
+  "pi-mcp-adapter": {
+   "reason": "adapter \u2014 MCP adapter extension for the Pi coding agent.",
+   "source": "human-review"
+  },
+  "@langchain/mcp-adapters": {
+   "reason": "adapter \u2014 LangChain.js adapters for MCP.",
+   "source": "human-review"
+  },
+  "blume": {
+   "reason": "framework \u2014 open-source docs framework for humans and agents.",
+   "source": "human-review"
+  },
+  "@raishin/vanguard-frontier-agentic": {
+   "reason": "catalog \u2014 marketplace/catalog of skills, agents and MCP references, not a server.",
+   "source": "human-review"
+  },
+  "evmole": {
+   "reason": "library/CLI \u2014 EVM bytecode static-analysis tool, a search false hit, not MCP server software.",
+   "source": "human-review"
+  },
+  "@clerk/mcp-tools": {
+   "reason": "SDK \u2014 tooling library for writing MCP clients and servers, not a server itself.",
+   "source": "human-review"
+  },
+  "@blaxel/core": {
+   "reason": "SDK \u2014 Blaxel Core SDK for TypeScript.",
+   "source": "human-review"
+  },
+  "@tanstack/ai-mcp": {
+   "reason": "client \u2014 host-side MCP client for TanStack AI.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/hono": {
+   "reason": "adapter \u2014 Hono middleware/adapters for the MCP server SDK.",
+   "source": "human-review"
+  },
+  "@mcp-b/webmcp-ts-sdk": {
+   "reason": "SDK \u2014 WebMCP browser adapter SDK.",
+   "source": "human-review"
+  },
+  "@mcp-b/transports": {
+   "reason": "transport \u2014 browser transport implementations (postMessage, extension messaging, iframe).",
+   "source": "human-review"
+  },
+  "@mcp-b/global": {
+   "reason": "client \u2014 W3C WebMCP API polyfill library letting agents interact with websites; client-side shim, not a server.",
+   "source": "human-review"
+  },
+  "mockserver-client": {
+   "reason": "client \u2014 node client for MockServer, not MCP server software.",
+   "source": "human-review"
+  },
+  "clerk": {
+   "reason": "CLI \u2014 the Clerk authentication CLI, a search false hit, not MCP server software.",
+   "source": "human-review"
+  },
+  "@claude-flow/neural": {
+   "reason": "library \u2014 adaptive-learning/neural component of the claude-flow platform, not an MCP server.",
+   "source": "human-review"
+  },
+  "supergateway": {
+   "reason": "transport \u2014 gateway/proxy running stdio MCP servers over SSE or Streamable HTTP; connectivity infrastructure.",
+   "source": "human-review"
+  },
+  "mcp-framework": {
+   "reason": "framework \u2014 framework for building MCP servers in TypeScript.",
+   "source": "human-review"
+  },
+  "agentic-flow": {
+   "reason": "framework \u2014 AI-agent runtime and meta-harness with LLM routing; orchestration framework, not an MCP server.",
+   "source": "human-review"
+  },
+  "@cargo-ai/cli": {
+   "reason": "CLI \u2014 go-to-market/sales CLI, a search false hit, not MCP server software.",
+   "source": "human-review"
+  },
+  "use-webmcp-tool": {
+   "reason": "client \u2014 React hook for registering WebMCP tools; client-side library.",
+   "source": "human-review"
+  },
+  "@claude-flow/cli-core": {
+   "reason": "client \u2014 lightweight core CLI surface (memory and hooks commands) for Claude Flow; tooling, not a server.",
+   "source": "human-review"
+  },
+  "@gitkraken/gk": {
+   "reason": "client \u2014 GitKraken CLI git client/workflow tool; 'Client' match was the GitKraken Client product name, and it consumes MCP rather than being an MCP server package.",
+   "source": "human-review"
+  },
+  "rapidoc": {
+   "reason": "library \u2014 OpenAPI documentation web components, a search false hit, not MCP server software.",
+   "source": "human-review"
+  },
+  "metaharness": {
+   "reason": "tooling \u2014 scaffolds/checks/scores AI agent harnesses for coding agents; not an MCP server.",
+   "source": "human-review"
+  },
+  "@agents-dev/cli": {
+   "reason": "client \u2014 CLI syncing MCP servers, skills and AGENTS.md across coding tools; agent-side tooling.",
+   "source": "human-review"
+  },
+  "cline": {
+   "reason": "client \u2014 autonomous coding agent CLI that consumes MCP; agent-side software, not an MCP server.",
+   "source": "human-review"
+  },
+  "@modelcontextprotocol/fastify": {
+   "reason": "adapter \u2014 Fastify middleware/adapters for the MCP server SDK.",
+   "source": "human-review"
+  },
+  "n8n-nodes-mcp": {
+   "reason": "client \u2014 n8n community nodes implementing an MCP client for workflows.",
+   "source": "human-review"
+  },
+  "@nitrostack/core": {
+   "reason": "framework \u2014 toolkit for building MCP servers with TypeScript.",
+   "source": "human-review"
+  },
+  "@nitrostack/widgets": {
+   "reason": "library \u2014 widget utilities for building MCP-tool UIs, not a server.",
+   "source": "human-review"
+  },
+  "@claude-flow/shared": {
+   "reason": "transport \u2014 shared types/transport-helper library for the claude-flow packages, not a server.",
+   "source": "human-review"
+  },
+  "@tobilu/qmd": {
+   "reason": "library \u2014 on-device markdown search library/CLI, not MCP server software.",
+   "source": "human-review"
+  },
+  "@sap-ux/fiori-docs-embeddings": {
+   "reason": "tooling \u2014 documentation indexing/embeddings pipeline, not an MCP server.",
+   "source": "human-review"
+  },
+  "agnost": {
+   "reason": "SDK \u2014 analytics SDK for MCP servers (sends tool calls to Agnost), an embeddable library, not a server.",
+   "source": "human-review"
+  },
+  "@google/stitch-sdk": {
+   "reason": "SDK \u2014 UI-generation SDK, not an MCP server.",
+   "source": "human-review"
+  },
+  "ctx7": {
+   "reason": "client \u2014 Context7 CLI for fetching documentation context; client-side software.",
+   "source": "human-review"
+  },
+  "configure": {
+   "reason": "SDK \u2014 identity-layer SDK for AI agents.",
+   "source": "human-review"
+  },
+  "context-mode": {
+   "reason": "tooling \u2014 context-window saver for coding agents; agent-side software, not an MCP server.",
+   "source": "human-review"
+  },
+  "mcp-schema-guard": {
+   "reason": "transport \u2014 JSON-RPC/MCP stdio transport frame validator library, not a server.",
+   "source": "human-review"
+  },
+  "ruflo": {
+   "reason": "platform \u2014 enterprise AI-agent orchestration platform, not an MCP server package.",
+   "source": "human-review"
+  },
+  "mcp-evals": {
+   "reason": "tooling \u2014 GitHub Action for evaluating MCP server tool calls; CI tooling, not a server.",
+   "source": "human-review"
+  },
+  "n8n-nodes-mcp-client": {
+   "reason": "client \u2014 custom MCP Client node for n8n.",
+   "source": "human-review"
+  },
+  "@procedures/client": {
+   "reason": "client \u2014 typed-procedure RPC client library with MCP support.",
+   "source": "human-review"
+  },
+  "instar": {
+   "reason": "framework \u2014 coherence/agent-infrastructure framework for self-evolving agents, not an MCP server.",
+   "source": "human-review"
+  },
+  "@smthrs/mcp": {
+   "reason": "client/adapter \u2014 MCP client and flow adapter projecting remote server tools.",
+   "source": "human-review"
+  },
+  "@expo/agent-cli": {
+   "reason": "client \u2014 agent-native CLI on top of the Expo CLI; agent-side software, not a server.",
+   "source": "human-review"
+  },
+  "polotno": {
+   "reason": "SDK \u2014 design editor SDK, not MCP software.",
+   "source": "human-review"
+  },
+  "agnix": {
+   "reason": "tooling \u2014 linter for AI agent configuration files; not an MCP server.",
+   "source": "human-review"
+  },
+  "corsair": {
+   "reason": "platform \u2014 managed integration layer (OAuth, webhooks) for AI agents, not an MCP server.",
+   "source": "human-review"
+  },
+  "@mcp-use/inspector": {
+   "reason": "client \u2014 MCP Inspector tool for inspecting and debugging MCP servers; developer tooling.",
+   "source": "human-review"
+  },
+  "@yawlabs/ctxlint": {
+   "reason": "tooling \u2014 linter for agent context files and MCP configs, not a server.",
+   "source": "human-review"
+  },
+  "mcp-use": {
+   "reason": "framework \u2014 MCP framework and CLI built on the official SDK.",
+   "source": "human-review"
+  },
+  "@mcpjam/sdk": {
+   "reason": "SDK \u2014 MCP server testing/evals SDK.",
+   "source": "human-review"
+  },
+  "@databuddy/sdk": {
+   "reason": "SDK \u2014 product-analytics SDK.",
+   "source": "human-review"
+  },
+  "headroom-ai": {
+   "reason": "SDK \u2014 token-compression middleware library (Vercel AI SDK adapter), not an MCP server.",
+   "source": "human-review"
+  },
+  "xmcp": {
+   "reason": "framework \u2014 TypeScript MCP framework.",
+   "source": "human-review"
+  },
+  "@shogo-ai/sdk": {
+   "reason": "SDK \u2014 platform SDK for auth/database.",
+   "source": "human-review"
+  },
+  "@kubb/plugin-mcp": {
+   "reason": "framework \u2014 Kubb code-generation plugin producing MCP tool definitions, not a server.",
+   "source": "human-review"
+  },
+  "@adcp/sdk": {
+   "reason": "SDK \u2014 AdCP protocol SDK with client/server harnesses.",
+   "source": "human-review"
+  },
+  "@reticlehq/core": {
+   "reason": "SDK \u2014 shared wire-contract/kernel library for Reticle packages, not a server.",
+   "source": "human-review"
+  },
+  "@zipbox/sdk": {
+   "reason": "SDK \u2014 sandbox-control SDK.",
+   "source": "human-review"
+  },
+  "@prefecthq/fastmcp-ts": {
+   "reason": "SDK \u2014 FastMCP TypeScript library for building MCP servers and clients.",
+   "source": "human-review"
+  },
+  "@cotal-ai/core": {
+   "reason": "client \u2014 Cotal protocol client-layer library for agent communication.",
+   "source": "human-review"
+  },
+  "@qoder-ai/qoder-agent-sdk": {
+   "reason": "SDK \u2014 SDK for building Qoder-powered coding agents.",
+   "source": "human-review"
+  },
+  "callscript": {
+   "reason": "SDK \u2014 tool-calling script language library (AI SDK adapter), not an MCP server.",
+   "source": "human-review"
+  },
+  "@mcp-b/react-webmcp": {
+   "reason": "client \u2014 React hooks library exposing components as MCP tools (client-side).",
+   "source": "human-review"
+  },
+  "@gleanwork/mcp-config-schema": {
+   "reason": "client \u2014 schemas/builders for MCP client configurations.",
+   "source": "human-review"
+  },
+  "@microsoft/powerbi-modeling-mcp-win32-x64": {
+   "reason": "platform binary \u2014 Windows x64 Node.js client packaging for Power BI authoring; platform-specific binary distribution.",
+   "source": "human-review"
+  },
+  "@tangle-network/agent-app": {
+   "reason": "framework \u2014 toolkit for building agent applications.",
+   "source": "human-review"
+  },
+  "@warmhub/sdk-ts": {
+   "reason": "SDK \u2014 WarmHub TypeScript SDK.",
+   "source": "human-review"
+  },
+  "@reticlehq/browser": {
+   "reason": "SDK \u2014 Reticle browser SDK (observer/instrumentation library).",
+   "source": "human-review"
+  },
+  "@aifinpay/skill": {
+   "reason": "SDK \u2014 agent payment skills built on the Claude Agent SDK; not an MCP server.",
+   "source": "human-review"
+  },
+  "alvin-bot": {
+   "reason": "SDK/client \u2014 self-hosted autonomous agent runtime with MCP client; agent product, not an MCP server.",
+   "source": "human-review"
+  },
+  "@cyanheads/mcp-ts-core": {
+   "reason": "framework \u2014 TypeScript framework for building MCP servers.",
+   "source": "human-review"
+  },
+  "agentfootprint": {
+   "reason": "framework \u2014 explainable agent framework.",
+   "source": "human-review"
+  },
+  "@utcp/sdk": {
+   "reason": "SDK \u2014 Universal Tool Calling Protocol SDK.",
+   "source": "human-review"
+  },
+  "@theokit/sdk": {
+   "reason": "SDK \u2014 SDK for the Theo agent harness.",
+   "source": "human-review"
+  }
+ },
+ "ranking_rule": "verified downloads in the pinned window, descending; ties broken by package name ascending",
+ "human_decisions_applied": 150,
+ "historical_note": "The 2026-10-20 materials recorded 703 unique search results but only 571 rows in ranked.json, a 132-candidate gap the old materials never accounted for. This chain accounts for every candidate at each transition."
+}

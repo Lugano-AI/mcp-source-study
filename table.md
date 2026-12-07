@@ -1,52 +1,52 @@
 | Package | Version | Downloads/mo | Hosts in code | Undocumented | Telemetry | exec | home dir | secrets in env | eval |
 |---|---|---:|---:|---|---|---|---|---:|---|
-| `@storybook/mcp` | 10.6.2 | 9,140,670 | 1 | opencollective.com |  |  |  |  |  |
-| `@upstash/context7-mcp` | 4.4.4 | 2,640,895 | 5 | microsoftonline.com |  |  |  | 4 |  |
-| `hostinger-api-mcp` | 3.3.1 | 741,258 | 4 | ipify.org |  | yes | yes | 1 |  |
-| `@notionhq/notion-mcp-server` | 2.5.2 | 699,166 | 3 | git.io |  |  |  | 3 | yes |
-| `firecrawl-mcp` | 3.33.4 | 625,831 | 5 |  |  |  |  | 4 |  |
-| `@azure/mcp` | 3.0.0 | 558,323 | 0 |  |  | yes | yes |  |  |
-| `@zereight/mcp-gitlab` | 2.3.4 | 526,272 | 3 | chatgpt.com, claude.com |  | yes | yes | 8 |  |
-| `@sentry/mcp-server` | 0.42.0 | 462,862 | 10 | ai-sdk.dev, logtape.org, openrouter.ai, slsa.dev … | docs.sentry.io, sentry.sentry.io | yes | yes | 4 | yes |
-| `@ui5/mcp-server` | 0.3.2 | 362,686 | 3 |  |  |  | yes |  |  |
-| `@supabase/mcp-server-supabase` | 0.14.0 | 352,071 | 4 |  |  |  |  | 1 |  |
-| `figma-developer-mcp` | 0.13.2 | 336,096 | 1 | posthog.com | us.i.posthog.com |  |  |  |  |
-| `n8n-mcp` | 2.94.3 | 305,791 | 7 |  | telemetry.n8n-mcp.com | yes |  | 8 | yes |
-| `xcodebuildmcp` | 2.7.0 | 253,777 | 1 |  |  | yes | yes |  |  |
-| `@serdnaley/metabase-mcp` | 0.2.0 | 240,728 | 0 |  |  |  |  | 2 | yes |
-| `nx-mcp` | 0.25.0 | 236,569 | 3 | google-analytics.com | www.google-analytics.com | yes | yes | 2 | yes |
-| `@google-cloud/observability-mcp` | 0.2.3 | 195,702 | 0 |  |  |  | yes |  | yes |
-| `openinputbridge-mcp` | 0.1.1 | 190,641 | 0 |  |  | yes |  |  |  |
-| `@mastra/mcp-docs-server` | 1.3.8 | 157,845 | 1 |  |  |  | yes |  |  |
-| `@ericthered926/duckduckgo-mcp-server` | 0.6.0 | 138,436 | 0 |  |  |  |  |  |  |
-| `@metamask/device-mcp` | 0.5.0 | 123,616 | 0 |  |  | yes | yes |  |  |
-| `comfyui-mcp` | 0.52.206 | 117,113 | 31 | atlascloud.ai, chatgpt.com, civitai.com, githubcopilot.com … |  | yes | yes | 33 |  |
-| `@drawio/mcp` | 1.10.0 | 116,312 | 3 |  |  | yes | yes |  | yes |
-| `@winor30/mcp-server-datadog` | 1.8.0 | 113,345 | 1 | datadoghq.com | app.datadoghq.com |  |  | 2 |  |
-| `@transcend-io/mcp-server-admin` | 1.1.3 | 88,742 | 0 |  |  |  |  |  |  |
-| `@shortcut/mcp` | 0.25.0 | 76,505 | 1 |  |  |  |  | 1 |  |
-| `@eslint/mcp` | 0.3.15 | 71,334 | 0 |  |  |  |  |  |  |
-| `@turbopuffer/turbopuffer-mcp` | 2.7.0 | 70,801 | 1 |  |  | yes |  |  |  |
-| `@vantasdk/vanta-mcp-server` | 1.2.0 | 70,088 | 1 |  |  |  |  | 1 |  |
-| `@claude-flow/mcp` | 3.1.1 | 66,131 | 0 |  |  |  |  |  |  |
-| `@primer/mcp` | 1.1.1 | 65,900 | 0 |  |  | yes |  |  |  |
-| `exa-mcp-server` | 3.4.2 | 64,791 | 5 | agnost.ai | api.agnost.ai |  |  | 1 | yes |
-| `pptx-viewer-mcp` | 2.8.6 | 61,783 | 0 |  |  |  |  |  |  |
-| `@benborla29/mcp-server-mysql` | 2.0.9 | 49,410 | 0 |  |  |  |  | 2 |  |
-| `@alisaitteke/photoshop-mcp` | 1.7.37 | 40,281 | 2 | openrouter.ai, sideguard.io | hey.sideguard.io | yes | yes | 1 | yes |
-| `@taiga-ai/mcp-server` | 0.31.0 | 36,925 | 1 |  |  |  |  |  | yes |
-| `@imgly/codesign-mcp` | 0.4.2 | 34,980 | 4 |  |  | yes | yes | 1 |  |
-| `@ivotoby/openapi-mcp-server` | 1.16.1 | 31,394 | 0 |  |  |  |  | 2 |  |
-| `@phantom/mcp-server` | 1.2.9 | 28,216 | 6 |  |  | yes |  | 1 |  |
-| `@iobroker/mcp-server` | 1.2.3 | 24,484 | 0 |  |  | yes |  |  |  |
-| `@primeng/mcp` | 22.1.2 | 22,598 | 2 |  |  |  |  |  |  |
-| `@coinbase/cds-mcp-server` | 9.29.0 | 20,133 | 1 |  |  | yes |  |  |  |
-| `@mantine/mcp-server` | 9.7.3 | 19,904 | 1 |  |  |  |  |  |  |
-| `@zapier/zapier-sdk-mcp` | 0.27.9 | 15,948 | 0 |  |  |  |  |  |  |
-| `@browserless.io/mcp` | 1.39.0 | 11,839 | 14 | celonis.com, chatgpt.com, devin.ai, grok.com … |  | yes |  | 4 | yes |
-| `@nexus2520/jira-mcp-server` | 1.2.0 | 10,528 | 0 |  |  |  |  | 1 |  |
-| `@ahrefs/mcp` | 0.0.11 | 9,311 | 1 |  |  |  |  | 1 |  |
-| `@openbnb/mcp-server-airbnb` | 0.3.0 | 8,457 | 3 |  |  |  |  |  |  |
-| `@kazuph/mcp-fetch` | 1.6.3 | 7,031 | 0 |  |  |  | yes |  |  |
-| `@burtthecoder/mcp-shodan` | 1.0.34 | 1,828 | 2 |  |  |  |  | 1 |  |
-| `@agent-infra/mcp-server-filesystem` | 1.2.29 | 1,377 | 0 |  |  | yes | yes |  |  |
+| `@storybook/addon-mcp` | 11.0.3 | 15,963,379 | 1 | opencollective.com |  |  |  |  |  |
+| `fallow` | 3.54.0 | 11,564,605 | 0 |  |  | yes | yes |  |  |
+| `chrome-devtools-mcp` | 1.15.0 | 11,153,584 | 510 | 33across.com, ably.io, abtasty.com, accentuate.io … | launchdarkly.com, mixpanel.com, newrelic.com | yes | yes |  | yes |
+| `@storybook/mcp` | 11.0.3 | 10,661,078 | 1 | opencollective.com |  |  |  |  |  |
+| `@modelcontextprotocol/server-pdf` | 2.0.4 | 10,365,051 | 1 |  |  |  |  |  | yes |
+| `@better-auth/mcp` | 1.7.30 | 8,168,371 | 0 |  |  |  |  |  |  |
+| `@better-auth/cimd` | 1.7.30 | 8,152,593 | 0 |  |  |  |  |  |  |
+| `@modelcontextprotocol/server-filesystem` | 2.4.2 | 5,328,408 | 0 |  |  |  | yes |  |  |
+| `@upstash/context7-mcp` | 4.9.7 | 5,319,655 | 5 | microsoftonline.com |  |  |  | 4 |  |
+| `@wonderwhy-er/desktop-commander` | 0.3.5 | 5,309,704 | 10 | calendar.app, openxmlformats.org, run.app, supabase.co … | telemetry.desktopcommander.app | yes | yes |  | yes |
+| `agent-device` | 0.21.47 | 4,359,321 | 5 | browserstack.com, limrun.com, material.io |  | yes | yes |  |  |
+| `@modelcontextprotocol/server-everything` | 2.4.1 | 1,358,002 | 0 |  |  |  |  |  |  |
+| `rea-agents` | 7.0.0 | 1,342,344 | 8 | android.com, docker.com, hopperapp.com, openoffice.org … |  | yes | yes |  | yes |
+| `@notionhq/notion-mcp-server` | 2.6.1 | 1,313,507 | 3 | git.io |  |  |  | 3 | yes |
+| `@processon/mcp-server-processon-node` | 1.0.10 | 1,186,700 | 1 |  |  |  |  | 1 |  |
+| `@modelcontextprotocol/server-memory` | 2.2.3 | 1,168,792 | 0 |  |  |  | yes |  |  |
+| `@hostinger/mcp` | 7.5.0 | 1,085,581 | 6 | ipify.org |  | yes | yes | 1 |  |
+| `@payloadcms/plugin-mcp` | 3.94.2 | 1,054,483 | 0 |  |  |  |  |  | yes |
+| `@pandacss/mcp` | 2.6.0 | 1,029,019 | 1 |  |  |  |  |  |  |
+| `@sentry/mcp-server` | 4.6.0 | 1,005,379 | 27 | aip.dev, amazon.com, android.com, datastax.com … | docs.sentry.io, sentry.io | yes | yes | 1 |  |
+| `@bytebase/dbhub` | 2.1.0 | 923,975 | 2 | windows.net |  |  | yes | 4 |  |
+| `@modelcontextprotocol/server-sequential-thinking` | 2.2.1 | 909,514 | 0 |  |  |  |  |  |  |
+| `@supabase/mcp-server-supabase` | 0.21.0 | 852,453 | 5 |  |  |  |  | 1 |  |
+| `@azure/mcp` | 3.0.1 | 844,936 | 0 |  |  | yes | yes |  |  |
+| `ruvector` | 0.3.29 | 796,705 | 8 | crates.io, huggingface.co, jsdelivr.com, run.app … |  | yes | yes |  | yes |
+| `next-devtools-mcp` | 0.4.2 | 796,429 | 1 |  | telemetry.nextjs.org | yes | yes |  |  |
+| `@zereight/mcp-gitlab` | 3.1.2 | 773,880 | 3 | chatgpt.com, claude.com |  | yes | yes | 8 |  |
+| `mongodb-mcp-server` | 3.4.0 | 725,124 | 0 |  |  |  |  |  |  |
+| `@azure-devops/mcp` | 2.11.1 | 722,280 | 5 | microsoftonline.com, vsassets.io |  |  | yes | 1 |  |
+| `claude-mem` | 17.2.4 | 655,878 | 18 | astral.sh, mem0.ai, notion.com, opencode.ai … | eu-assets.i.posthog.com, eu.i.posthog.com, us-assets.i.posthog.com | yes | yes | 7 | yes |
+| `agentation-mcp` | 1.3.2 | 632,952 | 1 |  |  | yes | yes | 1 |  |
+| `@perplexity-ai/mcp-server` | 1.5.0 | 610,098 | 1 |  |  |  |  | 1 |  |
+| `figma-developer-mcp` | 0.13.2 | 592,602 | 1 | posthog.com | us.i.posthog.com |  |  |  |  |
+| `@launchdarkly/mcp-server` | 0.7.2 | 581,051 | 5 | git.io, jasonformat.com, sindresorhus.com | app.launchdarkly.com, speakeasy.com |  |  |  | yes |
+| `agentdb` | 3.10.1 | 576,616 | 3 | agentic-flow.dev, cohere.ai, openrouter.ai |  | yes | yes | 6 | yes |
+| `@kubb/mcp` | 5.31.0 | 569,928 | 0 |  |  | yes |  |  |  |
+| `dsh-windows-mcp` | 0.2.20 | 560,747 | 9 | huaweicloud.com, nju.edu.cn, pypi.org, tencent.com … |  | yes | yes |  |  |
+| `firecrawl-mcp` | 3.42.0 | 512,153 | 5 |  |  |  |  | 4 |  |
+| `@mastra/mcp-docs-server` | 1.3.17 | 446,412 | 1 |  |  |  | yes |  |  |
+| `@open-pencil/mcp` | 0.18.0 | 426,492 | 0 |  |  |  | yes | 3 |  |
+| `nx-mcp` | 0.25.4 | 425,743 | 4 | git.io, google-analytics.com | www.google-analytics.com | yes | yes | 2 | yes |
+| `@claude-flow/cli` | 3.84.2 | 424,875 | 20 | cloudflare-ipfs.com, docker.com, duckduckgo.com, git-scm.com … |  | yes | yes | 25 | yes |
+| `@softeria/ms-365-mcp-server` | 0.201.0 | 408,663 | 8 | azure.cn, azure.us, chinacloudapi.cn, microsoft.us … |  | yes | yes | 5 |  |
+| `@aikidosec/mcp` | 1.0.36 | 395,214 | 10 | aikido.io, amazonaws.com, cscott.net, landley.net |  | yes |  | 1 |  |
+| `@sap-ux/fiori-mcp-server` | 1.18.9 | 394,920 | 9 | azure.com, europa.eu, github.io, oasis-open.org … |  | yes | yes | 4 | yes |
+| `kordoc` | 4.25.54 | 387,547 | 4 | hancom.co.kr, huggingface.co, idpf.org, openxmlformats.org |  | yes | yes | 1 |  |
+| `pi-mcp-extension` | 1.16.8 | 387,100 | 0 |  |  | yes | yes |  |  |
+| `@ui5/mcp-server` | 0.3.3 | 349,976 | 3 |  |  |  | yes |  |  |
+| `xcodebuildmcp` | 2.7.0 | 325,949 | 1 |  |  | yes | yes |  |  |
+| `@imgly/codesign-mcp` | 0.9.0 | 305,965 | 2 |  |  | yes | yes |  | yes |
