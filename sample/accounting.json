@@ -578,442 +578,442 @@
  "excluded_detail": {
   "@vouchington/mcp-server": {
    "reason": "SDK \u2014 generic MCP server building blocks and schema utilities; a toolkit library, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@shopify/dev-mcp": {
    "reason": "client \u2014 CLI for setting up the Shopify Dev MCP server; agent-side setup tooling.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@nitrostack/cli": {
    "reason": "client \u2014 CLI for creating and managing MCP server projects; tooling, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@azure/mcp-linux-x64": {
    "reason": "platform binary \u2014 linux x64 packaging of the Azure MCP Server; platform-specific binary distribution.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@azure/mcp-win32-x64": {
    "reason": "platform binary \u2014 win32 x64 packaging of the Azure MCP Server; platform-specific binary distribution.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mongodb-js/mcp-tools-mongodb": {
    "reason": "SDK \u2014 tools library for the MongoDB MCP server, not a server itself.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mongodb-js/mcp-tools-atlas": {
    "reason": "SDK \u2014 Atlas tools library for the MongoDB MCP server, not a server itself.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@deepseek-ai/dsh-mcp-manager": {
    "reason": "client \u2014 settings-driven fleet manager of mcp-client instances; client-side infrastructure.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/sdk": {
    "reason": "SDK \u2014 the official Model Context Protocol TypeScript SDK; a name match on 'sdk'.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "ai": {
    "reason": "SDK \u2014 Vercel AI SDK, a model-integration library, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/server": {
    "reason": "SDK \u2014 the server-side component library of the MCP TypeScript SDK for building servers, not an MCP server itself.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/core": {
    "reason": "SDK \u2014 protocol schema/component package (public Zod schemas) of the MCP TypeScript SDK family, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/client": {
    "reason": "client \u2014 the MCP TypeScript client package.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@ai-sdk/mcp": {
    "reason": "client/SDK \u2014 the AI SDK's MCP client for connecting to servers.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/node": {
    "reason": "SDK \u2014 Node.js middleware component of the MCP TypeScript SDK, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@earendil-works/pi-mcp": {
    "reason": "client \u2014 standalone MCP client for pi and other applications.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "agent-install": {
    "reason": "client \u2014 agent-side installer/configuration CLI for MCP servers, SKILL.md and AGENTS.md files; consumes/installs servers rather than being one.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-handler": {
    "reason": "adapter \u2014 framework-agnostic HTTP adapter for MCP servers.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@assistant-ui/react": {
    "reason": "SDK \u2014 React component library for building AI chat UIs, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/express": {
    "reason": "adapter \u2014 Express middleware/adapters for the MCP server SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@browserbasehq/stagehand": {
    "reason": "SDK \u2014 browser-agent SDK, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@devframes/agentic": {
    "reason": "adapter \u2014 agent-surface implementation enabling the devframe MCP adapter.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "eve": {
    "reason": "framework \u2014 filesystem-first framework for backend AI agents.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-remote": {
    "reason": "transport \u2014 proxy bridging local stdio-only clients to remote MCP servers; connectivity infrastructure, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcporter": {
    "reason": "client \u2014 runtime and CLI for connecting to configured MCP servers.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@posthog/mcp": {
    "reason": "SDK \u2014 PostHog analytics SDK for MCP servers, an embeddable library, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@copilotkit/aimock": {
    "reason": "SDK \u2014 mock infrastructure for AI SDK testing, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@lovable.dev/mcp-js": {
    "reason": "adapter \u2014 framework adapter (TanStack/Supabase) for authoring MCP servers inside Lovable.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "add-mcp": {
    "reason": "client \u2014 CLI for adding MCP servers to coding agents; agent-side tooling.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@oh-my-pi/pi-mnemopi": {
    "reason": "library \u2014 local SQLite memory engine for agents; agent-side component, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@reactuses/core": {
    "reason": "library \u2014 React hooks collection; a search false hit, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@copilotkit/mcp-apps-renderer": {
    "reason": "framework \u2014 MCP Apps host/renderer library for CopilotKit.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "pi-mcp-adapter": {
    "reason": "adapter \u2014 MCP adapter extension for the Pi coding agent.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@langchain/mcp-adapters": {
    "reason": "adapter \u2014 LangChain.js adapters for MCP.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "blume": {
    "reason": "framework \u2014 open-source docs framework for humans and agents.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@raishin/vanguard-frontier-agentic": {
    "reason": "catalog \u2014 marketplace/catalog of skills, agents and MCP references, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "evmole": {
    "reason": "library/CLI \u2014 EVM bytecode static-analysis tool, a search false hit, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@clerk/mcp-tools": {
    "reason": "SDK \u2014 tooling library for writing MCP clients and servers, not a server itself.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@blaxel/core": {
    "reason": "SDK \u2014 Blaxel Core SDK for TypeScript.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@tanstack/ai-mcp": {
    "reason": "client \u2014 host-side MCP client for TanStack AI.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/hono": {
    "reason": "adapter \u2014 Hono middleware/adapters for the MCP server SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcp-b/webmcp-ts-sdk": {
    "reason": "SDK \u2014 WebMCP browser adapter SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcp-b/transports": {
    "reason": "transport \u2014 browser transport implementations (postMessage, extension messaging, iframe).",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcp-b/global": {
    "reason": "client \u2014 W3C WebMCP API polyfill library letting agents interact with websites; client-side shim, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mockserver-client": {
    "reason": "client \u2014 node client for MockServer, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "clerk": {
    "reason": "CLI \u2014 the Clerk authentication CLI, a search false hit, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@claude-flow/neural": {
    "reason": "library \u2014 adaptive-learning/neural component of the claude-flow platform, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "supergateway": {
    "reason": "transport \u2014 gateway/proxy running stdio MCP servers over SSE or Streamable HTTP; connectivity infrastructure.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-framework": {
    "reason": "framework \u2014 framework for building MCP servers in TypeScript.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "agentic-flow": {
    "reason": "framework \u2014 AI-agent runtime and meta-harness with LLM routing; orchestration framework, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@cargo-ai/cli": {
    "reason": "CLI \u2014 go-to-market/sales CLI, a search false hit, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "use-webmcp-tool": {
    "reason": "client \u2014 React hook for registering WebMCP tools; client-side library.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@claude-flow/cli-core": {
    "reason": "client \u2014 lightweight core CLI surface (memory and hooks commands) for Claude Flow; tooling, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@gitkraken/gk": {
    "reason": "client \u2014 GitKraken CLI git client/workflow tool; 'Client' match was the GitKraken Client product name, and it consumes MCP rather than being an MCP server package.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "rapidoc": {
    "reason": "library \u2014 OpenAPI documentation web components, a search false hit, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "metaharness": {
    "reason": "tooling \u2014 scaffolds/checks/scores AI agent harnesses for coding agents; not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@agents-dev/cli": {
    "reason": "client \u2014 CLI syncing MCP servers, skills and AGENTS.md across coding tools; agent-side tooling.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "cline": {
    "reason": "client \u2014 autonomous coding agent CLI that consumes MCP; agent-side software, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@modelcontextprotocol/fastify": {
    "reason": "adapter \u2014 Fastify middleware/adapters for the MCP server SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "n8n-nodes-mcp": {
    "reason": "client \u2014 n8n community nodes implementing an MCP client for workflows.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@nitrostack/core": {
    "reason": "framework \u2014 toolkit for building MCP servers with TypeScript.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@nitrostack/widgets": {
    "reason": "library \u2014 widget utilities for building MCP-tool UIs, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@claude-flow/shared": {
    "reason": "transport \u2014 shared types/transport-helper library for the claude-flow packages, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@tobilu/qmd": {
    "reason": "library \u2014 on-device markdown search library/CLI, not MCP server software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@sap-ux/fiori-docs-embeddings": {
    "reason": "tooling \u2014 documentation indexing/embeddings pipeline, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "agnost": {
    "reason": "SDK \u2014 analytics SDK for MCP servers (sends tool calls to Agnost), an embeddable library, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@google/stitch-sdk": {
    "reason": "SDK \u2014 UI-generation SDK, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "ctx7": {
    "reason": "client \u2014 Context7 CLI for fetching documentation context; client-side software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "configure": {
    "reason": "SDK \u2014 identity-layer SDK for AI agents.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "context-mode": {
    "reason": "tooling \u2014 context-window saver for coding agents; agent-side software, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-schema-guard": {
    "reason": "transport \u2014 JSON-RPC/MCP stdio transport frame validator library, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "ruflo": {
    "reason": "platform \u2014 enterprise AI-agent orchestration platform, not an MCP server package.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-evals": {
    "reason": "tooling \u2014 GitHub Action for evaluating MCP server tool calls; CI tooling, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "n8n-nodes-mcp-client": {
    "reason": "client \u2014 custom MCP Client node for n8n.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@procedures/client": {
    "reason": "client \u2014 typed-procedure RPC client library with MCP support.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "instar": {
    "reason": "framework \u2014 coherence/agent-infrastructure framework for self-evolving agents, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@smthrs/mcp": {
    "reason": "client/adapter \u2014 MCP client and flow adapter projecting remote server tools.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@expo/agent-cli": {
    "reason": "client \u2014 agent-native CLI on top of the Expo CLI; agent-side software, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "polotno": {
    "reason": "SDK \u2014 design editor SDK, not MCP software.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "agnix": {
    "reason": "tooling \u2014 linter for AI agent configuration files; not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "corsair": {
    "reason": "platform \u2014 managed integration layer (OAuth, webhooks) for AI agents, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcp-use/inspector": {
    "reason": "client \u2014 MCP Inspector tool for inspecting and debugging MCP servers; developer tooling.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@yawlabs/ctxlint": {
    "reason": "tooling \u2014 linter for agent context files and MCP configs, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "mcp-use": {
    "reason": "framework \u2014 MCP framework and CLI built on the official SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcpjam/sdk": {
    "reason": "SDK \u2014 MCP server testing/evals SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@databuddy/sdk": {
    "reason": "SDK \u2014 product-analytics SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "headroom-ai": {
    "reason": "SDK \u2014 token-compression middleware library (Vercel AI SDK adapter), not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "xmcp": {
    "reason": "framework \u2014 TypeScript MCP framework.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@shogo-ai/sdk": {
    "reason": "SDK \u2014 platform SDK for auth/database.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@kubb/plugin-mcp": {
    "reason": "framework \u2014 Kubb code-generation plugin producing MCP tool definitions, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@adcp/sdk": {
    "reason": "SDK \u2014 AdCP protocol SDK with client/server harnesses.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@reticlehq/core": {
    "reason": "SDK \u2014 shared wire-contract/kernel library for Reticle packages, not a server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@zipbox/sdk": {
    "reason": "SDK \u2014 sandbox-control SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@prefecthq/fastmcp-ts": {
    "reason": "SDK \u2014 FastMCP TypeScript library for building MCP servers and clients.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@cotal-ai/core": {
    "reason": "client \u2014 Cotal protocol client-layer library for agent communication.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@qoder-ai/qoder-agent-sdk": {
    "reason": "SDK \u2014 SDK for building Qoder-powered coding agents.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "callscript": {
    "reason": "SDK \u2014 tool-calling script language library (AI SDK adapter), not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@mcp-b/react-webmcp": {
    "reason": "client \u2014 React hooks library exposing components as MCP tools (client-side).",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@gleanwork/mcp-config-schema": {
    "reason": "client \u2014 schemas/builders for MCP client configurations.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@microsoft/powerbi-modeling-mcp-win32-x64": {
    "reason": "platform binary \u2014 Windows x64 Node.js client packaging for Power BI authoring; platform-specific binary distribution.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@tangle-network/agent-app": {
    "reason": "framework \u2014 toolkit for building agent applications.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@warmhub/sdk-ts": {
    "reason": "SDK \u2014 WarmHub TypeScript SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@reticlehq/browser": {
    "reason": "SDK \u2014 Reticle browser SDK (observer/instrumentation library).",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@aifinpay/skill": {
    "reason": "SDK \u2014 agent payment skills built on the Claude Agent SDK; not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "alvin-bot": {
    "reason": "SDK/client \u2014 self-hosted autonomous agent runtime with MCP client; agent product, not an MCP server.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@cyanheads/mcp-ts-core": {
    "reason": "framework \u2014 TypeScript framework for building MCP servers.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "agentfootprint": {
    "reason": "framework \u2014 explainable agent framework.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@utcp/sdk": {
    "reason": "SDK \u2014 Universal Tool Calling Protocol SDK.",
-   "source": "human-review"
+   "source": "worker-review"
   },
   "@theokit/sdk": {
    "reason": "SDK \u2014 SDK for the Theo agent harness.",
-   "source": "human-review"
+   "source": "worker-review"
   }
  },
  "ranking_rule": "verified downloads in the pinned window, descending; ties broken by package name ascending",
- "human_decisions_applied": 150,
+ "worker_decisions_applied": 150,
  "historical_note": "The 2026-10-20 materials recorded 703 unique search results but only 571 rows in ranked.json, a 132-candidate gap the old materials never accounted for. This chain accounts for every candidate at each transition."
 }

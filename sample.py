@@ -10,8 +10,10 @@ recorded as an error with its HTTP status and is never written as zero.
 Classification signals for the exclusion rule are taken from the recorded
 search-result fields (description, keywords).
 
-Stage 2 (--finalize): applies the human-reviewed exclusion decisions in
-sample/exclusion-decisions.json on top of the rule proposals, ranks the
+Stage 2 (--finalize): applies the exclusion decisions in
+sample/exclusion-decisions.json — each reviewed case-by-case by the Lugano AI
+research worker, the same worker that reran the pipeline, so the review is not
+independent — on top of the rule proposals, ranks the
 remaining candidates by verified downloads (descending, ties broken by package
 name), selects the top 50, and writes the machine-accountability identity in
 sample/accounting.json.
@@ -20,7 +22,7 @@ Usage:
   python3 -I sample.py             # full stage 1: search, dedup, downloads, classification proposals
   python3 -I sample.py --downloads # redo only the download lookups for the recorded union
   python3 -I sample.py --classify  # redo only classification proposals for the recorded union
-  python3 -I sample.py --finalize  # after human review of classification proposals
+  python3 -I sample.py --finalize  # after case-by-case review of the proposals (see above)
 """
 import json, pathlib, ssl, sys, time, urllib.parse, urllib.request
 
@@ -238,7 +240,7 @@ def finalize():
             n_decisions += 1
             dec = decisions[name]
             if dec["decision"] == "exclude":
-                excluded[name] = {"reason": dec["reason"], "source": "human-review"}
+                excluded[name] = {"reason": dec["reason"], "source": "worker-review"}
             else:
                 eligible.append(name)
             continue
@@ -269,7 +271,7 @@ def finalize():
         "lookup_failures_detail": failures,
         "excluded_detail": excluded,
         "ranking_rule": "verified downloads in the pinned window, descending; ties broken by package name ascending",
-        "human_decisions_applied": n_decisions,
+        "worker_decisions_applied": n_decisions,
         "historical_note": ("The 2026-10-20 materials recorded 703 unique search results but only 571 rows in "
                             "ranked.json, a 132-candidate gap the old materials never accounted for. This chain "
                             "accounts for every candidate at each transition."),

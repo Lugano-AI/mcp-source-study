@@ -180,7 +180,7 @@ w(f"2. Every unique candidate was ranked by verified downloads in the window {ac
 w("3. Each sampled package's published tarball was downloaded from the registry, checked against the registry's integrity hash, and extracted into an isolated directory. No `npm install`, lifecycle scripts, or package code were run. "
   "Name, version, tarball URL, integrity hash and verification status per package are in [sample/pins.json](sample/pins.json).")
 w("4. [scan.py](scan.py) reads every `.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.tsx`, `.mts` and `.cts` file outside test, example, documentation, `.github` and `node_modules` directories, skips `.d.ts` and `.map` files, and checks only the first 20,000 characters of each line. It records scheme URLs in non-comment code (excluding lines that carry documentation text or example domains), analytics hosts, `child_process` use and `execSync`, `spawnSync` or `execFileSync` calls, home-directory resolution, and names read from the environment. The documentation baseline above decides which hosts count as documented.")
-w("5. Every flagged package was then read by hand at the cited location. [review.json](review.json) records the review, including dropped false positives and reasons. The review was done by the Lugano AI research worker who reran the pipeline; it is not an independent review.")
+w("5. Every flagged package was then read case-by-case at the cited location. [review.json](review.json) records the review, including dropped false positives and reasons. The review was done by the Lugano AI research worker who reran the pipeline; it is not an independent review.")
 w("")
 w("## Limits")
 w("")
@@ -197,7 +197,7 @@ w("From a fresh checkout, redraw the sample and validate the whole chain (public
 w("")
 w("```bash")
 w("python3 -I sample.py            # four searches, dedup, verified download lookups, exclusion proposals")
-w("# review sample/classification.json, record human calls in sample/exclusion-decisions.json")
+w("# review sample/classification.json, record the review decisions in sample/exclusion-decisions.json")
 w("python3 -I sample.py --finalize # exclusions, ranking, packages.txt, sample/accounting.json")
 w("python3 -I fetch.py             # pin, download, hash-verify, extract the 50 tarballs")
 w("python3 -I scan.py pkgs packages.txt ranked.json .")
